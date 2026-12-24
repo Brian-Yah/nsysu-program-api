@@ -457,7 +457,7 @@ def parse_official_department_rule(
     )
     total_elective_credits = _unique_credit_match(
         regulation_text,
-        (r"皆須修滿選修\s*(\d+(?:\.\d+)?)\s*學分",),
+        (r"(?:皆須|另須)修滿選修\s*(\d+(?:\.\d+)?)\s*學分",),
     )
 
     track_names: dict[str, str] = {}

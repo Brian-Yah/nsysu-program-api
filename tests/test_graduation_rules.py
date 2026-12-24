@@ -285,6 +285,35 @@ def test_official_table_parser_builds_courses_groups_and_manual_rules() -> None:
     assert validate_department_references(rule) == []
 
 
+def test_postbac_medicine_elective_total_includes_department_subset() -> None:
+    fixture = load(ROOT / "data/graduation-rules/115/bachelor/B8010.json")
+    rules_text = next(
+        rule["description"]
+        for rule in fixture["manual_review_rules"]
+        if "另須修滿選修" in rule["description"]
+    )
+    html = (
+        "<table>"
+        "<tr><td>最低畢業學分數</td><td>175</td></tr>"
+        f"<tr><td>修課規定</td><td>{rules_text}</td></tr>"
+        "</table>"
+    )
+    parsed = parse_official_department_rule(
+        html,
+        entry_year="115",
+        department_code="B8010",
+        department_name=fixture["department_name_zh"],
+        source_url="https://example.test/B8010",
+        source_hash="a" * 64,
+        reviewed_at="2026-12-07",
+    )
+    published = load(ROOT / "api/v1/graduation-rules/115/bachelor/B8010.json")
+    for rule in (fixture, parsed, published):
+        credits = rule["credit_requirements"]
+        assert credits["minimum_elective_credits"] == 4
+        assert credits["minimum_department_elective_credits"] == 2
+
+
 def test_zero_credit_graduation_condition_is_not_published_as_course_credit() -> None:
     def row(values: list[str]) -> str:
         return "<tr>" + "".join(f"<td>{value}</td>" for value in values) + "</tr>"
