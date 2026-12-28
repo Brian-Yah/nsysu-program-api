@@ -1,45 +1,128 @@
 name: Scheduled source check
 on:
   schedule:
+    # 10:17 Taipei, before the weekly combined Pages deployment at 11:41.
     - cron: "17 2 * * 1"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Check only (no commit or deployment)
+        type: boolean
+        default: true
+
 permissions:
   contents: read
+
+concurrency:
+  group: program-source-check
+  cancel-in-progress: false
+
 jobs:
   check:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      status: ${{ steps.scan.outputs.status }}
     steps:
       - uses: actions/checkout@v5
+        with: {persist-credentials: false}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
-      - run: pip install -e .
-      - name: Fetch public sources (no AI key required)
+      - run: pip install -e ".[dev]"
+      - name: Check the official catalog and PDF contents
+        id: scan
         env:
-          NSYSU_API_USER_AGENT: nsysu-program-api-source-check/1.0 (+${{ github.server_url }}/${{ github.repository }})
-          NSYSU_API_TIMEOUT: "75"
-          NSYSU_API_ATTEMPTS: "5"
+          NSYSU_API_USER_AGENT: nsysu-program-api-source-check/2.0 (+${{ github.server_url }}/${{ github.repository }})
+          NSYSU_API_TIMEOUT: "45"
+          NSYSU_API_ATTEMPTS: "3"
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          cp data/source/115-1/catalog.json /tmp/old.json
-          set +e
-          python -m nsysu_program_api.cli --root . --academic-version 115-1 full > reports/source-check-current.json 2> reports/source-check-error.log
-          fetch_status=$?
-          set -e
-          if [ "$fetch_status" -ne 0 ]; then
-            python -c 'import json, pathlib; error = pathlib.Path("reports/source-check-error.log").read_text(); pathlib.Path("reports/source-check-failure.json").write_text(json.dumps({"status": "source_unavailable", "error": error}, ensure_ascii=False, indent=2) + "\n")'
-            exit "$fetch_status"
+          args=()
+          if [[ "$DRY_RUN" != true ]]; then args+=(--apply); fi
+          report=reports/source-check-current.json
+          python -m nsysu_program_api.cli --root . programs-sync "${args[@]}" > "$report" 2> reports/source-check-error.log || {
+            echo "::error::Source or validation failure; published catalog unchanged. See artifact."
+            exit 1
+          }
+          status=$(jq -er '.status' "$report")
+          case "$status" in
+            unchanged|updated|candidate|review_required) ;;
+            *) exit 1 ;;
+          esac
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if jq -e '(.held // []) | length > 0' "$report" >/dev/null; then
+            echo "::warning::Some programs need review; their previous records were retained."
+            jq -r '"Held for review: \(.held | length); eligible changes: \(.updates.changed // 0). See the source-check artifact."' "$report" >> "$GITHUB_STEP_SUMMARY"
           fi
-          python -m nsysu_program_api.cli --root . diff /tmp/old.json data/source/115-1/catalog.json --output reports/semantic-diff.json
+          jq -r '"Program patrol: \(.status), semester \(.checked_semester), published \(.published_semester) r\(.published_revision), changed \(.diff.summary.changed)."' "$report" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$status" == review_required ]]; then
+            echo "::error::Manual review required; see reasons in the report."
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: nsysu-source-check-${{ github.run_id }}
+          name: nsysu-source-check-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             reports/source-check-current.json
             reports/source-check-error.log
-            reports/source-check-failure.json
-            reports/semantic-diff.json
-            data/extracted/115-1/
           retention-days: 30
-          if-no-files-found: warn
-      # Deliberately no write permission and no automatic publication.
-      # A maintainer reviews the artifact, then opens an issue/branch/PR manually.
+      - name: Validate release and prepare data-only changes
+        if: steps.scan.outputs.status == 'updated'
+        run: |
+          python scripts/validate.py
+          pytest -q
+          git add -- api/v1/latest api/v1/manifest.json api/v1/programs api/v1/semesters \
+            data/source data/extracted data/published data/program-id-registry.json \
+            data/reviewed data/ai-review 'reports/manual-review-*.json'
+          git diff --cached --no-ext-diff --binary --full-index > "$RUNNER_TEMP/catalog.patch"
+          test -s "$RUNNER_TEMP/catalog.patch"
+      - uses: actions/upload-artifact@v4
+        if: steps.scan.outputs.status == 'updated'
+        with:
+          name: program-patch-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/catalog.patch
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: check
+    if: needs.check.outputs.status == 'updated'
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: program-patch-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}
+      - name: Commit validated JSON without force-pushing
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git apply --cached --whitespace=nowarn "$RUNNER_TEMP/catalog.patch"
+          git diff --cached --name-only -z | python -c '
+          import re, sys
+          paths = sys.stdin.buffer.read().decode().strip("\0").split("\0")
+          allowed = r"(?:api/v1/(?:manifest|(?:latest|programs|semesters)/[a-zA-Z0-9_/-]+)|data/(?:program-id-registry|(?:source|extracted|published|reviewed|ai-review)/[a-zA-Z0-9_/-]+)|reports/manual-review-[0-9]{3}-[12S])\.json"
+          if not all(re.fullmatch(allowed, path) for path in paths):
+              sys.exit("Unexpected release paths")
+          '
+          git diff --quiet --cached --diff-filter=DT
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update verified program catalog and preserve history"
+          git push origin "HEAD:refs/heads/$BRANCH"
+
+  # Scheduled checks are published with the existing Monday graduation-rules sync.
+  # A manual update should also rebuild the combined API instead of deploying stale rules.
+  deploy-manual:
+    needs: publish
+    if: github.event_name == 'workflow_dispatch' && needs.publish.result == 'success'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/graduation-rules-sync.yml

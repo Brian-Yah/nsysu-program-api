@@ -19,9 +19,13 @@ errors = []
 ids = set()
 for path in (root / "data/published").glob("*/*.json"):
     data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("program_id") in ids:
+    # A stable ID recurs across semesters, never twice within one semester.
+    key = (path.parent.name, data.get("program_id"))
+    if data.get("academic_version") != path.parent.name or data.get("program_id") != path.stem:
+        errors.append(f"{path}: academic_version or program_id does not match its path")
+    if key in ids:
         errors.append(f"{path}: duplicate program_id {data['program_id']}")
-    ids.add(data.get("program_id"))
+    ids.add(key)
     errors.extend(f"{path}: {error.message}" for error in validator.iter_errors(data))
     courses = data.get("course_catalog", [])
     course_names = {course.get("course_name_snapshot") for course in courses}

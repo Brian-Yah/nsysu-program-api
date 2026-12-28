@@ -29,9 +29,11 @@ python -m nsysu_program_api.cli --root . graduation-rules-build
 
 ## GitHub Actions and Pages
 
-CI 僅需 `contents: read`。排程也只有 read 權限並上傳 artifact，不自動發布、開 Issue 或寫 branch，避免未審核內容進 main。maintainer 下載 artifact、審閱後另開 PR。若希望自動開 Issue，應新增獨立 job，限定 `issues: write` 且只傳 diff 摘要。
-
-Pages workflow 只接受手動觸發，具 `pages: write` 與 `id-token: write`。在 repository Settings → Pages 將 Source 設為 GitHub Actions，再手動執行。
+1. 將 workflow 合併到預設分支，在 Settings → Pages 選 GitHub Actions。CI、抓取及驗證只用 `contents: read`。只有來源巡檢的獨立 publish job 需要 `contents: write`，它只接受本次測試通過的指定 JSON 路徑，不執行下載的程式，不強制推送。若分支保護不允許 Actions 寫入，請保留保護，改由維護者在維護分支跑同一套檢查、送 PR。
+2. Scheduled source check 每週一臺灣時間 10:17 自動執行；手動 Run workflow 預設僅試跑。CLI 等價命令為 `python -m nsysu_program_api.cli --root . programs-sync`。只有在乾淨、可丟棄的工作樹才加 `--apply`；不可指定更早的學期。上、下學期自動判定，暑期需明確指定，例如 `--academic-version 115-S` 放在子命令前。未指定學期的離線 `build` 依 manifest 重建已發布版本。
+3. 查看保留 30 天的 source-check artifact。按 `diff` 看原始差異，按 `held`、`reasons` 查暫緩的學程，`updates` 是排除暫緩後的候選數量。`unchanged` 不寫檔，`candidate` 只試跑，`updated` 表示已在暫存工作樹寫入，仍需驗證、測試及推送成功。`review_required` 或抓取失敗不會推送。手動審核須核對官方文件、課表及審核證據，必要時在維護分支更新 registry、override 與 audit，切勿複製舊 approval 到已改動的文件。手動修正同學期時須先提高來源 catalog 的 `data_revision`，再 build、validate、pytest，將自動產生的前版快照一併送審。
+4. 排程沿用週一 11:41 的 graduation-rules-sync 合併部署，避免舊的畢業資料覆蓋線上版本；手動取消 dry run 且成功寫入則直接呼叫同一流程。若 Pages 失敗或排程延遲，修正後重跑 **Sync and deploy graduation rules API** 並核對線上 manifest 與學期 catalog。Pages 需 `pages: write`、`id-token: write`。程式碼或快照進 Git 不代表 Pages 已部署。
+5. ClearGrad 主站按 manifest 取得新版；公開靜態頁由 ClearGrad 的 Program catalog refresh 另行偵測更新。Vercel Hook 只設定在 ClearGrad，不放在此 API 專案。
 
 ## AI structured output
 

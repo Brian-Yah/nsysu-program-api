@@ -15,5 +15,5 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check .
       - run: pytest -q
-      - run: python -m nsysu_program_api.cli --root . --academic-version 115-1 build
+      - run: python -m nsysu_program_api.cli --root . build
       - run: python scripts/validate.py

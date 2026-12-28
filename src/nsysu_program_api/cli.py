@@ -13,13 +13,14 @@ from .graduation_rule_fetch import (
     sync_department_graduation_rules,
 )
 from .graduation_rules import build_graduation_rules_api
+from .patrol import patrol
 from .pipeline import build_api, fetch_catalog, process_pdfs, semantic_diff
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="nsysu-program-api")
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--academic-version", default="115-1")
+    parser.add_argument("--academic-version")
     parser.add_argument("--entry-year", default="115")
     parser.add_argument("--start-entry-year", default="112")
     parser.add_argument("--end-entry-year")
@@ -31,6 +32,8 @@ def main() -> None:
         ),
     )
     sub = parser.add_subparsers(dest="command", required=True)
+    sync = sub.add_parser("programs-sync", help="Check program sources; dry run unless --apply")
+    sync.add_argument("--apply", action="store_true")
     sub.add_parser("fetch")
     sub.add_parser("full")
     sub.add_parser("extract-cache")
@@ -49,6 +52,13 @@ def main() -> None:
     ev.add_argument("student", type=Path)
     args = parser.parse_args()
     root = args.root.resolve()
+    if args.command == "programs-sync":
+        result = patrol(root, args.user_agent, target=args.academic_version, apply=args.apply)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
+    if not args.academic_version:
+        manifest = load_json(root / "api/v1/manifest.json", {})
+        args.academic_version = manifest.get("latest_academic_version", "115-1")
     if args.command in {"fetch", "full"}:
         catalog = fetch_catalog(root, args.academic_version, args.user_agent)
         result = {"catalog_total": len(catalog["programs"])}

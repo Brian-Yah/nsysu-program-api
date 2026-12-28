@@ -13,6 +13,7 @@ import uuid
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin
@@ -61,6 +62,11 @@ def stable_id(name: str, program_type: str, registry: dict[str, str]) -> str:
     """Use the checked-in registry first; deterministic UUID is only initial assignment."""
     key = f"{program_type}:{normalize_text(name)}"
     if key not in registry:
+        # A dated application-closure notice is not a rename. Never coalesce
+        # general parentheticals or override an already registered full name.
+        base = re.sub(r"\s*\(★自\d{3}年\d{1,2}月\d{1,2}日起停止受理申請修讀學程\)$", "", key)
+        if base in registry:
+            return registry[base]
         registry[key] = f"prog_{uuid.uuid5(NAMESPACE, key).hex[:16]}"
     return registry[key]
 
@@ -102,6 +108,78 @@ class Fetcher:
                 last = exc
                 time.sleep(2**attempt)
         raise RuntimeError(f"fetch failed after {attempts} attempts: {url}: {last}")
+
+
+_PROGRAM_PDF = re.compile(
+    r"(?:https?://140\.117\.153\.69/ctdr/|https://ctdr\.nsysu\.edu\.tw/(?:ctdr/)?)"
+    r"files/[A-Za-z0-9_-]{1,120}\.(?i:pdf)"
+)
+_CATALOG_LIMIT = 4 * 1024 * 1024
+_PROGRAM_PDF_LIMIT = 8 * 1024 * 1024
+
+
+def validate_program_url(url: str) -> None:
+    """Only fetch the public catalog and its official flat PDF directories."""
+    if not isinstance(url, str) or (url != CATALOG_URL and not _PROGRAM_PDF.fullmatch(url)):
+        raise ValueError("unapproved program source URL")
+
+
+class _RejectProgramRedirects(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # The default handler would follow the next hop before geturl() can inspect it.
+        return None
+
+
+class ProgramSourceFetcher(Fetcher):
+    """Stricter transport for public program sources, not graduation or other APIs."""
+
+    def get(self, url: str, attempts: int | None = None) -> Response:
+        validate_program_url(url)
+        attempts = max(1, min(attempts or self.attempts, 8))
+        timeout = max(1, min(self.timeout, 180))
+        opener = urllib.request.build_opener(_RejectProgramRedirects)
+        for attempt in range(attempts):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": self.user_agent})
+                deadline = time.monotonic() + timeout
+                with opener.open(req, timeout=timeout) as response:
+                    if response.status != 200 or response.geturl() != url:
+                        raise ValueError("unexpected program source response or redirect")
+                    body = self._read(response, url == CATALOG_URL, deadline)
+                    result = Response(body, url, response.status, dict(response.headers))
+                time.sleep(self.delay)
+                return result
+            except (OSError, HTTPException) as exc:
+                if isinstance(exc, urllib.error.HTTPError):
+                    exc.close()
+                    if exc.code not in {408, 429} and exc.code < 500:
+                        raise ValueError(f"program source HTTP {exc.code} not allowed") from exc
+                if attempt + 1 == attempts:
+                    raise RuntimeError(f"program fetch failed after {attempts} attempts") from exc
+                time.sleep(min(2**attempt, 15))
+        raise AssertionError("unreachable")
+
+    @staticmethod
+    def _read(response, catalog: bool, deadline: float) -> bytes:
+        limit = _CATALOG_LIMIT if catalog else _PROGRAM_PDF_LIMIT
+        mime = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+        if mime != ("text/html" if catalog else "application/pdf"):
+            raise ValueError("unexpected program source MIME type")
+        length = response.headers.get("Content-Length")
+        if length is not None and not 0 < int(length) <= limit:
+            raise ValueError("invalid program source length")
+        body = bytearray()
+        while chunk := response.read1(min(65536, limit + 1 - len(body))):
+            if time.monotonic() > deadline:
+                raise TimeoutError("program response timed out")
+            body.extend(chunk)
+            if len(body) > limit:
+                raise ValueError("program source too large")
+        if not body or (length is not None and len(body) != int(length)):
+            raise ValueError("empty or truncated program source")
+        if not catalog and not body.startswith(b"%PDF-"):
+            raise ValueError("program source is not a PDF")
+        return bytes(body)
 
 
 def _env_int(name: str, default: int, minimum: int, maximum: int) -> int:

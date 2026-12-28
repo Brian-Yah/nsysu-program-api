@@ -14,7 +14,7 @@ from .core import (
     DATA_REVISION,
     PARSER_VERSION,
     SCHEMA_VERSION,
-    Fetcher,
+    ProgramSourceFetcher,
     extract_candidate,
     extract_pdf_tables,
     extract_pdf_text,
@@ -28,18 +28,23 @@ from .core import (
 )
 from .graduation import build_graduation_api
 from .graduation_rules import build_graduation_rules_api
+from .history import check_identity, publish_semester
 from .institutional import (
     apply_institutional_policy,
     load_institutional_policy,
     publish_institutional_policy,
 )
-from .requirements import finalize_completion_summary, select_applicable_rule_version
+from .requirements import (
+    academic_version_key,
+    finalize_completion_summary,
+    select_applicable_rule_version,
+)
 from .reviewed import apply_reviewed_override
 
 
 def fetch_catalog(root: Path, academic_version: str, user_agent: str) -> dict:
     retrieved_at = now_iso()
-    fetcher = Fetcher(user_agent)
+    fetcher = ProgramSourceFetcher(user_agent)
     response = fetcher.get(CATALOG_URL)
     registry_path = root / "data" / "program-id-registry.json"
     registry = load_json(registry_path, {})
@@ -69,7 +74,7 @@ def fetch_catalog(root: Path, academic_version: str, user_agent: str) -> dict:
 
 
 def process_pdfs(root: Path, catalog: dict, user_agent: str, reuse_cache: bool = False) -> dict:
-    fetcher = Fetcher(user_agent)
+    fetcher = ProgramSourceFetcher(user_agent)
     version = catalog["academic_version"]
     catalog["schema_version"] = SCHEMA_VERSION
     catalog["data_revision"] = DATA_REVISION
@@ -196,19 +201,6 @@ def process_pdfs(root: Path, catalog: dict, user_agent: str, reuse_cache: bool =
     return report
 
 
-def approve_source_only(root: Path, catalog: dict) -> list[dict]:
-    """Write the already classified catalog to published storage."""
-    version = catalog["academic_version"]
-    published = []
-    for source in catalog["programs"]:
-        item = dict(source)
-        if item["review_status"] == "source_only":
-            item["rules"] = {"kind": "manual_review", "reason": "No extracted rule text"}
-        published.append(item)
-        write_json(root / "data" / "published" / version / f"{item['program_id']}.json", item)
-    return published
-
-
 def validate_program(program: dict) -> list[str]:
     errors = []
     required = [
@@ -232,10 +224,13 @@ def validate_program(program: dict) -> list[str]:
     return errors
 
 
-def build_api(root: Path, version: str) -> dict:
+def build_api(root: Path, version: str, *, programs_only: bool = False) -> dict:
+    if not academic_version_key(version):
+        raise ValueError(f"invalid academic version: {version}")
     source_catalog = load_json(root / "data" / "source" / version / "catalog.json", None)
     if not source_catalog:
         raise RuntimeError(f"missing source catalog for {version}")
+    check_identity(source_catalog, version)
     reviewed_program_count = 0
     institutional_policy = load_institutional_policy(root)
     for program in source_catalog["programs"]:
@@ -257,12 +252,14 @@ def build_api(root: Path, version: str) -> dict:
             program["structured_requirements"],
             approved=program.get("review_status") in {"approved", "ai_approved"},
         )
-    programs = approve_source_only(root, source_catalog)
+        if program["review_status"] == "source_only":
+            program["rules"] = {"kind": "manual_review", "reason": "No extracted rule text"}
+    programs = source_catalog["programs"]
     errors = {p["program_id"]: e for p in programs if (e := validate_program(p))}
     if errors:
         raise RuntimeError(f"validation errors: {json.dumps(errors, ensure_ascii=False)}")
     api = root / "api" / "v1"
-    publish_institutional_policy(root, api, institutional_policy)
+    previous = load_json(api / "manifest.json", {})
     envelope = {
         "schema_version": SCHEMA_VERSION,
         "academic_version": version,
@@ -270,31 +267,9 @@ def build_api(root: Path, version: str) -> dict:
         "retrieved_at": source_catalog["retrieved_at"],
         "programs": programs,
     }
-    write_json(api / "semesters" / version / "programs.json", envelope)
-    index = [
-        {
-            "program_id": p["program_id"],
-            "name_zh": p["name_zh"],
-            "type": p["type"],
-            "status": p["status"],
-            "review_status": p["review_status"],
-        }
-        for p in programs
-    ]
-    write_json(api / "semesters" / version / "program-index.json", index)
-    write_json(api / "latest" / "programs.json", envelope)
+    promote = publish_semester(api, envelope, previous)
     for program in programs:
-        base = api / "programs" / program["program_id"]
-        write_json(base / "versions" / f"{version}.json", program)
-        write_json(
-            base / "index.json",
-            {
-                "program_id": program["program_id"],
-                "latest_academic_version": version,
-                "versions": [version],
-                "program": program,
-            },
-        )
+        write_json(root / "data" / "published" / version / f"{program['program_id']}.json", program)
     manual_review_programs = []
     for program in programs:
         if program.get("review_status") in {"approved", "ai_approved"}:
@@ -324,6 +299,9 @@ def build_api(root: Path, version: str) -> dict:
             "programs": manual_review_programs,
         },
     )
+    if not promote:
+        return previous
+    publish_institutional_policy(root, api, institutional_policy)
     schema_src = root / "schemas" / "program.schema.json"
     schema_dest = api / "schemas" / "program.schema.json"
     schema_dest.parent.mkdir(parents=True, exist_ok=True)
@@ -335,15 +313,18 @@ def build_api(root: Path, version: str) -> dict:
     entry_year = version.split("-", 1)[0]
     graduation_source = root / "data" / "graduation-requirements" / entry_year / "bachelor.json"
     graduation_index = (
-        build_graduation_api(root, entry_year) if graduation_source.exists() else None
+        build_graduation_api(root, entry_year)
+        if not programs_only and graduation_source.exists()
+        else None
     )
     graduation_rules_source = root / "data" / "graduation-rules" / "common"
     graduation_rules_index = (
         build_graduation_rules_api(root)
-        if graduation_rules_source.exists() and any(graduation_rules_source.glob("*.json"))
+        if not programs_only and any(graduation_rules_source.glob("*.json"))
         else None
     )
     manifest = {
+        **{key: value for key, value in previous.items() if key.startswith("graduation_")},
         "schema_version": SCHEMA_VERSION,
         "latest_academic_version": version,
         "data_revision": source_catalog["data_revision"],
@@ -369,9 +350,15 @@ def build_api(root: Path, version: str) -> dict:
             "program_requirements_policy_schema": "schemas/institutional-policy.schema.json",
             "semester": f"semesters/{version}/programs.json",
             "graduation_requirements": (
-                "graduation-requirements/index.json" if graduation_index else None
+                "graduation-requirements/index.json"
+                if graduation_index
+                else previous.get("paths", {}).get("graduation_requirements")
             ),
-            "graduation_rules": "graduation-rules/index.json" if graduation_rules_index else None,
+            "graduation_rules": (
+                "graduation-rules/index.json"
+                if graduation_rules_index
+                else previous.get("paths", {}).get("graduation_rules")
+            ),
             "program_requirements_policy": "policies/program-requirements.json",
         },
     }
@@ -385,6 +372,7 @@ def build_api(root: Path, version: str) -> dict:
         manifest["graduation_rule_manual_review_required_department_count"] = (
             graduation_rules_index["manual_review_required_department_count"]
         )
+    write_json(api / "latest" / "programs.json", envelope)
     write_json(api / "manifest.json", manifest)
     return manifest
 
@@ -397,7 +385,11 @@ def semantic_diff(old: dict, new: dict) -> dict:
         sorted(old_by.keys() - new_by.keys()),
         [],
     )
-    fields = ["name_zh", "status", "responsible_unit", "coordinator", "source_pdf"]
+    fields = [
+        "name_zh", "name_en", "previous_names", "type", "status", "description",
+        "responsible_unit", "coordinator", "program_website", "source_pdf",
+        "selected_pdf_academic_version",
+    ]
     source_fields = ["pdf_binary_sha256", "normalized_text_sha256"]
     for pid in sorted(old_by.keys() & new_by.keys()):
         changes = []

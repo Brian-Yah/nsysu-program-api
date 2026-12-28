@@ -13,11 +13,17 @@ python -m venv .venv
 . .venv/bin/activate              # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 pytest -q && ruff check .
-python -m nsysu_program_api.cli --root . --academic-version 115-1 full
+python -m nsysu_program_api.cli --root . programs-sync  # 連線試跑，不寫入
 python scripts/validate.py
 ```
 
 設定 `NSYSU_API_USER_AGENT` 為含 repository 或聯絡方式的識別字串。下載器有 timeout、重試、指數 backoff 及請求間隔；PDF 只存於被 Git 忽略的 content-addressed `cache/`。
+
+## 學程自動巡檢
+
+預設分支上的 Scheduled source check 每週一臺灣時間 10:17 檢查校方總表及所有修習規定 PDF。學期自動切換（8–1 月上學期、2–7 月下學期），校方文件採用的版本另見 `selected_pdf_academic_version`。只換學期、抓取時間或排序不會發版。
+
+同學期有通過驗證的變更才遞增 `data_revision`；跨學期首次更新從 1 開始。已核准文件變更、課程減少、停收公告或規則變更等項目會留在舊版，請查看 Actions 報告中的 `held` 與 `reasons`。來源不完整、身分對不上或驗證失敗則整批不發布。新舊版操作與部署權限見 [維護流程](docs/DEVELOPMENT.md#github-actions-and-pages)。
 
 ## API
 
@@ -26,6 +32,7 @@ python scripts/validate.py
 - `manifest.json`：schema 與最新 academic version。
 - `latest/programs.json`：方便瀏覽的最新資料；正式整合不應盲目追隨。
 - `semesters/115-1/programs.json`：固定學期完整 catalog。
+- `semesters/115-1/revisions/7/programs.json`：同學期第 7 版被新版取代後的不可覆寫快照（範例）；目前版仍從該學期的 `programs.json` 取得。
 - `semesters/115-1/program-index.json`：精簡索引。
 - `programs/{program_id}/index.json`：單一學程與版本清單。
 - `programs/{program_id}/versions/115-1.json`：指定學程版本。
