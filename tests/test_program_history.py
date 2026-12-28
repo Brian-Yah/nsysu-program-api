@@ -111,6 +111,14 @@ def test_program_only_build_preserves_graduation_metadata_and_does_not_rebuild_i
         assert manifest["paths"][key] == path
         assert load_json(api / path, None) == {"existing": True}
     assert manifest["graduation_rule_department_count"] == 124
+    write_json(api / paths["graduation_rules"], {
+        "department_count": 107,
+        "ai_approved_department_count": 20,
+        "manual_review_required_department_count": 86,
+    })
+    updated = build(root)
+    assert updated["graduation_rule_department_count"] == 107
+    assert updated["graduation_rule_manual_review_required_department_count"] == 86
 
 
 @pytest.mark.parametrize("fault", ["no_version", "old_term", "bad_revision", "bad_pointer"])

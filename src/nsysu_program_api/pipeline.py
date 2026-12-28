@@ -27,7 +27,7 @@ from .core import (
     write_json,
 )
 from .graduation import build_graduation_api
-from .graduation_rules import build_graduation_rules_api
+from .graduation_rules import build_graduation_rules_api, rule_manifest_counts
 from .history import check_identity, publish_semester
 from .institutional import (
     apply_institutional_policy,
@@ -368,14 +368,9 @@ def build_api(root: Path, version: str, *, programs_only: bool = False) -> dict:
     }
     if graduation_index:
         manifest["graduation_requirement_department_count"] = graduation_index["department_count"]
-    if graduation_rules_index:
-        manifest["graduation_rule_department_count"] = graduation_rules_index["department_count"]
-        manifest["graduation_rule_ai_approved_department_count"] = graduation_rules_index[
-            "ai_approved_department_count"
-        ]
-        manifest["graduation_rule_manual_review_required_department_count"] = (
-            graduation_rules_index["manual_review_required_department_count"]
-        )
+    manifest.update(rule_manifest_counts(
+        graduation_rules_index or load_json(api / "graduation-rules/index.json", {})
+    ))
     write_json(api / "latest" / "programs.json", envelope)
     write_json(api / "manifest.json", manifest)
     return manifest

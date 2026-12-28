@@ -457,8 +457,16 @@ def test_builder_publishes_static_paths_and_removes_stale_file(tmp_path: Path) -
     stale = tmp_path / "api/v1/graduation-rules/113/bachelor/STALE.json"
     stale.parent.mkdir(parents=True, exist_ok=True)
     stale.write_text("{}", encoding="utf-8")
+    manifest = tmp_path / "api/v1/manifest.json"
+    manifest.write_text('{"data_revision": 8, "graduation_rule_department_count": 124}')
 
     index = build_graduation_rules_api(tmp_path)
+    updated = load(manifest)
+    assert updated["data_revision"] == 8
+    assert updated["graduation_rule_department_count"] == index["department_count"]
+    assert updated["graduation_rule_manual_review_required_department_count"] == (
+        index["manual_review_required_department_count"]
+    )
 
     expected_count = len(
         list((tmp_path / "data/graduation-rules").glob("[0-9][0-9][0-9]/bachelor/*.json"))

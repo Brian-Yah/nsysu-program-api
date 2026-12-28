@@ -152,6 +152,14 @@ def validate_common_references(rule: dict) -> list[str]:
     return [f"common rule references missing sources {missing}"] if missing else []
 
 
+def rule_manifest_counts(index: dict) -> dict:
+    keys = ("department_count", "ai_approved_department_count",
+            "manual_review_required_department_count")
+    if not all(key in index for key in keys):
+        return {}
+    return {f"graduation_rule_{key}": index[key] for key in keys}
+
+
 def build_graduation_rules_api(root: Path) -> dict:
     source_root = root / "data" / "graduation-rules"
     common_paths = sorted((source_root / "common").glob("*.json"))
@@ -292,4 +300,10 @@ def build_graduation_rules_api(root: Path) -> dict:
     write_json(api / "index.json", index)
     if approved_by_ai != index["ai_approved_department_count"]:
         raise RuntimeError("AI-approved graduation-rule count does not match index")
+    # The scheduled Pages job refreshes this index without rebuilding programs.
+    manifest_path = api.parent / "manifest.json"
+    if manifest_path.exists():
+        manifest = load_json(manifest_path, {})
+        manifest.update(rule_manifest_counts(index))
+        write_json(manifest_path, manifest)
     return index
