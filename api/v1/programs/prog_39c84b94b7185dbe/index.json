@@ -15,37 +15,37 @@
     "responsible_unit": "管理學院",
     "coordinator": "陳寶蓮副院長",
     "program_website": null,
-    "source_pdf": "http://140.117.153.69/ctdr/files/20251223145956978.pdf",
+    "source_pdf": "http://140.117.153.69/ctdr/files/2026122211072490.pdf",
     "academic_version": "115-1",
     "source": {
       "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-      "pdf_url": "http://140.117.153.69/ctdr/files/20251223145956978.pdf",
-      "retrieved_at": "2026-08-15T10:05:39Z",
-      "pdf_binary_sha256": "b5d6d595112ceddcdbad04432d761d1b9b798187480211c65d121070074802dc",
-      "normalized_text_sha256": "e759807e52a4d0dff2e7bd5b2f6031aced5da71106d70ed121ab7b235af0172b",
+      "pdf_url": "http://140.117.153.69/ctdr/files/2026122211072490.pdf",
+      "retrieved_at": "2026-12-28T13:17:05Z",
+      "pdf_binary_sha256": "63ffd96975f9e6f69cdef247a9b42af84c9428bee5517a7dec97085673165a8a",
+      "normalized_text_sha256": "c73d479bda819845c29b5a7808f9825adcfb5e7b3e475c808fcf56f72993e8a5",
       "http": {
         "status": 200,
-        "etag": "\"214eb-6469917696b66\"",
-        "last_modified": "Tue, 23 Dec 2025 06:59:56 GMT",
-        "content_length": 136427
+        "etag": "\"27cf5-6633045fe03e3\"",
+        "last_modified": "Tue, 22 Dec 2026 03:07:24 GMT",
+        "content_length": 163061
       },
-      "parser_version": "0.4.0",
+      "parser_version": "0.4.1",
       "extractor_versions": {
         "pypdf": "6.10.0",
         "pdfplumber": "0.11.9"
       }
     },
-    "review_status": "ai_approved",
+    "review_status": "needs_review",
     "rules": {
       "kind": "manual_review",
-      "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+      "reason": "Extracted candidate awaits approval"
     },
     "warnings": [],
-    "selected_pdf_academic_version": "114-1",
+    "selected_pdf_academic_version": "115-1",
     "course_catalog": [
       {
         "course_code": null,
-        "catalog_entry_id": "entry_ea9afa0518f155ab",
+        "catalog_entry_id": "entry_834d55c46437e0ca",
         "opening_units": [
           "管理學院企業管理學系企業管理碩士班"
         ],
@@ -64,7 +64,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_bfd136e4f29bb12e",
+        "catalog_entry_id": "entry_d2fedd24244008f4",
         "opening_units": [
           "管理學院"
         ],
@@ -75,7 +75,7 @@
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "114-2 開課",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -83,7 +83,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_424ba00bb9146bfa",
+        "catalog_entry_id": "entry_8ffa73c705b133df",
         "opening_units": [
           "管理學院"
         ],
@@ -94,7 +94,7 @@
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "114-2 開課",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -102,7 +102,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b36cc8e13a4cc0a9",
+        "catalog_entry_id": "entry_c394bb00efcc07f5",
         "opening_units": [
           "管理學院"
         ],
@@ -121,7 +121,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_5a3f9beecefcc951",
+        "catalog_entry_id": "entry_90fa02008cc0a97b",
         "opening_units": [
           "管理學院"
         ],
@@ -132,7 +132,7 @@
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "114-2 開課",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -140,7 +140,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_51948d9057ff79c5",
+        "catalog_entry_id": "entry_0c878b46449d8531",
         "opening_units": [
           "管理學院"
         ],
@@ -159,12 +159,11 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a5d7cb8ba7b5d863",
+        "catalog_entry_id": "entry_297fc099be186fd1",
         "opening_units": [
-          "管理學院",
-          "人力資源管理研究所碩士班"
+          "管理學院人力資源管理研究所碩士班"
         ],
-        "opening_unit_snapshot": "管理學院 / 人力資源管理研究所碩士班",
+        "opening_unit_snapshot": "管理學院人力資源管理研究所碩士班",
         "course_name_snapshot": "研發管理",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
@@ -179,7 +178,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_5185633c3ce19e71",
+        "catalog_entry_id": "entry_05790b739f89fe3d",
         "opening_units": [
           "管理學院"
         ],
@@ -198,7 +197,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_5f77280c6e79ec55",
+        "catalog_entry_id": "entry_a080b99476dd5f06",
         "opening_units": [
           "管理學院"
         ],
@@ -217,7 +216,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_3f02ea74f5c1580d",
+        "catalog_entry_id": "entry_633c3daabaf17602",
         "opening_units": [
           "管理學院"
         ],
@@ -236,7 +235,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_f5d5645250a1dfaa",
+        "catalog_entry_id": "entry_7eb04514ee10d6ac",
         "opening_units": [
           "管理學院"
         ],
@@ -255,7 +254,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b79cc65aff1f2531",
+        "catalog_entry_id": "entry_bdd4edce7f82d590",
         "opening_units": [
           "管理學院"
         ],
@@ -266,7 +265,7 @@
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "114-2 開課",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -274,7 +273,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_7ab12db86b828ede",
+        "catalog_entry_id": "entry_ffd8357d1df92fa8",
         "opening_units": [
           "管理學院"
         ],
@@ -293,7 +292,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_80a6bceab66ffc2c",
+        "catalog_entry_id": "entry_ff93b0f3007fb27e",
         "opening_units": [
           "管理學院"
         ],
@@ -309,6 +308,101 @@
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_1ab924d7b759ba24",
+        "opening_units": [
+          "人力資源管理研究所碩士班"
+        ],
+        "opening_unit_snapshot": "人力資源管理研究所碩士班",
+        "course_name_snapshot": "創意與創新管理",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "HRM540;葉致微;碩士班",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_fbfffeb79b898b6e",
+        "opening_units": [
+          "人力資源管理研究所碩士班"
+        ],
+        "opening_unit_snapshot": "人力資源管理研究所碩士班",
+        "course_name_snapshot": "社會永續與影響管理",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "HRM659;何佳澔;碩士班",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_aaea1ab4cd13682d",
+        "opening_units": [
+          "企業管理學系企業管理碩士班"
+        ],
+        "opening_unit_snapshot": "企業管理學系企業管理碩士班",
+        "course_name_snapshot": "組織理論與管理",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "BM501;林杏娥;碩士班",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_d2d8ccf77830d256",
+        "opening_units": [
+          "企業管理學系企業管理碩士班"
+        ],
+        "opening_unit_snapshot": "企業管理學系企業管理碩士班",
+        "course_name_snapshot": "平台商業模式",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "BM681;王致遠;碩士班",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_43eaf707fe5fd501",
+        "opening_units": [
+          "人力資源管理研究所博士班"
+        ],
+        "opening_unit_snapshot": "人力資源管理研究所博士班",
+        "course_name_snapshot": "創新管理",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "HRM747;陳旻男;博士班",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
       }
     ],
     "structured_requirements": {
@@ -318,7 +412,7 @@
       "minimum_outside_home_department_credits": 6.0,
       "credit_constraints": [
         {
-          "constraint_id": "constraint_8a9cad3fd7784cf0",
+          "constraint_id": "constraint_b2fa2bb14ba50236",
           "kind": "minimum_credits",
           "scope": {
             "kind": "catalog_filter",
@@ -329,7 +423,7 @@
           "minimum_credits": 0.0,
           "requirement_context": "program_completion",
           "source_page": 1,
-          "source_text": "核心課程〈專業模組課程〉學分數: 0 學分",
+          "source_text": "核心課程學分數:0 學分",
           "validation_status": "source_text_match"
         },
         {
@@ -348,25 +442,25 @@
           },
           "minimum_credits": 6.0,
           "requirement_context": "program_completion",
-          "source_page": 1,
+          "source_page": 2,
           "source_text": "至少應有6學分不屬於學生本系所",
           "validation_status": "source_text_match"
         },
         {
-          "constraint_id": "constraint_e7816b364d225856",
+          "constraint_id": "constraint_b0d58aa5706815e6",
           "kind": "minimum_credits",
           "scope": {
             "kind": "program"
           },
           "minimum_credits": 15.0,
           "requirement_context": "program_completion",
-          "source_page": 1,
-          "source_text": "總學分數:至少 15 學分",
+          "source_page": 2,
+          "source_text": "總學分數:至少15學分",
           "validation_status": "source_text_match"
         }
       ],
       "completion_summary": {
-        "model_status": "complete",
+        "model_status": "partial",
         "minimum_total_credits": 15.0,
         "minimum_core_credits": 0.0,
         "maximum_core_credits": null,
@@ -381,16 +475,14 @@
         "has_unresolved_conflicts": false
       }
     },
+    "application_notice": "(★自116年2月1日起停止受理申請修讀學程)",
+    "applications_close_on": "2027-02-01",
     "institutional_policy_ids": [
       "nsysu_program_policy_2026_08_16"
     ],
     "institutional_policy_applied_rule_ids": [],
     "review": {
-      "method": "random_sampled_simple_logic",
-      "policy_version": "simple-logic-v1",
-      "audit_path": "data/ai-review/115-1.json",
-      "candidate_count": 77,
-      "sample_size": 3
+      "carry_forward_status": "evidence_changed"
     }
   }
 }

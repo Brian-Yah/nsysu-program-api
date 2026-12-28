@@ -13,11 +13,13 @@ assert SPEC.loader
 SPEC.loader.exec_module(review_dashboard)
 
 
-def test_queue_contains_remaining_conflicted_program() -> None:
+def test_queue_has_no_unresolved_conflict_after_updated_ocean_plan() -> None:
     payload = review_dashboard.queue_payload("115-1")
     conflicted = [item for item in payload["programs"] if item["model_status"] == "conflicted"]
-    assert {item["program_id"] for item in conflicted} == {"prog_6cd8c9bf1c955907"}
-    assert sum(item["conflict_count"] for item in conflicted) == 2
+    assert not conflicted
+    ocean = next(p for p in payload["programs"] if p["program_id"] == "prog_6cd8c9bf1c955907")
+    assert ocean["conflict_count"] == 0 and ocean["model_status"] == "partial"
+    assert all(item["reason_details"] for item in payload["programs"])
 
 
 def test_graduation_queue_contains_only_blocked_departments() -> None:

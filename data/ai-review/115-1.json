@@ -1,5 +1,10 @@
 {
   "academic_version": "115-1",
+  "carry_forward": {
+    "academic_version": "115-1",
+    "data_revision": 7,
+    "snapshot_sha256": "0f35cb9f77302736331d7659f74004c59691f5322f7c7b63464c073b42386d23"
+  },
   "policy_version": "simple-logic-v1",
   "audit_status": "passed",
   "reviewed_at": "2026-08-16",

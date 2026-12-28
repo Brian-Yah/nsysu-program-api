@@ -15,37 +15,37 @@
     "responsible_unit": "生科系",
     "coordinator": "劉世慧助理教授",
     "program_website": "https://biology.nsysu.edu.tw/p/412-1182-24346.php?Lang=zh-tw",
-    "source_pdf": "http://140.117.153.69/ctdr/files/20251223145055508.pdf",
+    "source_pdf": "http://140.117.153.69/ctdr/files/20261222110947143.pdf",
     "academic_version": "115-1",
     "source": {
       "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-      "pdf_url": "http://140.117.153.69/ctdr/files/20251223145055508.pdf",
-      "retrieved_at": "2026-08-15T10:05:39Z",
-      "pdf_binary_sha256": "c48570c82e17bea57141ec1d05d5c5181e24e9abb972c7da8be9e1f844acd98e",
-      "normalized_text_sha256": "e0b47586cf0332fd90f0458a43e57c8ef2e060275aff5f289864bafb8c676a3a",
+      "pdf_url": "http://140.117.153.69/ctdr/files/20261222110947143.pdf",
+      "retrieved_at": "2026-12-28T13:17:05Z",
+      "pdf_binary_sha256": "91131a900a803bdbffec9a24185f73a09e7fbd14358d6a7483d20a83da4802a4",
+      "normalized_text_sha256": "5b21a2b0e2667df960d9640ea0e7384dd77ce43f69289c82c8b7f12517aa3c71",
       "http": {
         "status": 200,
-        "etag": "\"2c7df-64698f723976f\"",
-        "last_modified": "Tue, 23 Dec 2025 06:50:55 GMT",
-        "content_length": 182239
+        "etag": "\"2093b-663304e84c8de\"",
+        "last_modified": "Tue, 22 Dec 2026 03:09:47 GMT",
+        "content_length": 133435
       },
-      "parser_version": "0.4.0",
+      "parser_version": "0.4.1",
       "extractor_versions": {
         "pypdf": "6.10.0",
         "pdfplumber": "0.11.9"
       }
     },
-    "review_status": "ai_approved",
+    "review_status": "needs_review",
     "rules": {
       "kind": "manual_review",
-      "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+      "reason": "Extracted candidate awaits approval"
     },
     "warnings": [],
-    "selected_pdf_academic_version": "114-1",
+    "selected_pdf_academic_version": "115-1",
     "course_catalog": [
       {
         "course_code": null,
-        "catalog_entry_id": "entry_e7cf29f1681dca72",
+        "catalog_entry_id": "entry_974f458d252144c6",
         "opening_units": [
           "生科系"
         ],
@@ -64,7 +64,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_96579c10529ffea5",
+        "catalog_entry_id": "entry_fd2af60fdfc7848d",
         "opening_units": [
           "海科系"
         ],
@@ -83,7 +83,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a13ba5f5363bd2c1",
+        "catalog_entry_id": "entry_96868fec6edb1f59",
         "opening_units": [
           "生科系"
         ],
@@ -102,12 +102,12 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_f5b415ceb58958ec",
+        "catalog_entry_id": "entry_8cf8de4006ac60bd",
         "opening_units": [
-          "生科碩"
+          "生科系"
         ],
-        "opening_unit_snapshot": "生科碩",
-        "course_name_snapshot": "兩棲爬蟲學",
+        "opening_unit_snapshot": "生科系",
+        "course_name_snapshot": "脊椎動物學",
         "credits_snapshot": 3.0,
         "requirement_group": "core",
         "requirement_section": "core",
@@ -121,26 +121,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_e5c314fedc5d5f48",
-        "opening_units": [
-          "生科系"
-        ],
-        "opening_unit_snapshot": "生科系",
-        "course_name_snapshot": "脊椎動物學",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": true,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_4f92a315db4807c6",
+        "catalog_entry_id": "entry_56bf067eb0f7e147",
         "opening_units": [
           "生科系"
         ],
@@ -159,7 +140,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_39aa252cd977d47e",
+        "catalog_entry_id": "entry_f937325bbb201e8b",
         "opening_units": [
           "生科系"
         ],
@@ -178,7 +159,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_968028e4156c9870",
+        "catalog_entry_id": "entry_c7ea77cc1e9c8cc3",
         "opening_units": [
           "生科系"
         ],
@@ -197,7 +178,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_0b505189385674ba",
+        "catalog_entry_id": "entry_d841edce558ec603",
         "opening_units": [
           "海資系"
         ],
@@ -216,7 +197,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_fea79351312e2a29",
+        "catalog_entry_id": "entry_17275e4c4f5cfc78",
         "opening_units": [
           "生科系"
         ],
@@ -235,7 +216,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_23a4f81c3046ae4b",
+        "catalog_entry_id": "entry_dfaa4db74c9568d3",
         "opening_units": [
           "生科系"
         ],
@@ -254,12 +235,12 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_ff0ec7a99ad04f5d",
+        "catalog_entry_id": "entry_8ab83fbbcaffcdd0",
         "opening_units": [
-          "生科碩"
+          "生科系"
         ],
-        "opening_unit_snapshot": "生科碩",
-        "course_name_snapshot": "植群調查",
+        "opening_unit_snapshot": "生科系",
+        "course_name_snapshot": "水生植物學",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
@@ -273,45 +254,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b5717c3a874b2913",
-        "opening_units": [
-          "生科碩"
-        ],
-        "opening_unit_snapshot": "生科碩",
-        "course_name_snapshot": "鱗翅學",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": true,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_057b35c26e9bec35",
-        "opening_units": [
-          "生科碩"
-        ],
-        "opening_unit_snapshot": "生科碩",
-        "course_name_snapshot": "生物多樣性和自然史典藏",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": true,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_3e5f07af888491af",
+        "catalog_entry_id": "entry_4b9f912922bf1cb9",
         "opening_units": [
           "海科院"
         ],
@@ -330,7 +273,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_34eb0ce14397b955",
+        "catalog_entry_id": "entry_e5dcf38d498c4d02",
         "opening_units": [
           "海科院"
         ],
@@ -349,12 +292,69 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a5e51dae21a8877f",
+        "catalog_entry_id": "entry_8604443004e7b38e",
         "opening_units": [
-          "生物科學系"
+          "生科碩"
         ],
-        "opening_unit_snapshot": "生物科學系",
-        "course_name_snapshot": "水生植物學",
+        "opening_unit_snapshot": "生科碩",
+        "course_name_snapshot": "兩棲爬蟲學",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_c22f856149790712",
+        "opening_units": [
+          "生科碩"
+        ],
+        "opening_unit_snapshot": "生科碩",
+        "course_name_snapshot": "植群調查",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_8b2c758a11782ca6",
+        "opening_units": [
+          "生科碩"
+        ],
+        "opening_unit_snapshot": "生科碩",
+        "course_name_snapshot": "鱗翅學",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_822516b9685075a7",
+        "opening_units": [
+          "生科碩"
+        ],
+        "opening_unit_snapshot": "生科碩",
+        "course_name_snapshot": "生物多樣性和自然史典藏",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
@@ -406,7 +406,7 @@
           "validation_status": "source_text_match"
         },
         {
-          "constraint_id": "constraint_ab9d39c0e89c7a68",
+          "constraint_id": "constraint_d8be448593d4285b",
           "kind": "minimum_credits",
           "scope": {
             "kind": "catalog_filter",
@@ -417,12 +417,12 @@
           "minimum_credits": 5.0,
           "requirement_context": "program_completion",
           "source_page": 1,
-          "source_text": "核心課程學分數:至少5 學分",
+          "source_text": "核心課程學分數: 至少5 學分",
           "validation_status": "source_text_match"
         }
       ],
       "completion_summary": {
-        "model_status": "complete",
+        "model_status": "partial",
         "minimum_total_credits": 10.0,
         "minimum_core_credits": 5.0,
         "maximum_core_credits": null,
@@ -442,11 +442,7 @@
     ],
     "institutional_policy_applied_rule_ids": [],
     "review": {
-      "method": "random_sampled_simple_logic",
-      "policy_version": "simple-logic-v1",
-      "audit_path": "data/ai-review/115-1.json",
-      "candidate_count": 77,
-      "sample_size": 3
+      "carry_forward_status": "evidence_changed"
     }
   }
 }

@@ -15,37 +15,37 @@
     "responsible_unit": "醫科所",
     "coordinator": "莊承鑫教授",
     "program_website": "https://imst.nsysu.edu.tw/p/412-1333-25117.php?Lang=zh-tw",
-    "source_pdf": "http://140.117.153.69/ctdr/files/20241224153814770.pdf",
+    "source_pdf": "http://140.117.153.69/ctdr/files/20261222110853472.pdf",
     "academic_version": "115-1",
     "source": {
       "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-      "pdf_url": "http://140.117.153.69/ctdr/files/20241224153814770.pdf",
-      "retrieved_at": "2026-08-15T10:05:39Z",
-      "pdf_binary_sha256": "c48c8f6ac8ad6a17fd2af3ec95396ab53cf40df58eace214a95e4f92b910897b",
-      "normalized_text_sha256": "1762847b70e4eb80922978955c098ba0bf5743c502caeb245b4ae29d754e4ee7",
+      "pdf_url": "http://140.117.153.69/ctdr/files/20261222110853472.pdf",
+      "retrieved_at": "2026-12-28T13:17:05Z",
+      "pdf_binary_sha256": "837575ebfb49b4ec9d896da542cc6a2f56688d92477c7c2289ac44da5399b203",
+      "normalized_text_sha256": "fb3ef51625089580f6f7c1cfe3f8fc725ef5b5f95d58026219ab5cc039e87469",
       "http": {
         "status": 200,
-        "etag": "\"35020-629ff32227683\"",
-        "last_modified": "Tue, 24 Dec 2024 07:38:14 GMT",
-        "content_length": 217120
+        "etag": "\"27c7f-663304b51db64\"",
+        "last_modified": "Tue, 22 Dec 2026 03:08:53 GMT",
+        "content_length": 162943
       },
-      "parser_version": "0.4.0",
+      "parser_version": "0.4.1",
       "extractor_versions": {
         "pypdf": "6.10.0",
         "pdfplumber": "0.11.9"
       }
     },
-    "review_status": "ai_approved",
+    "review_status": "needs_review",
     "rules": {
       "kind": "manual_review",
-      "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+      "reason": "Extracted candidate awaits approval"
     },
     "warnings": [],
-    "selected_pdf_academic_version": "113-1",
+    "selected_pdf_academic_version": "115-1",
     "course_catalog": [
       {
         "course_code": null,
-        "catalog_entry_id": "entry_16959d9db13a57af",
+        "catalog_entry_id": "entry_fddfacb9cd7a0d77",
         "opening_units": [
           "醫學科技研究所"
         ],
@@ -64,7 +64,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_7b64d34b4bf8ff62",
+        "catalog_entry_id": "entry_333b3b7a86c082d9",
         "opening_units": [
           "企業管理學系"
         ],
@@ -83,26 +83,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_02d2f78dade46323",
-        "opening_units": [
-          "醫學科技研究所"
-        ],
-        "opening_unit_snapshot": "醫學科技研究所",
-        "course_name_snapshot": "智慧長照實習",
-        "credits_snapshot": 1.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": true,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_140f847d23610bb1",
+        "catalog_entry_id": "entry_5909f653dfd5ec0f",
         "opening_units": [
           "資訊工程學系"
         ],
@@ -121,18 +102,18 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_e4e313d7ff359afe",
+        "catalog_entry_id": "entry_eab89e0eb31e0180",
         "opening_units": [
           "醫學科技研究所"
         ],
         "opening_unit_snapshot": "醫學科技研究所",
-        "course_name_snapshot": "智慧長照實務",
-        "credits_snapshot": 3.0,
+        "course_name_snapshot": "長照智慧科技實務應用(一)",
+        "credits_snapshot": 2.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "",
+        "notes": "新增",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -140,7 +121,26 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_1604f6c05bd37112",
+        "catalog_entry_id": "entry_f1de6b6d59d9c362",
+        "opening_units": [
+          "醫學科技研究所"
+        ],
+        "opening_unit_snapshot": "醫學科技研究所",
+        "course_name_snapshot": "長照智慧科技實務應用(二)",
+        "credits_snapshot": 2.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "新增",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_d15bb4eac7d2712b",
         "opening_units": [
           "醫學科技研究所"
         ],
@@ -159,7 +159,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a25b69fa0f3c4d88",
+        "catalog_entry_id": "entry_54fddcbb8fc0a9b1",
         "opening_units": [
           "醫學科技研究所"
         ],
@@ -178,7 +178,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b2bbc9a1cf942ee8",
+        "catalog_entry_id": "entry_f7220827b61fdd7d",
         "opening_units": [
           "後醫學系"
         ],
@@ -197,7 +197,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_9a2f033fde368a14",
+        "catalog_entry_id": "entry_4d15cbcaa6258332",
         "opening_units": [
           "人科學程"
         ],
@@ -216,7 +216,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_47313d386e2ca270",
+        "catalog_entry_id": "entry_7d259d2bc76b1db6",
         "opening_units": [
           "高雄醫學大學心理學系"
         ],
@@ -235,20 +235,20 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_5b44f1c344839454",
+        "catalog_entry_id": "entry_1645aad5ec6885b7",
         "opening_units": [
-          "後醫學系"
+          "護理學系"
         ],
-        "opening_unit_snapshot": "後醫學系",
+        "opening_unit_snapshot": "護理學系",
         "course_name_snapshot": "深睡的力量: 揭開睡眠與健康的面紗",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "",
+        "notes": "修改為護理學系",
         "source_page": 1,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       }
@@ -291,7 +291,7 @@
         }
       ],
       "completion_summary": {
-        "model_status": "complete",
+        "model_status": "partial",
         "minimum_total_credits": 9.0,
         "minimum_core_credits": null,
         "maximum_core_credits": null,
@@ -311,11 +311,7 @@
     ],
     "institutional_policy_applied_rule_ids": [],
     "review": {
-      "method": "random_sampled_simple_logic",
-      "policy_version": "simple-logic-v1",
-      "audit_path": "data/ai-review/115-1.json",
-      "candidate_count": 77,
-      "sample_size": 3
+      "carry_forward_status": "evidence_changed"
     }
   }
 }

@@ -85,7 +85,9 @@ ClearGrad 或其他 consumer 應固定 academic version 或 release、檢查 man
 
 `completion_summary.model_status` 只有在 `complete` 時才能單獨用於自動判定。`ai_approved` 的普通規則模型可為 `complete`，但 consumer 仍可依產品風險政策要求人工 `approved`。`partial` 表示仍有 `manual_requirements` 或尚待目標式審核；`conflicted` 表示官方文件本身有未解衝突，此時相應 minimum 為 `null`，UI 必須顯示「需人工確認」。AI 聯盟五學程另保存五向度各至少一門、總學分 15、TAICA 證明的系外 9／聯盟課程 8 學分門檻，以及認抵上限。
 
-抽樣稽核保存在 `data/ai-review/115-1.json`；其候選數、候選 ID 集合 hash、三份樣本 PDF/text hash 或所選版本只要改變，build 就會 fail closed。其餘待審項目會輸出到 `reports/manual-review-115-1.json`。
+抽樣稽核保存在 `data/ai-review/115-1.json`。使用 `carry_forward` 時，先驗證原始快照、候選集合與樣本，再逐筆比對證據。舊快照不可信時中止建置；證據改變或未入選的學程不沿用原認可。待審項目輸出到 `reports/manual-review-115-1.json`。
+
+[115-1 第 8 修訂核對表](reports/program-review-115-1-r8.md) 說明本次文件異動。若有 `approval_credit_schedule`，請以學生「核准修習學期」判定學分門檻；`applications_close_on` 是停止受理新申請的日期，不取消原修習資格。課程列的 `credit_value_kind: counting_cap` 表示採計上限，應按實得學分採計，不能直接累加上限。
 
 `manual_requirements.requirement_context` 區分 `program_completion`、`certificate`、`credit_recognition` 與 `program_application`。證書、抵免或申請程序不得反向阻擋一般學程完成；consumer 只在對應情境才評估該 context。`completion_summary` 另列各類人工規則旗標，避免把「可申請抵免」誤當每位學生都必須完成的條件。
 

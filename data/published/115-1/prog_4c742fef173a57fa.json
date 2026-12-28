@@ -9,37 +9,37 @@
   "responsible_unit": "西灣學院",
   "coordinator": "林季怡教授",
   "program_website": "https://cm-siwan.nsysu.edu.tw/p/406-1353-351018,r5482.php?Lang=zh-tw",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20251223150018269.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/2026122211164277.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20251223150018269.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "7f7f8bef5fc23e23e4fc26db53a98590e476387af8006a6551dd14f840995dfa",
-    "normalized_text_sha256": "595815691d9d632320531286af070aff8b42f01ea40f3006b28fe3828e0446c6",
+    "pdf_url": "http://140.117.153.69/ctdr/files/2026122211164277.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "e14b39a322f07d81c0f0882eb56c2226a9559c197184fb1856171e54c9e513d5",
+    "normalized_text_sha256": "069b094ad8bb4343e08fc3d5036cebf4d427229da0e4bdd1b40cb113b8f0d9cd",
     "http": {
       "status": 200,
-      "etag": "\"3c448-6469918ae4641\"",
-      "last_modified": "Tue, 23 Dec 2025 07:00:18 GMT",
-      "content_length": 246856
+      "etag": "\"2d9a3-6633067403157\"",
+      "last_modified": "Tue, 22 Dec 2026 03:16:42 GMT",
+      "content_length": 186787
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
     }
   },
-  "review_status": "ai_approved",
+  "review_status": "needs_review",
   "rules": {
     "kind": "manual_review",
-    "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+    "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "114-1",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c8092a80d832fc0d",
+      "catalog_entry_id": "entry_757cf516c7025f9a",
       "opening_units": [
         "博雅中心"
       ],
@@ -58,13 +58,13 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_b844f0e9bfbf1066",
+      "catalog_entry_id": "entry_24cb5bd03ddbd76b",
       "opening_units": [
         "博雅中心"
       ],
       "opening_unit_snapshot": "博雅中心",
       "course_name_snapshot": "雙向交響:當科技遇見人文",
-      "credits_snapshot": 3.0,
+      "credits_snapshot": 2.0,
       "requirement_group": "core",
       "requirement_section": "core",
       "requirement_label": null,
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9be02dd80e6e59c9",
+      "catalog_entry_id": "entry_36541106730b7d4c",
       "opening_units": [
         "博雅中心"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_b0475e615e0971bd",
+      "catalog_entry_id": "entry_ff06d9da31a3f700",
       "opening_units": [
         "博雅中心"
       ],
@@ -115,13 +115,13 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_d2ab54e3c6a3fc3a",
+      "catalog_entry_id": "entry_59015bf63e8ff6e0",
       "opening_units": [
         "博雅中心"
       ],
       "opening_unit_snapshot": "博雅中心",
       "course_name_snapshot": "射擊運動與硬體科技",
-      "credits_snapshot": 3.0,
+      "credits_snapshot": 2.0,
       "requirement_group": "core",
       "requirement_section": "core",
       "requirement_label": null,
@@ -134,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_e2d7f0762c44bf56",
+      "catalog_entry_id": "entry_aa163af5093e068c",
       "opening_units": [
         "博雅中心"
       ],
@@ -153,7 +153,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_abc3329ac2a84981",
+      "catalog_entry_id": "entry_ca25ad3d6451eadd",
       "opening_units": [
         "博雅中心"
       ],
@@ -172,12 +172,12 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_927e6109c7aad4b2",
+      "catalog_entry_id": "entry_fea6503ada81f57d",
       "opening_units": [
-        "教育部 AI聯盟",
+        "教育部AI 聯盟",
         "博雅中心"
       ],
-      "opening_unit_snapshot": "教育部 AI聯盟 / 博雅中心",
+      "opening_unit_snapshot": "教育部AI 聯盟 / 博雅中心",
       "course_name_snapshot": "人工智慧導論",
       "credits_snapshot": 3.0,
       "requirement_group": "core",
@@ -192,12 +192,12 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_01d35a1c0d41eb9d",
+      "catalog_entry_id": "entry_3182f9b082d39cbd",
       "opening_units": [
-        "教育部 AI聯盟",
+        "教育部AI 聯盟",
         "博雅中心"
       ],
-      "opening_unit_snapshot": "教育部 AI聯盟 / 博雅中心",
+      "opening_unit_snapshot": "教育部AI 聯盟 / 博雅中心",
       "course_name_snapshot": "基礎程式設計(C++)",
       "credits_snapshot": 3.0,
       "requirement_group": "core",
@@ -212,12 +212,12 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7492ded0ab22df11",
+      "catalog_entry_id": "entry_0287cdd7d2f268d5",
       "opening_units": [
-        "教育部 AI聯盟",
+        "教育部AI 聯盟",
         "博雅中心"
       ],
-      "opening_unit_snapshot": "教育部 AI聯盟 / 博雅中心",
+      "opening_unit_snapshot": "教育部AI 聯盟 / 博雅中心",
       "course_name_snapshot": "統計學暨實習",
       "credits_snapshot": 4.0,
       "requirement_group": "core",
@@ -232,12 +232,12 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_55d391beb6c8641e",
+      "catalog_entry_id": "entry_7925c862809a7728",
       "opening_units": [
-        "教育部 AI聯盟",
+        "教育部AI 聯盟",
         "博雅中心"
       ],
-      "opening_unit_snapshot": "教育部 AI聯盟 / 博雅中心",
+      "opening_unit_snapshot": "教育部AI 聯盟 / 博雅中心",
       "course_name_snapshot": "生成式人工智慧與機器學習導論",
       "credits_snapshot": 3.0,
       "requirement_group": "core",
@@ -252,7 +252,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_3efe43f5e595c95a",
+      "catalog_entry_id": "entry_eda47d4631da95e6",
       "opening_units": [
         "教育部AI 聯盟",
         "博雅中心"
@@ -272,7 +272,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_d6e0a31f0b4c818a",
+      "catalog_entry_id": "entry_12ab033d1eacd301",
       "opening_units": [
         "教育部AI 聯盟",
         "博雅中心"
@@ -292,7 +292,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_d85c29bd0570d963",
+      "catalog_entry_id": "entry_3746d983a57fbc21",
       "opening_units": [
         "教育部AI 聯盟",
         "博雅中心"
@@ -306,13 +306,13 @@
       "program_course_name_snapshot": null,
       "notes": "〈人工智慧自然語言技術〉博雅向度四",
       "source_page": 1,
-      "evidence_match": false,
+      "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_8f7f0dbd4a0af0b8",
+      "catalog_entry_id": "entry_6f1a3eee9d125ab1",
       "opening_units": [
         "教育部AI 聯盟",
         "博雅中心"
@@ -332,7 +332,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_00edcdbca3189ed4",
+      "catalog_entry_id": "entry_9bbd65bfc43af277",
       "opening_units": [
         "教育部AI 聯盟"
       ],
@@ -351,7 +351,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a59d2b434d2b8150",
+      "catalog_entry_id": "entry_0ce95cd31a1e3390",
       "opening_units": [
         "教育部AI 聯盟"
       ],
@@ -370,7 +370,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_5199f928ed5daac8",
+      "catalog_entry_id": "entry_869434a0222aa460",
       "opening_units": [
         "跨校選課"
       ],
@@ -389,7 +389,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c70206d5b7c3274e",
+      "catalog_entry_id": "entry_931c616352bad7e6",
       "opening_units": [
         "跨校選課"
       ],
@@ -408,26 +408,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_ab9524b733416e13",
-      "opening_units": [
-        "博雅中心"
-      ],
-      "opening_unit_snapshot": "博雅中心",
-      "course_name_snapshot": "智慧農業",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "博雅向度六",
-      "source_page": 2,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_ebbcaa7b5804b8fc",
+      "catalog_entry_id": "entry_aa040a1c20b39a6c",
       "opening_units": [
         "博雅中心"
       ],
@@ -446,7 +427,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_55c74983977495c3",
+      "catalog_entry_id": "entry_1055f02600c92b2f",
       "opening_units": [
         "博雅中心"
       ],
@@ -465,7 +446,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_66448d3874cb6df5",
+      "catalog_entry_id": "entry_e72169e34b33de57",
       "opening_units": [
         "博雅中心"
       ],
@@ -484,12 +465,12 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_68e1e4c63549633a",
+      "catalog_entry_id": "entry_8b3e879cce053af2",
       "opening_units": [
         "博雅中心"
       ],
       "opening_unit_snapshot": "博雅中心",
-      "course_name_snapshot": "故事創意與 AI 繪本創作",
+      "course_name_snapshot": "故事創意與AI 繪本創作",
       "credits_snapshot": 3.0,
       "requirement_group": "elective",
       "requirement_section": "elective",
@@ -503,7 +484,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c7d7d9e4d10ce3a2",
+      "catalog_entry_id": "entry_8a29f28e9fded8d7",
       "opening_units": [
         "博雅中心"
       ],
@@ -522,7 +503,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f44fb8f1985c5216",
+      "catalog_entry_id": "entry_8c08062a6e421493",
       "opening_units": [
         "博雅中心"
       ],
@@ -541,7 +522,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c79057ab8155e37a",
+      "catalog_entry_id": "entry_37776041f42f40a2",
       "opening_units": [
         "博雅中心"
       ],
@@ -560,7 +541,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_2d68ee1bcc395caf",
+      "catalog_entry_id": "entry_974e6f9eec8497d9",
       "opening_units": [
         "博雅中心"
       ],
@@ -579,7 +560,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_16ba04867774bc8d",
+      "catalog_entry_id": "entry_5f43555db5769322",
       "opening_units": [
         "博雅中心"
       ],
@@ -598,7 +579,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_06c6a5ae22ec271a",
+      "catalog_entry_id": "entry_48cb41b13a56fc6b",
       "opening_units": [
         "博雅中心"
       ],
@@ -617,7 +598,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_e28f8b02ba40a7a2",
+      "catalog_entry_id": "entry_319eab590a6651cc",
       "opening_units": [
         "基礎中心"
       ],
@@ -636,7 +617,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f3a9ba63efaf7d53",
+      "catalog_entry_id": "entry_7d7433f5ecfacfe8",
       "opening_units": [
         "基礎中心"
       ],
@@ -655,7 +636,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a6526fdf8f28d733",
+      "catalog_entry_id": "entry_85566e027decea4f",
       "opening_units": [
         "基礎中心"
       ],
@@ -727,8 +708,21 @@
         "validation_status": "source_text_match"
       }
     ],
+    "manual_requirements": [
+      {
+        "requirement_id": "requirement_61271bc65d3e44cf",
+        "kind": "manual_verification",
+        "requirement_type": "course_eligibility",
+        "description": "教育部 AI 聯盟其他課程可採計核心，請核對課程資格及聯盟實際開設學分數。",
+        "verification_mode": "manual_review",
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "教育部AI 聯盟 其他課程(屬性含大學部、研究所, 型態含封閉式、鏡像課程/條件式、 衛星課程等) 依聯盟開 設學分數 可採計為本微學程 之核心課程",
+        "validation_status": "source_text_match"
+      }
+    ],
     "completion_summary": {
-      "model_status": "complete",
+      "model_status": "partial",
       "minimum_total_credits": 9.0,
       "minimum_core_credits": 3.0,
       "maximum_core_credits": null,
@@ -736,8 +730,8 @@
       "minimum_core_courses": null,
       "minimum_elective_courses": null,
       "has_conditional_requirements": false,
-      "has_manual_requirements": false,
-      "has_completion_manual_requirements": false,
+      "has_manual_requirements": true,
+      "has_completion_manual_requirements": true,
       "has_certificate_requirements": false,
       "has_credit_recognition_requirements": false,
       "has_unresolved_conflicts": false
@@ -748,10 +742,6 @@
   ],
   "institutional_policy_applied_rule_ids": [],
   "review": {
-    "method": "random_sampled_simple_logic",
-    "policy_version": "simple-logic-v1",
-    "audit_path": "data/ai-review/115-1.json",
-    "candidate_count": 77,
-    "sample_size": 3
+    "carry_forward_status": "evidence_changed"
   }
 }

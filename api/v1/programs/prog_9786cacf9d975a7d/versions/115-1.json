@@ -9,37 +9,37 @@
   "responsible_unit": "材光系",
   "coordinator": "蔣酉旺教授",
   "program_website": "https://moes.nsysu.edu.tw/p/406-1206-348313,r2353.php?Lang=zh-tw",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20260701140437127.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/20261222111156934.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20260701140437127.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "8ec6c7b958eccced876d2e7f88366ea02aa8a9198e81ccd34c4e35708d2a36d5",
-    "normalized_text_sha256": "4f0eb5029547499cd3cb563024ece01ff0d442807582fb779c3ce8b7145a9fcf",
+    "pdf_url": "http://140.117.153.69/ctdr/files/20261222111156934.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "0113d82e10fee15195f98b530d80162f37be1c326bef44607c48be92663d7ff9",
+    "normalized_text_sha256": "4df5c5589b407093fd61661df1161461350ee92182ea4469d5aca9ee9712ab52",
     "http": {
       "status": 200,
-      "etag": "\"1944c-655867761414f\"",
-      "last_modified": "Wed, 01 Jul 2026 06:04:37 GMT",
-      "content_length": 103500
+      "etag": "\"1e88e-66330564139b6\"",
+      "last_modified": "Tue, 22 Dec 2026 03:11:56 GMT",
+      "content_length": 125070
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
     }
   },
-  "review_status": "ai_approved",
+  "review_status": "needs_review",
   "rules": {
     "kind": "manual_review",
-    "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+    "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "114-2",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a0b72443fc559f72",
+      "catalog_entry_id": "entry_49eb93fe2a1c2369",
       "opening_units": [
         "材光系"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_849705c0eadb23aa",
+      "catalog_entry_id": "entry_239407107f3b8a0f",
       "opening_units": [
         "材光系"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_73072929e3ee5d42",
+      "catalog_entry_id": "entry_f3dc07c49a091def",
       "opening_units": [
         "材光系"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_2a526e4bed68909d",
+      "catalog_entry_id": "entry_d2f1979c104ccc49",
       "opening_units": [
         "材光系"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_860aba363c79ebdb",
+      "catalog_entry_id": "entry_623fd1b628159b75",
       "opening_units": [
         "機電系"
       ],
@@ -134,7 +134,64 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a2d8ca61416dd11d",
+      "catalog_entry_id": "entry_de0957d50c066b91",
+      "opening_units": [
+        "材光系"
+      ],
+      "opening_unit_snapshot": "材光系",
+      "course_name_snapshot": "半導體物理導論",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_204ff0f82292775a",
+      "opening_units": [
+        "材光系"
+      ],
+      "opening_unit_snapshot": "材光系",
+      "course_name_snapshot": "材料顯微分析技術",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_bffe2dcf1d1b1e92",
+      "opening_units": [
+        "材光系"
+      ],
+      "opening_unit_snapshot": "材光系",
+      "course_name_snapshot": "材料顯微分析實驗",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_1a7ddba51b4ad0b2",
       "opening_units": [
         "光電碩"
       ],
@@ -153,7 +210,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_dee3706c68ddeb35",
+      "catalog_entry_id": "entry_bb805bed30a2347a",
       "opening_units": [
         "機電碩"
       ],
@@ -172,7 +229,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_0d57d83ff99e12d6",
+      "catalog_entry_id": "entry_b7bb9d96fe8318ee",
       "opening_units": [
         "機電碩"
       ],
@@ -196,6 +253,18 @@
     "minimum_total_credits": 9.0,
     "minimum_outside_home_department_credits": 3.0,
     "credit_constraints": [
+      {
+        "constraint_id": "constraint_e4e3ec6325db6e04",
+        "kind": "minimum_credits",
+        "scope": {
+          "kind": "program"
+        },
+        "minimum_credits": 9.0,
+        "requirement_context": "program_completion",
+        "source_page": 2,
+        "source_text": "總學分數:至少 9 學分",
+        "validation_status": "source_text_match"
+      },
       {
         "constraint_id": "constraint_312ba592cce58c5d",
         "kind": "minimum_credits",
@@ -230,45 +299,56 @@
         "source_page": 1,
         "source_text": "核心課程學分數: 6 學分",
         "validation_status": "source_text_match"
-      },
-      {
-        "constraint_id": "constraint_e4e3ec6325db6e04",
-        "kind": "minimum_credits",
-        "scope": {
-          "kind": "program"
-        },
-        "minimum_credits": 9.0,
-        "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "總學分數:至少 9 學分",
-        "validation_status": "source_text_match"
       }
     ],
     "completion_summary": {
-      "model_status": "complete",
+      "model_status": "partial",
       "minimum_total_credits": 9.0,
       "minimum_core_credits": 6.0,
       "maximum_core_credits": null,
       "minimum_elective_credits": null,
       "minimum_core_courses": null,
       "minimum_elective_courses": null,
-      "has_conditional_requirements": false,
-      "has_manual_requirements": false,
-      "has_completion_manual_requirements": false,
+      "has_conditional_requirements": true,
+      "has_manual_requirements": true,
+      "has_completion_manual_requirements": true,
       "has_certificate_requirements": false,
       "has_credit_recognition_requirements": false,
       "has_unresolved_conflicts": false
-    }
+    },
+    "manual_requirements": [
+      {
+        "requirement_id": "requirement_90ccb7aaf609566f",
+        "kind": "manual_verification",
+        "requirement_type": "student_condition",
+        "description": "請核對學程核准修習學期：114-2 起為 9 學分，116-1 起為 12 學分。",
+        "verification_mode": "manual_review",
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "總學分數:至少 12 學分 (自 116學年度第 1學期起核准修習學生適用)",
+        "validation_status": "source_text_match"
+      }
+    ]
   },
+  "approval_credit_schedule": [
+    {
+      "from_approval_semester": "114-2",
+      "minimum_total_credits": 9.0,
+      "source_page": 2,
+      "source_text": "總學分數:至少 9 學分"
+    },
+    {
+      "from_approval_semester": "116-1",
+      "minimum_total_credits": 12.0,
+      "source_page": 1,
+      "source_text": "總學分數:至少 12 學分 (自 116學年度第 1學期起核准修習學生適用)"
+    }
+  ],
   "institutional_policy_ids": [
     "nsysu_program_policy_2026_08_16"
   ],
   "institutional_policy_applied_rule_ids": [],
   "review": {
-    "method": "random_sampled_simple_logic",
-    "policy_version": "simple-logic-v1",
-    "audit_path": "data/ai-review/115-1.json",
-    "candidate_count": 77,
-    "sample_size": 3
+    "carry_forward_status": "evidence_changed"
   }
 }

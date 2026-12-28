@@ -9,37 +9,37 @@
   "responsible_unit": "海事所",
   "coordinator": "蔡宏政教授",
   "program_website": "https://pam.nsysu.edu.tw/p/404-1234-348659.php?Lang=zh-tw",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20250527102513576.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/20261222111623488.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20250527102513576.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "8acad1fd7439589f56bbe6d944cb4ce3fe202b200b18e419c827699d55b579f7",
-    "normalized_text_sha256": "83bb705d8549fd2867f75c00273479a17a98c0fc2c87a1618b22c65755f2a0db",
+    "pdf_url": "http://140.117.153.69/ctdr/files/20261222111623488.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "e9ecbf69b68861d1b20c5dabf03061d38bafabcebd297a481f9fddd827279e35",
+    "normalized_text_sha256": "ff52cdf32520c7bce407151a70e94e6f3aefce1439659001798fca039063c8e5",
     "http": {
       "status": 200,
-      "etag": "\"2a595-63614c63fe6c9\"",
-      "last_modified": "Tue, 27 May 2025 02:25:13 GMT",
-      "content_length": 173461
+      "etag": "\"206d2-663306624a86b\"",
+      "last_modified": "Tue, 22 Dec 2026 03:16:23 GMT",
+      "content_length": 132818
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
     }
   },
-  "review_status": "ai_approved",
+  "review_status": "needs_review",
   "rules": {
     "kind": "manual_review",
-    "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+    "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "113-2",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a18813ef455b2947",
+      "catalog_entry_id": "entry_ab1e7c748d7315e5",
       "opening_units": [
         "海工碩"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f123f8c3ef657124",
+      "catalog_entry_id": "entry_2c3fb30f3058944b",
       "opening_units": [
         "海事碩"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7f11a892d92da9c5",
+      "catalog_entry_id": "entry_37113f7f19e1e3f7",
       "opening_units": [
         "公事所"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a93d5d4553129677",
+      "catalog_entry_id": "entry_de419e40785f5ee2",
       "opening_units": [
         "公事所"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_31d1692babacd814",
+      "catalog_entry_id": "entry_60290a0e09722ed7",
       "opening_units": [
         "公事所"
       ],
@@ -134,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_8cb450920bc888f4",
+      "catalog_entry_id": "entry_7c411ee0688a707b",
       "opening_units": [
         "社科院跨院選修"
       ],
@@ -153,7 +153,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_84939130cf4fb023",
+      "catalog_entry_id": "entry_9f560183d271bd85",
       "opening_units": [
         "公事所"
       ],
@@ -172,7 +172,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_0d4e2db3fb087748",
+      "catalog_entry_id": "entry_92daae4e98206c9a",
       "opening_units": [
         "公事所"
       ],
@@ -191,7 +191,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_4c8f00000b3dfaf0",
+      "catalog_entry_id": "entry_e4564962c37d75d4",
       "opening_units": [
         "公事所"
       ],
@@ -210,7 +210,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_517d52b913b54edf",
+      "catalog_entry_id": "entry_5bbf8c86dd59513e",
       "opening_units": [
         "企管系",
         "博雅向度六"
@@ -222,7 +222,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "新增開課單位",
+      "notes": "",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -230,7 +230,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c5e2bc9e0b49fd61",
+      "catalog_entry_id": "entry_6be70883c343b8fd",
       "opening_units": [
         "管理學院"
       ],
@@ -249,7 +249,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_bea2f52100b73164",
+      "catalog_entry_id": "entry_6ec00f64d61f1025",
       "opening_units": [
         "管理學院"
       ],
@@ -268,7 +268,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_dde9c10a296b08a9",
+      "catalog_entry_id": "entry_fd69243df80d7255",
       "opening_units": [
         "西灣學院"
       ],
@@ -287,7 +287,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_d6e3afa99065d4dd",
+      "catalog_entry_id": "entry_40baedd8a190e64b",
       "opening_units": [
         "西灣學院"
       ],
@@ -306,7 +306,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f95ee84a71e1c5c4",
+      "catalog_entry_id": "entry_f01242a495adebbf",
       "opening_units": [
         "西灣學院"
       ],
@@ -325,7 +325,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_2aace47ea3e1eea7",
+      "catalog_entry_id": "entry_67554e55ce7ceaf0",
       "opening_units": [
         "離岸風電類"
       ],
@@ -344,7 +344,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_8443f9cdb72a7910",
+      "catalog_entry_id": "entry_3d89b442312d0b40",
       "opening_units": [
         "海工系"
       ],
@@ -363,7 +363,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_993fe0b5cf5ee046",
+      "catalog_entry_id": "entry_3bb2ae9e656b3c65",
       "opening_units": [
         "離岸風電碩"
       ],
@@ -374,7 +374,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "新增課程",
+      "notes": "",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -382,7 +382,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_03b8f2088bb4e9b1",
+      "catalog_entry_id": "entry_26ed9a7dc3c3ffc5",
       "opening_units": [
         "海科系"
       ],
@@ -393,7 +393,26 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "新增課程",
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_7cb8d277c44e3768",
+      "opening_units": [
+        "公事所"
+      ],
+      "opening_unit_snapshot": "公事所",
+      "course_name_snapshot": "能源轉型與氣候治理",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -455,7 +474,7 @@
       }
     ],
     "completion_summary": {
-      "model_status": "complete",
+      "model_status": "partial",
       "minimum_total_credits": 15.0,
       "minimum_core_credits": 9.0,
       "maximum_core_credits": null,
@@ -475,10 +494,6 @@
   ],
   "institutional_policy_applied_rule_ids": [],
   "review": {
-    "method": "random_sampled_simple_logic",
-    "policy_version": "simple-logic-v1",
-    "audit_path": "data/ai-review/115-1.json",
-    "candidate_count": 77,
-    "sample_size": 3
+    "carry_forward_status": "evidence_changed"
   }
 }

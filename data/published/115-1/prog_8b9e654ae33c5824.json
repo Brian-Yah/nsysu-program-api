@@ -9,21 +9,21 @@
   "responsible_unit": "化學系",
   "coordinator": "林渝亞助理教授",
   "program_website": "https://chem.nsysu.edu.tw/course/course-univ-value/",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20251223145225107.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/2026122211081860.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20251223145225107.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "1bebb7b1350a8f0e4a692e48b0ba04f86a789dee6547d7a9c104523b4839b78d",
-    "normalized_text_sha256": "b61965b19afbf2889abd776a62fefdd74c3929b1d347c9145d92f4bad0a199cc",
+    "pdf_url": "http://140.117.153.69/ctdr/files/2026122211081860.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "08a446531f84f7a7902c59b2b5c980e7283bdc2ff3d012f712f92593ecba5277",
+    "normalized_text_sha256": "b11f5526dce75d5f81be1d2bce3f5ac6eddb32fe5579749197fabf54697e58ce",
     "http": {
       "status": 200,
-      "etag": "\"370dd-64698fc7afcf9\"",
-      "last_modified": "Tue, 23 Dec 2025 06:52:25 GMT",
-      "content_length": 225501
+      "etag": "\"288ce-663304935cf70\"",
+      "last_modified": "Tue, 22 Dec 2026 03:08:18 GMT",
+      "content_length": 166094
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
@@ -35,11 +35,11 @@
     "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "114-1",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_ad3ed152c46ff81e",
+      "catalog_entry_id": "entry_d7bd1adf94c20c16",
       "opening_units": [
         "化學系"
       ],
@@ -50,7 +50,7 @@
       "requirement_section": "core",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "建議先修畢「有機化學(一)(二)」",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -58,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7ec975110ff68704",
+      "catalog_entry_id": "entry_9dc0aeefa03d3f12",
       "opening_units": [
         "化學系"
       ],
@@ -69,7 +69,7 @@
       "requirement_section": "core",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "「有機光譜概論」和「有機光譜學」之學分不得重複認列",
+      "notes": "1.「有機光譜概論」和「有機光譜學」之學分不得重複認列2. 建議具備有機化學基礎者選修。",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7dc0fee5187484d2",
+      "catalog_entry_id": "entry_34b72e578f295a19",
       "opening_units": [
         "化學碩"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_dae917d87b1cc15b",
+      "catalog_entry_id": "entry_5539dddb3f5d2013",
       "opening_units": [
         "海資系"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_80e638f3daa80666",
+      "catalog_entry_id": "entry_6cc0ff24c877b62a",
       "opening_units": [
         "化學碩"
       ],
@@ -126,7 +126,7 @@
       "requirement_section": "core",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "建議先修畢「有機化學(一)(二)」",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -134,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_57985ab999c2142d",
+      "catalog_entry_id": "entry_0b79a1932f9ce401",
       "opening_units": [
         "化學碩"
       ],
@@ -145,7 +145,7 @@
       "requirement_section": "core",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "1. 建議先修畢「有機化學(一)(二)」2. 英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -153,7 +153,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_063c3fc9e07fb8dd",
+      "catalog_entry_id": "entry_357f37100368eaaf",
       "opening_units": [
         "化學碩"
       ],
@@ -164,7 +164,7 @@
       "requirement_section": "core",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "1. 建議先修畢「有機化學(一)(二)」2. 英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -172,7 +172,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_54536ede780b24df",
+      "catalog_entry_id": "entry_aae2644159b93735",
       "opening_units": [
         "化學系"
       ],
@@ -183,7 +183,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "相同課名之學分僅認列一次",
+      "notes": "1. 相同課名之學分僅認列一次2. 海資系開設之生物化學為英語授課3.「生物化學(二)」建議先修畢「生物化學(一)」",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -191,7 +191,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_20cdcb87f2a72699",
+      "catalog_entry_id": "entry_5ceb803a99de70ad",
       "opening_units": [
         "化學系"
       ],
@@ -210,7 +210,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_82c8f93a7b3eec9a",
+      "catalog_entry_id": "entry_5f07a6723c7f4bda",
       "opening_units": [
         "生科系"
       ],
@@ -229,7 +229,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_16bfc8cdb4918773",
+      "catalog_entry_id": "entry_8589e49ff29c8ba9",
       "opening_units": [
         "生科系"
       ],
@@ -248,7 +248,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_cd549b21850e5ad9",
+      "catalog_entry_id": "entry_a0fab87475eefd6b",
       "opening_units": [
         "海資系"
       ],
@@ -267,7 +267,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_abb8167878294143",
+      "catalog_entry_id": "entry_2693f4c3c3014d33",
       "opening_units": [
         "海資系"
       ],
@@ -286,45 +286,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_fc910d08447e182c",
-      "opening_units": [
-        "化學系"
-      ],
-      "opening_unit_snapshot": "化學系",
-      "course_name_snapshot": "生物無機化學",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_294f95ae8a3fa70b",
-      "opening_units": [
-        "化學系"
-      ],
-      "opening_unit_snapshot": "化學系",
-      "course_name_snapshot": "生醫技術導論",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_ddda90fe7ba6118a",
+      "catalog_entry_id": "entry_bbc5e154a3e3c2b6",
       "opening_units": [
         "海資系"
       ],
@@ -343,26 +305,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_262bef6129fc3b15",
-      "opening_units": [
-        "海資系"
-      ],
-      "opening_unit_snapshot": "海資系",
-      "course_name_snapshot": "訊息傳遞與藥物開發概論",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_6abf6a2e94b9a817",
+      "catalog_entry_id": "entry_c72fe9eb4bd12787",
       "opening_units": [
         "海資系"
       ],
@@ -381,7 +324,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_974c07cb1ab287c1",
+      "catalog_entry_id": "entry_8e7bad4750346167",
       "opening_units": [
         "海資碩"
       ],
@@ -400,7 +343,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_b04c42cc3f3784b2",
+      "catalog_entry_id": "entry_d8f3e6d4c4634bdf",
       "opening_units": [
         "海資碩"
       ],
@@ -411,7 +354,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -419,7 +362,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_0b22cb87aa05e3d7",
+      "catalog_entry_id": "entry_0383c6fb952bbfba",
       "opening_units": [
         "海資碩"
       ],
@@ -430,7 +373,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -438,18 +381,37 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_175be444135ce30e",
+      "catalog_entry_id": "entry_619bcad7886a9e64",
       "opening_units": [
-        "生技醫藥碩"
+        "海資系"
       ],
-      "opening_unit_snapshot": "生技醫藥碩",
-      "course_name_snapshot": "生技醫藥研發與技術特論",
+      "opening_unit_snapshot": "海資系",
+      "course_name_snapshot": "訊息傳遞與藥物開發概論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "英語授課",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_9766cab33d05e01a",
+      "opening_units": [
+        "化學碩"
+      ],
+      "opening_unit_snapshot": "化學碩",
+      "course_name_snapshot": "細胞訊息傳遞及藥物設計",
       "credits_snapshot": 3.0,
       "requirement_group": "elective",
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -457,18 +419,18 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_4018b96f0c5a91bc",
+      "catalog_entry_id": "entry_9f9c54585d2099f8",
       "opening_units": [
-        "生技醫藥碩"
+        "化學碩"
       ],
-      "opening_unit_snapshot": "生技醫藥碩",
-      "course_name_snapshot": "大分子藥物開發特論",
+      "opening_unit_snapshot": "化學碩",
+      "course_name_snapshot": "抗癌藥物的合成、設計與活性機轉",
       "credits_snapshot": 3.0,
       "requirement_group": "elective",
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -476,7 +438,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a6f2e6733e75b3be",
+      "catalog_entry_id": "entry_7db7f0ef68ef4e79",
       "opening_units": [
         "生技醫藥碩"
       ],
@@ -495,7 +457,45 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_ddf26ed020e2ca8f",
+      "catalog_entry_id": "entry_05ae5718d8198903",
+      "opening_units": [
+        "生技醫藥碩"
+      ],
+      "opening_unit_snapshot": "生技醫藥碩",
+      "course_name_snapshot": "大分子藥物開發特論",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "英語授課",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_822034b267ab8451",
+      "opening_units": [
+        "生技醫藥碩"
+      ],
+      "opening_unit_snapshot": "生技醫藥碩",
+      "course_name_snapshot": "生技醫藥研發與技術特論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "英語授課",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_a60896e945daff38",
       "opening_units": [
         "生技醫藥碩"
       ],
@@ -506,7 +506,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -514,7 +514,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c03093c7d0b6f856",
+      "catalog_entry_id": "entry_a5f21b25a7fcfb3e",
       "opening_units": [
         "生技醫藥碩"
       ],
@@ -525,7 +525,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "英語授課",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -533,7 +533,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_046a270ab1f50f86",
+      "catalog_entry_id": "entry_0722bcf67f186a22",
       "opening_units": [
         "生技醫藥碩"
       ],
@@ -544,8 +544,8 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "英語授課",
+      "source_page": 2,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
@@ -557,6 +557,23 @@
     "minimum_total_credits": 15.0,
     "minimum_outside_home_department_credits": 6.0,
     "credit_constraints": [
+      {
+        "constraint_id": "constraint_043837f2cd91e784",
+        "kind": "maximum_counted_credits",
+        "scope": {
+          "kind": "catalog_entries",
+          "catalog_entry_ids": [
+            "entry_aae2644159b93735",
+            "entry_5f07a6723c7f4bda",
+            "entry_a0fab87475eefd6b"
+          ]
+        },
+        "maximum_counted_credits": 3.0,
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "相同課名之學分僅認列一次",
+        "validation_status": "source_text_match"
+      },
       {
         "constraint_id": "constraint_20e0d8f901c88438",
         "kind": "minimum_credits",
@@ -570,6 +587,39 @@
         "requirement_context": "program_completion",
         "source_page": 1,
         "source_text": "核心課程學分數: 9 學分",
+        "validation_status": "source_text_match"
+      },
+      {
+        "constraint_id": "constraint_baf3017918ea7b9f",
+        "kind": "maximum_counted_credits",
+        "scope": {
+          "kind": "catalog_entries",
+          "catalog_entry_ids": [
+            "entry_5ceb803a99de70ad",
+            "entry_8589e49ff29c8ba9",
+            "entry_2693f4c3c3014d33"
+          ]
+        },
+        "maximum_counted_credits": 3.0,
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "相同課名之學分僅認列一次",
+        "validation_status": "source_text_match"
+      },
+      {
+        "constraint_id": "constraint_db98d4ec77f8fb80",
+        "kind": "maximum_counted_credits",
+        "scope": {
+          "kind": "catalog_entries",
+          "catalog_entry_ids": [
+            "entry_9dc0aeefa03d3f12",
+            "entry_34b72e578f295a19"
+          ]
+        },
+        "maximum_counted_credits": 3.0,
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "有機光譜概論31.「有機光譜概論」和「有機光譜學」之學分不得重複認列",
         "validation_status": "source_text_match"
       },
       {
@@ -588,24 +638,8 @@
         },
         "minimum_credits": 6.0,
         "requirement_context": "program_completion",
-        "source_page": 1,
+        "source_page": 2,
         "source_text": "至少應有6學分不屬於學生本系所",
-        "validation_status": "source_text_match"
-      },
-      {
-        "constraint_id": "constraint_bd923f7c1dde3fd3",
-        "kind": "maximum_counted_credits",
-        "scope": {
-          "kind": "catalog_entries",
-          "catalog_entry_ids": [
-            "entry_7ec975110ff68704",
-            "entry_7dc0fee5187484d2"
-          ]
-        },
-        "maximum_counted_credits": 3.0,
-        "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "有機光譜概論3「有機光譜概論」和「有機光化學碩有機光譜學3譜學」之學分不得重複認列",
         "validation_status": "source_text_match"
       },
       {
@@ -616,14 +650,14 @@
         },
         "minimum_credits": 15.0,
         "requirement_context": "program_completion",
-        "source_page": 1,
+        "source_page": 2,
         "source_text": "總學分數:至少 15 學分",
         "validation_status": "source_text_match"
       }
     ],
     "no_double_count_constraints": [
       {
-        "constraint_id": "constraint_201cce6411dc9453",
+        "constraint_id": "constraint_0705745d5ebe2660",
         "kind": "no_double_count",
         "requirement_groups": [
           "core",
@@ -631,7 +665,7 @@
         ],
         "max_count_per_course": 1,
         "source_page": 1,
-        "source_text": "【114學年度第1學期起適用】 114.11.4 114學年度第1學期學分學程會議通過 114.12.9第186次教務會議通過 天然藥物合成學程新課程規劃表 開課單位 課 程 名 稱 學分數 備註 核 心 課 程 化學系 有機化學(三) 3 化學系 有機光譜概論 3 「有機光譜概論」和「有機光 化學碩 有機光譜學 3 譜學」之學分不得重複認列 海資系 生藥學 3 化學碩 高等有機化學 3 化學碩 物理有機化學 3 化學碩 天然物合成 3 核心課程學分數： 9 學分 選 修 化學系 生物化學(一) 3 化學系 生物化學(二) 3 生科系 生物化學(一) 3 相同課名之學分僅認列一次 生科系 生物化學(二) 3 海資系 生物化學(一) 3 海資系 生物化學(二) 3 化學系 生物無機化學 3 化學系 生醫技術導論 3 海資系 天然物化學概論 3 海資系 訊息傳遞與藥物開發概論 3 海資系 海洋化學光譜分析 3 海資碩 天然物化學（一） 3 海資碩 色層分析 3 海資碩 分子標靶與天然物開發 3 生技醫藥碩 生技醫藥研發與技術特論 3 生技醫藥碩 大分子藥物開發特論 3 生技醫藥碩 藥物化學（一） 3 生技醫藥碩 藥物開發通論 2 生技醫藥碩 分子藥物設計及合成 2 生技醫藥碩 抗癌藥物現狀與展望 2 總學分數：至少 15 學分 ※【整合學程】課程規劃至少15學分。",
+        "source_text": "【115學年度第1學期起適用】 115.11.3 115學年度第1學期學分學程會議通過 115.12.8第190次教務會議通過 天然藥物合成學程新課程規劃表 開課單位 課 程 名 稱 學分數 備註 核 心 課 程 化學系 有機化學(三) 3 建議先修畢「有機化學(一)(二)」 化學系 有機光譜概論 3 1.「有機光譜概論」和「有機光譜學」 之學分不得重複認列 化學碩 有機光譜學 3 2. 建議具備有機化學基礎者選修。",
         "validation_status": "source_text_match"
       }
     ],

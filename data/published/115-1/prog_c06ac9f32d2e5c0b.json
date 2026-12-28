@@ -9,21 +9,21 @@
   "responsible_unit": "社會系",
   "coordinator": "萬毓澤教授",
   "program_website": null,
-  "source_pdf": "http://140.117.153.69/ctdr/files/20260421102012373.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/20261222110912192.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20260421102012373.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "932f2b4e87f2788f7e5a479a3ce0fc50f20ecf358aee9b51be6099c1431afdc7",
-    "normalized_text_sha256": "666a255a0640c3f88466c12eb39de14238aa83414078a5addd1971747eb6f93c",
+    "pdf_url": "http://140.117.153.69/ctdr/files/20261222110912192.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "4fc5f5974c9b27ccb0b74a09eeb9ddbd02f031cb130a5461d771c73ce165459b",
+    "normalized_text_sha256": "43fff49790c136c03f449025f4087b44b774a01455eb9873ba31521f671d9369",
     "http": {
       "status": 200,
-      "etag": "\"25794-64fef0e163aad\"",
-      "last_modified": "Tue, 21 Apr 2026 02:20:12 GMT",
-      "content_length": 153492
+      "etag": "\"1ee16-663304c6f7b74\"",
+      "last_modified": "Tue, 22 Dec 2026 03:09:12 GMT",
+      "content_length": 126486
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
@@ -34,19 +34,17 @@
     "kind": "manual_review",
     "reason": "Extracted candidate awaits approval"
   },
-  "warnings": [
-    "academic_version_unknown"
-  ],
-  "selected_pdf_academic_version": null,
+  "warnings": [],
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_56a017df6bb1aba9",
+      "catalog_entry_id": "entry_de4c95249dd1119e",
       "opening_units": [
         "社會系"
       ],
       "opening_unit_snapshot": "社會系",
-      "course_name_snapshot": "解殖民社會與政治理論",
+      "course_name_snapshot": "解殖社會與政治理論",
       "credits_snapshot": 3.0,
       "requirement_group": "core",
       "requirement_section": "core",
@@ -60,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7a48e29220559176",
+      "catalog_entry_id": "entry_a476c379488207fb",
       "opening_units": [
         "社會系"
       ],
@@ -79,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_00bb5765f47d040d",
+      "catalog_entry_id": "entry_8e8c3fd53495b3e2",
       "opening_units": [
         "社科院"
       ],
@@ -98,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_bf261d5e599ac9e0",
+      "catalog_entry_id": "entry_179a15fb39108fe9",
       "opening_units": [
         "社會系"
       ],
@@ -117,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9a9e3fefa1ed5b1a",
+      "catalog_entry_id": "entry_74bf5b69a71a3b5c",
       "opening_units": [
         "社會系"
       ],
@@ -136,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_3e8ef26524383de2",
+      "catalog_entry_id": "entry_cb5c9ab5725c6146",
       "opening_units": [
         "社會系"
       ],
@@ -155,7 +153,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9434c6fc98c2489c",
+      "catalog_entry_id": "entry_7a2136ed9022b01f",
       "opening_units": [
         "社會系"
       ],
@@ -174,12 +172,31 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_44e9c81e23ffbc85",
+      "catalog_entry_id": "entry_c66b6f7b80c8e051",
       "opening_units": [
         "西灣學院博雅"
       ],
       "opening_unit_snapshot": "西灣學院博雅",
       "course_name_snapshot": "社會文化分析",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_cc41b936ac67eccb",
+      "opening_units": [
+        "社會系"
+      ],
+      "opening_unit_snapshot": "社會系",
+      "course_name_snapshot": "語言與文化(Language and Culture)",
       "credits_snapshot": 3.0,
       "requirement_group": "elective",
       "requirement_section": "elective",

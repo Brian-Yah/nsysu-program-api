@@ -35,6 +35,12 @@ python -m nsysu_program_api.cli --root . graduation-rules-build
 4. 排程沿用週一 11:41 的 graduation-rules-sync 合併部署，避免舊的畢業資料覆蓋線上版本；手動取消 dry run 且成功寫入則直接呼叫同一流程。若 Pages 失敗或排程延遲，修正後重跑 **Sync and deploy graduation rules API** 並核對線上 manifest 與學期 catalog。Pages 需 `pages: write`、`id-token: write`。程式碼或快照進 Git 不代表 Pages 已部署。
 5. ClearGrad 主站按 manifest 取得新版；公開靜態頁由 ClearGrad 的 Program catalog refresh 另行偵測更新。Vercel Hook 只設定在 ClearGrad，不放在此 API 專案。
 
+### 學程文件與生效日
+
+- [115-1 r8 來源覆核](../reports/program-review-115-1-r8.md) 列出新版 PDF、公告與既有快照的差異。巡檢沿用未變更的 0.4.0 抽取證據，變更內容用新版解析。調整解析器時須重新評估可相容的版本，禁止改寫舊證據的 parser version。
+- `carry_forward` 必須指向原始受稽核版本與快照摘要，不要隨每次 build 重新鎖定 latest。原始候選集、樣本或快照驗證失敗時停止；逐筆證據不一致時撤下舊的 AI 認可。人工審核仍須獨立進行。
+- 學程停收以臺灣時間判斷；核准門檻依學期判斷。即使 PDF 未變也要重算已公告的日期。巡檢僅允許符合原公告的狀態變更或符合已存時程的總學分變更。若出現新公告或其他規則異動，須另外查證。測試入口：`tests/test_program_patrol.py`、`tests/test_published_rules.py`。
+
 ## AI structured output
 
 一般模型產生、但未經稽核的 AI output 不會進 published。新增 provider adapter 時須：以環境變數讀 provider、model、key；把 program schema 的 rule 子結構作 structured-output JSON Schema；本地再次驗證；保存模型名稱、prompt/parser version、信心與 warnings；輸出只進 `data/extracted`。

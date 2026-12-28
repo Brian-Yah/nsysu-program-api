@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-08-17T03:50:00Z",
+  "generated_at": "2026-12-28T13:26:39Z",
   "academic_version": "115-1",
-  "ai_approved_count": 77,
-  "manual_review_count": 65,
+  "ai_approved_count": 65,
+  "manual_review_count": 77,
   "programs": [
     {
       "program_id": "prog_b6ba18c54c2d55bc",
@@ -554,6 +554,25 @@
       ]
     },
     {
+      "program_id": "prog_3b2f1e51c2055242",
+      "name_zh": "企業社會責任學程",
+      "type": "integrated_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
       "program_id": "prog_258ec7dded99588b",
       "name_zh": "沉浸式體驗技術與應用學程  (★自113年2月1日起停止受理申請修讀學程)",
       "type": "integrated_program",
@@ -654,7 +673,7 @@
           "code": "no_double_count_constraints",
           "title": "有不得重複採計規則",
           "details": [
-            "【114學年度第1學期起適用】 114.11.4 114學年度第1學期學分學程會議通過 114.12.9第186次教務會議通過 天然藥物合成學程新課程規劃表 開課單位 課 程 名 稱 學分數 備註 核 心 課 程 化學系 有機化學(三) 3 化學系 有機光譜概論 3 「有機光譜概論」和「有機光 化學碩 有機光譜學 3 譜學」之學分不得重複認列 海資系 生藥學 3 化學碩 高等有機化學 3 化學碩 物理有機化學 3 化學碩 天然物合成 3 核心課程學分數： 9 學分 選 修 化學系 生物化學(一) 3 化學系 生物化學(二) 3 生科系 生物化學(一) 3 相同課名之學分僅認列一次 生科系 生物化學(二) 3 海資系 生物化學(一) 3 海資系 生物化學(二) 3 化學系 生物無機化學 3 化學系 生醫技術導論 3 海資系 天然物化學概論 3 海資系 訊息傳遞與藥物開發概論 3 海資系 海洋化學光譜分析 3 海資碩 天然物化學（一） 3 海資碩 色層分析 3 海資碩 分子標靶與天然物開發 3 生技醫藥碩 生技醫藥研發與技術特論 3 生技醫藥碩 大分子藥物開發特論 3 生技醫藥碩 藥物化學（一） 3 生技醫藥碩 藥物開發通論 2 生技醫藥碩 分子藥物設計及合成 2 生技醫藥碩 抗癌藥物現狀與展望 2 總學分數：至少 15 學分 ※【整合學程】課程規劃至少15學分。"
+            "【115學年度第1學期起適用】 115.11.3 115學年度第1學期學分學程會議通過 115.12.8第190次教務會議通過 天然藥物合成學程新課程規劃表 開課單位 課 程 名 稱 學分數 備註 核 心 課 程 化學系 有機化學(三) 3 建議先修畢「有機化學(一)(二)」 化學系 有機光譜概論 3 1.「有機光譜概論」和「有機光譜學」 之學分不得重複認列 化學碩 有機光譜學 3 2. 建議具備有機化學基礎者選修。"
           ],
           "additional_detail_count": 0
         },
@@ -662,7 +681,8 @@
           "code": "non_standard_credit_constraint",
           "title": "有上限、特定範圍或條件式學分規則",
           "details": [
-            "有機光譜概論3「有機光譜概論」和「有機光化學碩有機光譜學3譜學」之學分不得重複認列"
+            "相同課名之學分僅認列一次",
+            "有機光譜概論31.「有機光譜概論」和「有機光譜學」之學分不得重複認列"
           ],
           "additional_detail_count": 0
         },
@@ -670,8 +690,27 @@
           "code": "special_rule_text_in_course_note",
           "title": "課程備註含任選、上限或互斥文字",
           "details": [
-            "「有機光譜概論」和「有機光譜學」之學分不得重複認列"
+            "1.「有機光譜概論」和「有機光譜學」之學分不得重複認列2. 建議具備有機化學基礎者選修。"
           ],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_073d8adefd9a5904",
+      "name_zh": "地方創生與永續發展學程",
+      "type": "integrated_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
           "additional_detail_count": 0
         }
       ]
@@ -1039,9 +1078,7 @@
           "code": "manual_requirements",
           "title": "有需依學生情況或外部證明判斷的條件",
           "details": [
-            "[certificate] 1)學生必須參加五項與人權相關之課外活動,包括講座、座談會、會議、研討會、展覽或 其他公共節目。",
-            "[certificate] 2)學生必須通過實習、領導或參與學生倡議或社區項目,在人權領域從事至少十五小時的 持續工作。",
-            "[certificate] 3)學生必須提交一份關於他們在學習或實際工作中遇到的關鍵問題、挑戰或悖論的最終批 判性反思論文。"
+            "[certificate] 欲同時取得國立中山大學人權研究整合學程證書與 GHEA21 Human Rights Certificate 之同學,必須在任何機構修習五門人權課程。這些課程包含: 1. 一門人權法、政治、倡議或實務的入門課程; 2. 一門探討人權作為跨國或全球實務或現象的課程; 3. 一門以法學或政治學以外之視角所教授的課程; 兩門人權相關的線上課程、網路協同課程或暑期課程。 *以上項目或活動若包含在本學程任何課程之課綱設計中,亦得以採認。"
           ],
           "additional_detail_count": 0
         }
@@ -1080,6 +1117,25 @@
           "details": [
             "核 心 課 程 矽光子 原理 光電碩 光電子學(英) 3 各課程屬 性僅採計3 學分"
           ],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_50391c6493905567",
+      "name_zh": "淨零轉型與永續發展整合學程",
+      "type": "integrated_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
           "additional_detail_count": 0
         }
       ]
@@ -1402,6 +1458,25 @@
           "details": [
             "16 門：機器學習概論、機器學習、機器學習特論、機器學習導論、人工智慧倫理、法律與社會、高等深度學習、深度學習、影像處理"
           ],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_39c84b94b7185dbe",
+      "name_zh": "半導體科技管理學程",
+      "type": "integrated_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
           "additional_detail_count": 0
         }
       ]
@@ -1824,6 +1899,25 @@
       ]
     },
     {
+      "program_id": "prog_3b16fbc65930542d",
+      "name_zh": "地方創生與區域治理微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
       "program_id": "prog_caa6bbacbed75b3b",
       "name_zh": "永續管理微學程",
       "type": "micro_program",
@@ -1903,6 +1997,44 @@
         {
           "code": "not_active",
           "title": "學程不是啟用狀態",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_979e5a760ec15ab2",
+      "name_zh": "公共事務與企業社會責任微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_c163aff571ec5f40",
+      "name_zh": "看見臺灣海岸微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
           "details": [],
           "additional_detail_count": 0
         }
@@ -2054,6 +2186,25 @@
       ]
     },
     {
+      "program_id": "prog_4491f26d2bea5795",
+      "name_zh": "基礎醫學數位微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
       "program_id": "prog_9ea6f9f755665f20",
       "name_zh": "醫師科學家微學程 (★自115年8月1日起停開)",
       "type": "micro_program",
@@ -2126,6 +2277,25 @@
       ]
     },
     {
+      "program_id": "prog_9b0dfaa562ca5233",
+      "name_zh": "自然生物資產微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
       "program_id": "prog_9c8e67bbb0db56d7",
       "name_zh": "STREAM 永續發展培力微學程",
       "type": "micro_program",
@@ -2152,12 +2322,11 @@
       "type": "micro_program",
       "status": "active",
       "review_status": "needs_review",
-      "model_status": "conflicted",
+      "model_status": "partial",
       "reasons": [
         "entry_selection_constraints",
         "maximum_core_credits",
         "non_standard_credit_constraint",
-        "source_conflicts",
         "special_rule_text_in_course_note"
       ],
       "reason_details": [
@@ -2165,8 +2334,8 @@
           "code": "entry_selection_constraints",
           "title": "有任選／至少選課規則",
           "details": [
-            "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)",
-            "二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)"
+            "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)",
+            "二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)"
           ],
           "additional_detail_count": 0
         },
@@ -2180,16 +2349,7 @@
           "code": "non_standard_credit_constraint",
           "title": "有上限、特定範圍或條件式學分規則",
           "details": [
-            "至多海洋相關微學分課程"
-          ],
-          "additional_detail_count": 0
-        },
-        {
-          "code": "source_conflicts",
-          "title": "官方文件內有尚未解決的數量衝突",
-          "details": [
-            "selection.constraint_54a0369b9fba35e5.option_count: 候選值 7, 8",
-            "selection.constraint_dbe2ad40a9a86a06.option_count: 候選值 6, 5"
+            "至多及西灣學海洋相關微學分課程"
           ],
           "additional_detail_count": 0
         },
@@ -2197,8 +2357,13 @@
           "code": "special_rule_text_in_course_note",
           "title": "課程備註含任選、上限或互斥文字",
           "details": [
-            "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)",
-            "二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)"
+            "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)",
+            "應用科學維度,115-1新增 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)",
+            "人文社會維度,115-1新增 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)",
+            "人文社會維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)",
+            "自然科學維度 二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)",
+            "自然科學維度,115-1 新增 二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)",
+            "微學分採計上限，依實得學分計算"
           ],
           "additional_detail_count": 0
         }
@@ -2232,6 +2397,25 @@
           "details": [
             "微學分課程,至多1學分"
           ],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_4116c0d09c975649",
+      "name_zh": "智慧長照微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
           "additional_detail_count": 0
         }
       ]
@@ -2369,6 +2553,62 @@
       ]
     },
     {
+      "program_id": "prog_9786cacf9d975a7d",
+      "name_zh": "材料結構性質微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "manual_requirements",
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "manual_requirements",
+          "title": "有需依學生情況或外部證明判斷的條件",
+          "details": [
+            "[program_completion] 請核對學程核准修習學期：114-2 起為 9 學分，116-1 起為 12 學分。"
+          ],
+          "additional_detail_count": 0
+        },
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
+      "program_id": "prog_4c742fef173a57fa",
+      "name_zh": "生成式AI(人工智慧)素養微學程",
+      "type": "micro_program",
+      "status": "active",
+      "review_status": "needs_review",
+      "model_status": "partial",
+      "reasons": [
+        "manual_requirements",
+        "historical_evidence_changed"
+      ],
+      "reason_details": [
+        {
+          "code": "manual_requirements",
+          "title": "有需依學生情況或外部證明判斷的條件",
+          "details": [
+            "[program_completion] 教育部 AI 聯盟其他課程可採計核心，請核對課程資格及聯盟實際開設學分數。"
+          ],
+          "additional_detail_count": 0
+        },
+        {
+          "code": "historical_evidence_changed",
+          "title": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
+          "details": [],
+          "additional_detail_count": 0
+        }
+      ]
+    },
+    {
       "program_id": "prog_a39d576a08db534c",
       "name_zh": "海洋永續發展產業科技微學程",
       "type": "micro_program",
@@ -2439,15 +2679,13 @@
       "review_status": "needs_review",
       "model_status": "partial",
       "reasons": [
-        "parser_warning"
+        "outside_audit_sample"
       ],
       "reason_details": [
         {
-          "code": "parser_warning",
-          "title": "PDF 解析仍有警告",
-          "details": [
-            "academic_version_unknown"
-          ],
+          "code": "outside_audit_sample",
+          "title": "此版本尚未納入既有抽樣審核，需確認新版來源",
+          "details": [],
           "additional_detail_count": 0
         }
       ]

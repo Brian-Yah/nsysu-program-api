@@ -4,6 +4,7 @@ import hashlib
 import re
 import unicodedata
 from collections.abc import Iterable
+from copy import deepcopy
 
 TERM_ORDER = {"1": 1, "2": 2, "S": 3}
 
@@ -39,7 +40,8 @@ def select_applicable_rule_version(
         and key <= target_key
     ]
     if dated:
-        return max(dated, key=lambda item: item[0])[1], []
+        selected = max(dated, key=lambda item: item[0])[1]
+        return _approval_minimum(selected, dated, target_key)
 
     unknown = [version for version in usable if version.get("pdf_academic_version") is None]
     if len(unknown) == 1 and not any(
@@ -63,6 +65,56 @@ def select_applicable_rule_version(
         "courses": [],
         "requirements": {},
     }, ["no_structured_rule_version"]
+
+
+def _approval_minimum(selected: dict, dated: list, target_key: tuple) -> tuple[dict, list[str]]:
+    """A new table may defer its total credit threshold to a later approval cohort."""
+    def total(version):
+        return next((c for c in version["requirements"].get("credit_constraints", [])
+                     if c["kind"] == "minimum_credits" and c["scope"]["kind"] == "program"), None)
+
+    current = total(selected) if selected.get("requirements") else None
+    if not current:
+        return selected, []
+    start = re.search(
+        r"自(\d{3})學年度第([12])學期起核准修習學生適用",
+        re.sub(r"\s+", "", current.get("source_text", "")),
+    )
+    if not start:
+        return selected, []
+    effective = f"{start[1]}-{start[2]}"
+    earlier = [
+        v for k, v in sorted(dated, key=lambda pair: pair[0], reverse=True)
+        if k < academic_version_key(selected["pdf_academic_version"]) and v.get("requirements")
+    ]
+    previous = total(earlier[0]) if earlier else None
+    if not previous or "起核准修習" in re.sub(r"\s+", "", previous.get("source_text", "")):
+        return {"pdf_academic_version": None, "courses": [], "requirements": {}}, [
+            "ambiguous_approval_credit_baseline"
+        ]
+    result = deepcopy(selected)
+    result["approval_credit_schedule"] = [
+        {"from_approval_semester": version, "minimum_total_credits": rule["minimum_credits"],
+         "source_page": rule["source_page"], "source_text": rule["source_text"]}
+        for version, rule in ((earlier[0]["pdf_academic_version"], previous), (effective, current))
+    ]
+    rules = result["requirements"]
+    if target_key < academic_version_key(effective):
+        rules["minimum_total_credits"] = previous["minimum_credits"]
+        rules["credit_constraints"] = [
+            deepcopy(previous) if rule == current else rule for rule in rules["credit_constraints"]
+        ]
+    rules.setdefault("manual_requirements", []).append({
+        "requirement_id": _stable_id("requirement", "approval_semester", effective),
+        "kind": "manual_verification", "requirement_type": "student_condition",
+        "description": f"請核對學程核准修習學期：{earlier[0]['pdf_academic_version']} 起為"
+                       f" {previous['minimum_credits']:g} 學分，{effective} 起為 "
+                       f"{current['minimum_credits']:g} 學分。",
+        "verification_mode": "manual_review", "requirement_context": "program_completion",
+        **_evidence(current["source_page"], current["source_text"]),
+    })
+    finalize_completion_summary(rules)
+    return result, []
 
 
 def _compact(value: object) -> str:
@@ -820,11 +872,77 @@ def _all_table_courses(table_rows: list[dict]) -> list[dict]:
     return list(by_id.values())
 
 
+def _same_name_credit_caps(rows: list[dict]) -> list[dict]:
+    """Limit matching titles within a single explicitly annotated table block."""
+    caps = []
+    marker = re.compile(
+        r"(?:相同課名|同名課程|同課名)(?:之|的)?(?:學分)?(?:僅|只)(?:得|可)?(?:認列|採計|採認)(?:一|1)次"
+    )
+    fields = ("requirement_group", "requirement_section", "requirement_label")
+    end = 0
+    for index, row in enumerate(rows):
+        if index < end:
+            continue
+        note = _compact(row.get("notes"))
+        match = marker.match(re.sub(r"^\d+[.、]", "", note))
+        if not match or len(row.get("courses", [])) != 1:
+            continue
+        anchor = row["courses"][0]
+        title = _compact(anchor.get("course_name_snapshot"))
+        if not title:
+            continue
+        # PDF merged notes are stored on the first row only. Numbered parts
+        # may share this note, but each full title must have a separate cap.
+        part = r"\([一二三四五六七八九十0-9]+\)"
+        series = re.sub(part + "$", "", title)
+        groups: dict[str, list[dict]] = {}
+        for cursor, candidate in enumerate(rows[index:], index):
+            if (
+                candidate.get("table_id") != row.get("table_id")
+                or candidate.get("source_page") != row.get("source_page")
+                or len(candidate.get("courses", [])) != 1
+                or _compact(candidate.get("notes")) not in ("", note)
+            ):
+                break
+            course = candidate["courses"][0]
+            if any(course.get(f) != anchor.get(f) for f in fields):
+                break
+            name = _compact(course.get("course_name_snapshot"))
+            if name != title and not (
+                series != title and re.fullmatch(re.escape(series) + part, name)
+            ):
+                break
+            groups.setdefault(name, []).append(course)
+            end = cursor + 1
+        for entries in groups.values():
+            credits = entries[0].get("credits_snapshot")
+            units = {_compact(c.get("opening_unit_snapshot")) for c in entries}
+            if (
+                len(entries) < 2
+                or "" in units
+                or len(units) != len(entries)
+                or not isinstance(credits, (int, float))
+                or credits <= 0
+                or any(c.get("credits_snapshot") != credits for c in entries)
+            ):
+                continue
+            ids = [c["catalog_entry_id"] for c in entries]
+            caps.append(
+                _maximum_credit_constraint(
+                    {"kind": "catalog_entries", "catalog_entry_ids": ids},
+                    credits,
+                    int(row.get("source_page", 1)),
+                    match.group(),
+                )
+            )
+    return caps
+
+
 def _additional_credit_constraints(
     table_rows: list[dict], pages: list[tuple[int, str]]
 ) -> list[dict]:
     """Extract explicit caps and allocation rules outside scalar summaries."""
-    constraints: list[dict] = []
+    constraints = _same_name_credit_caps(table_rows)
     courses = _all_table_courses(table_rows)
 
     def add_maximum(
@@ -1163,6 +1281,20 @@ def extract_manual_requirements(pages: list[tuple[int, str]]) -> list[dict]:
     seen: set[tuple[str, str]] = set()
     for page, text in pages:
         page_display = _display_text(text)
+        # The dual certificate paragraph includes multiple numbered clauses.
+        # Keep the whole paragraph, separate from ordinary program completion.
+        certificate = re.search(
+            r"欲同時取得[^※]{1,100}GHEA21 Human Rights Certificate[^※]{1,450}亦得以採認。",
+            page_display,
+        )
+        if certificate:
+            detail = certificate.group()
+            requirements.append({
+                "requirement_id": _stable_id("requirement", "certificate", detail),
+                "kind": "manual_verification", "requirement_type": "certificate",
+                "description": detail, "verification_mode": "manual_review",
+                "requirement_context": "certificate", **_evidence(page, detail),
+            })
         certificate_page = bool(
             re.search(r"欲取得.{0,80}HumanRightsCertificate", _compact(text), re.I)
         )
@@ -1220,6 +1352,8 @@ def extract_manual_requirements(pages: list[tuple[int, str]]) -> list[dict]:
                     workshop_count = _manual_number(count_match.group("number"))
                     matches = [item for item in matches if item[0] != "activity_count"]
             for requirement_type, match in matches:
+                if certificate and requirement_type == "certificate" and "GHEA21" in compact:
+                    continue
                 if requirement_type in {"service_learning", "report", "approval"} and len(
                     fragment
                 ) > 500:
@@ -1286,6 +1420,20 @@ def extract_completion_requirements(
             existing.values(), key=lambda item: (item["source_page"], item["constraint_id"])
         )
     manual = extract_manual_requirements(version_pages)
+    # A variable-credit umbrella entry has no course ID or single credit value.
+    for row in table_rows:
+        evidence = row.get("rule_text", "")
+        if all(k in _compact(evidence) for k in (
+            "教育部AI聯盟", "其他課程", "依聯盟開設學分數", "可採計為本微學程之核心課程",
+        )):
+            manual.append({
+                "requirement_id": _stable_id("requirement", "alliance_core", evidence),
+                "kind": "manual_verification", "requirement_type": "course_eligibility",
+                "description": ("教育部 AI 聯盟其他課程可採計核心，"
+                                "請核對課程資格及聯盟實際開設學分數。"),
+                "verification_mode": "manual_review", "requirement_context": "program_completion",
+                **_evidence(row["source_page"], evidence),
+            })
     if manual:
         result["manual_requirements"] = manual
     return result

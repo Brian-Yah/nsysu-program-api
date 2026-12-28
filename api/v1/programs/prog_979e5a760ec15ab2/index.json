@@ -13,39 +13,39 @@
     "status": "active",
     "description": "企業社會責任(Corporate Social Responsibility, CSR)為企業永續新趨勢,許多議題與公共事務相關。本學程透過核心課程學習公共事務及企業社會責任、環境管理到永續發展之基礎理論,並規劃企業社會責任報告寫作等實務課程提供學生多元選擇。學程融合應用課程、典範企業參訪交流等實務課程,並加強國內外相關議題分析,理論與實務兼備,增加學生未來即戰力。",
     "responsible_unit": "公事所",
-    "coordinator": "郭瑞坤教授",
+    "coordinator": "蔡錦昌副教授",
     "program_website": "https://pam.nsysu.edu.tw/p/404-1234-234728.php?Lang=zh-tw",
-    "source_pdf": "http://140.117.153.69/ctdr/files/20260701140627400.pdf",
+    "source_pdf": "http://140.117.153.69/ctdr/files/2026122211132591.pdf",
     "academic_version": "115-1",
     "source": {
       "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-      "pdf_url": "http://140.117.153.69/ctdr/files/20260701140627400.pdf",
-      "retrieved_at": "2026-08-15T10:05:39Z",
-      "pdf_binary_sha256": "8e5c26ac3c274d08ceb4f3de06d5b93a308bccfe6da9bc4096553c06101c7d66",
-      "normalized_text_sha256": "043599f19107a536bcc727ee80820f07e8f4d6058a10e0cf87c2ce61a466ad70",
+      "pdf_url": "http://140.117.153.69/ctdr/files/2026122211132591.pdf",
+      "retrieved_at": "2026-12-28T13:17:05Z",
+      "pdf_binary_sha256": "97e64d3511e4774a511cc7a09c524937175d7ce74ba2c8e60139ad4c66496a13",
+      "normalized_text_sha256": "64bae9386c7e8492a67e0cc1f137fb837a19e67a7bc296647001b3f29a2a2020",
       "http": {
         "status": 200,
-        "etag": "\"4ef8d-655867df3e91b\"",
-        "last_modified": "Wed, 01 Jul 2026 06:06:27 GMT",
-        "content_length": 323469
+        "etag": "\"3282d-663305b826fc1\"",
+        "last_modified": "Tue, 22 Dec 2026 03:13:25 GMT",
+        "content_length": 206893
       },
-      "parser_version": "0.4.0",
+      "parser_version": "0.4.1",
       "extractor_versions": {
         "pypdf": "6.10.0",
         "pdfplumber": "0.11.9"
       }
     },
-    "review_status": "ai_approved",
+    "review_status": "needs_review",
     "rules": {
       "kind": "manual_review",
-      "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+      "reason": "Extracted candidate awaits approval"
     },
     "warnings": [],
-    "selected_pdf_academic_version": "114-2",
+    "selected_pdf_academic_version": "115-1",
     "course_catalog": [
       {
         "course_code": null,
-        "catalog_entry_id": "entry_ed3329d832744587",
+        "catalog_entry_id": "entry_37d2b80ac893e2f5",
         "opening_units": [
           "公事碩"
         ],
@@ -64,7 +64,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_8adcbbff11246340",
+        "catalog_entry_id": "entry_0254a3101d03e5a5",
         "opening_units": [
           "公事碩"
         ],
@@ -83,7 +83,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_484427fd6fca6610",
+        "catalog_entry_id": "entry_bcee6117ed03051b",
         "opening_units": [
           "公事碩"
         ],
@@ -102,7 +102,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_9592e7867e81955e",
+        "catalog_entry_id": "entry_19c7716eed319a8e",
         "opening_units": [
           "公事碩"
         ],
@@ -121,7 +121,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_172534a406108352",
+        "catalog_entry_id": "entry_864b462c449c46d0",
         "opening_units": [
           "公事碩"
         ],
@@ -134,13 +134,13 @@
         "program_course_name_snapshot": null,
         "notes": "",
         "source_page": 1,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_efe970f51a1d093b",
+        "catalog_entry_id": "entry_f95fb467f706431c",
         "opening_units": [
           "公事碩"
         ],
@@ -159,7 +159,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_aaa76d275ca14fb3",
+        "catalog_entry_id": "entry_b4f40517d9e50b38",
         "opening_units": [
           "公事碩"
         ],
@@ -178,7 +178,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a2baedfd5c84b6b1",
+        "catalog_entry_id": "entry_d1a607242af85878",
         "opening_units": [
           "公事碩"
         ],
@@ -197,7 +197,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_bedbe146a95ee90e",
+        "catalog_entry_id": "entry_d846f03b8accf3e6",
         "opening_units": [
           "公事碩"
         ],
@@ -216,7 +216,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_3b8247b42171f59c",
+        "catalog_entry_id": "entry_f1f60905ce247333",
         "opening_units": [
           "博雅向度六"
         ],
@@ -235,7 +235,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b6446d93d3b49553",
+        "catalog_entry_id": "entry_3a2869bfc3285785",
         "opening_units": [
           "公事碩"
         ],
@@ -254,7 +254,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_7608a53e2994e770",
+        "catalog_entry_id": "entry_280a1e73910b8088",
         "opening_units": [
           "公事碩"
         ],
@@ -267,13 +267,13 @@
         "program_course_name_snapshot": null,
         "notes": "",
         "source_page": 1,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_6105b8e44202f198",
+        "catalog_entry_id": "entry_9ff1e5bf9a25699b",
         "opening_units": [
           "公事碩"
         ],
@@ -292,7 +292,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_08792ddafbca23b7",
+        "catalog_entry_id": "entry_f67c962d74d99536",
         "opening_units": [
           "公事碩"
         ],
@@ -311,7 +311,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_4d9ebd5dcc1f5f14",
+        "catalog_entry_id": "entry_f67791f0847b06fe",
         "opening_units": [
           "公事碩"
         ],
@@ -330,7 +330,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_9208c9c6e0c95615",
+        "catalog_entry_id": "entry_63d7591db205bfa3",
         "opening_units": [
           "公事碩"
         ],
@@ -349,7 +349,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_0dae26bdcf673a79",
+        "catalog_entry_id": "entry_a26047cdf00000cd",
         "opening_units": [
           "公事碩"
         ],
@@ -368,7 +368,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_f64c38661a848c7a",
+        "catalog_entry_id": "entry_e9fc658feea53212",
         "opening_units": [
           "公事碩"
         ],
@@ -387,7 +387,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_b7161d9d1a7b03ce",
+        "catalog_entry_id": "entry_31393b799e7e6893",
         "opening_units": [
           "公事碩"
         ],
@@ -406,7 +406,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_326df9d9c814c820",
+        "catalog_entry_id": "entry_42d2c40ef9c821f7",
         "opening_units": [
           "公事碩"
         ],
@@ -425,7 +425,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_5d5e749e86a358a4",
+        "catalog_entry_id": "entry_3fca78f0beb5ea14",
         "opening_units": [
           "公事碩"
         ],
@@ -444,7 +444,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_402ebbd75df6a6e9",
+        "catalog_entry_id": "entry_ad9446f2d48eb7e0",
         "opening_units": [
           "管理學院"
         ],
@@ -463,7 +463,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a3ab7c966fbcf6a4",
+        "catalog_entry_id": "entry_4dbdc73466dfea6c",
         "opening_units": [
           "管理學院"
         ],
@@ -482,7 +482,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_dbc71a5376b5636e",
+        "catalog_entry_id": "entry_e3d235aef76258ee",
         "opening_units": [
           "藝管所"
         ],
@@ -501,7 +501,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_11899370d168b6c6",
+        "catalog_entry_id": "entry_5405f11c515a026a",
         "opening_units": [
           "博雅向度六"
         ],
@@ -520,7 +520,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_219db495707d8342",
+        "catalog_entry_id": "entry_d5ffda4d60e8fa83",
         "opening_units": [
           "博雅向度六"
         ],
@@ -539,7 +539,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_9965a36451ecb882",
+        "catalog_entry_id": "entry_458024a803ad5e0d",
         "opening_units": [
           "社科院"
         ],
@@ -558,12 +558,12 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_44c0645b19b74c90",
+        "catalog_entry_id": "entry_f1b64f1354be0464",
         "opening_units": [
           "社科院"
         ],
         "opening_unit_snapshot": "社科院",
-        "course_name_snapshot": "解析ESG及其相關應用",
+        "course_name_snapshot": "解析ESG 及其相關應用",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
@@ -577,7 +577,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_a9774c2e1b8c1631",
+        "catalog_entry_id": "entry_e4d74aa388b4162d",
         "opening_units": [
           "管理學院"
         ],
@@ -596,7 +596,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_207dfa8355be14e7",
+        "catalog_entry_id": "entry_be7e1583738915dd",
         "opening_units": [
           "管理學院"
         ],
@@ -615,7 +615,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_2e20410362257c82",
+        "catalog_entry_id": "entry_ab4163396ade62c4",
         "opening_units": [
           "國際經營學程"
         ],
@@ -634,7 +634,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_54cf99d442a6f236",
+        "catalog_entry_id": "entry_42a468781cb8eb3b",
         "opening_units": [
           "人管英語碩程"
         ],
@@ -653,7 +653,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_13afca909a72ca06",
+        "catalog_entry_id": "entry_74e1357d61bd2102",
         "opening_units": [
           "博雅向度四"
         ],
@@ -666,13 +666,13 @@
         "program_course_name_snapshot": null,
         "notes": "",
         "source_page": 2,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_61b7a7bba46ceb63",
+        "catalog_entry_id": "entry_68aa7b6e17547616",
         "opening_units": [
           "人管碩"
         ],
@@ -691,7 +691,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_e2f18e36bd285ae2",
+        "catalog_entry_id": "entry_705ca6864483f81e",
         "opening_units": [
           "海事碩"
         ],
@@ -710,7 +710,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_c0943749d18c072d",
+        "catalog_entry_id": "entry_71f4812e029da474",
         "opening_units": [
           "國際經營學程"
         ],
@@ -729,7 +729,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_8c0341ed822782da",
+        "catalog_entry_id": "entry_3b1f3518dc1e9e5e",
         "opening_units": [
           "人科學程"
         ],
@@ -748,7 +748,7 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_2cbdc407bccc92da",
+        "catalog_entry_id": "entry_cd99072693f1e9ec",
         "opening_units": [
           "博雅向度六"
         ],
@@ -767,12 +767,69 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_f1d6cd43db28a996",
+        "catalog_entry_id": "entry_b0b81c63e29c4b2c",
         "opening_units": [
           "跨院選修(通)"
         ],
         "opening_unit_snapshot": "跨院選修(通)",
         "course_name_snapshot": "永續工程與管理",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 2,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_7920afc57ea85686",
+        "opening_units": [
+          "公事碩"
+        ],
+        "opening_unit_snapshot": "公事碩",
+        "course_name_snapshot": "人工智慧與公共事務管理",
+        "credits_snapshot": 2.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 2,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_98f83b9667824aaa",
+        "opening_units": [
+          "財管碩"
+        ],
+        "opening_unit_snapshot": "財管碩",
+        "course_name_snapshot": "永續投資與綠色金融創新",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 2,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_fd19ff8b08355c41",
+        "opening_units": [
+          "財管碩"
+        ],
+        "opening_unit_snapshot": "財管碩",
+        "course_name_snapshot": "企業社會責任",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
@@ -840,7 +897,7 @@
         }
       ],
       "completion_summary": {
-        "model_status": "complete",
+        "model_status": "partial",
         "minimum_total_credits": 9.0,
         "minimum_core_credits": 4.0,
         "maximum_core_credits": null,
@@ -860,11 +917,7 @@
     ],
     "institutional_policy_applied_rule_ids": [],
     "review": {
-      "method": "random_sampled_simple_logic",
-      "policy_version": "simple-logic-v1",
-      "audit_path": "data/ai-review/115-1.json",
-      "candidate_count": 77,
-      "sample_size": 3
+      "carry_forward_status": "evidence_changed"
     }
   }
 }

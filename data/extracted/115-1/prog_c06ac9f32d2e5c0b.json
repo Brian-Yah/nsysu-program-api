@@ -1,33 +1,44 @@
 {
   "schema_version": "1.3",
-  "courses": [],
+  "courses": [
+    {
+      "course_code": "LANGUAGE",
+      "name_snapshot": "and Culture)",
+      "credits_snapshot": 3.0,
+      "aliases": [],
+      "validation_status": "unverified",
+      "uncertainty_reason": "machine extracted; human review required"
+    }
+  ],
   "credit_mentions": [
+    9,
+    9,
+    3,
     9,
     9,
     3
   ],
   "ai_interpretation": null,
-  "confidence": "low",
+  "confidence": "medium",
   "warnings": [
-    "Candidate only; not approved for publishing as executable rules",
-    "academic_version_unknown"
+    "Candidate only; not approved for publishing as executable rules"
   ],
   "program_id": "prog_c06ac9f32d2e5c0b",
   "academic_version": "115-1",
-  "text_length": 310,
-  "raw_text": "全球南方研究微學程課程規劃表\n開課單位 課  程  名  稱 學分數 備註\n核\n心\n課\n程\n社會系 解殖民社會與政治理論 3\n社會系 親密公民權 3\n社科院 公正與永續轉型的公民行動主義 3\n核心課程〈專業模組課程〉學分數:  3  學分\n選\n修\n社會系 媒體、社會與全球南方  3\n社會系 性別與遷徙  3\n社會系 冷戰與臺灣/東南亞的文化政治 3\n社會系 國際原住民人權 3\n西灣學院\n博雅 社會文化分析 3\n總學分數:至少 9 學分\n※【微學程】課程規劃至少9學分。\n※【微學程】學生所修習之學程課程中,至少應有3學分不屬於學生本系所、雙主修及\n輔系之課程。\n※修習學程適用之課程規劃表請依核准修習學年期版本為主。",
+  "text_length": 725,
+  "raw_text": "【115學年度第 1 學期起適用】\n115.11.3 115學年度第 1 學期學分學程會議通過\n115.12.8第 190 次教務會議通過\n全球南方研究微學程新課程規劃表\n開課單位 課  程  名  稱 學分數 備註\n核\n心\n課\n程\n社會系 解殖社會與政治理論 3\n社會系 親密公民權 3\n社科院 公正與永續轉型的公民行動主義 3\n核心課程〈專業模組課程〉學分數:  3  學分\n選\n修\n社會系 媒體、社會與全球南方  3\n社會系 性別與遷徙  3\n社會系 冷戰與臺灣/東南亞的文化政治 3\n社會系 國際原住民人權 3\n西灣學院\n博雅 社會文化分析 3\n社會系 語言與文化(Language and Culture) 3\n總學分數:至少 9 學分\n※【微學程】課程規劃至少9學分。\n※【微學程】學生所修習之學程課程中,至少應有3學分不屬於學生本系所、雙主修及\n輔系之課程。\n※修習學程適用之課程規劃表請依核准修習學年期版本為主。\n全球南方研究微學程課程規劃表\n開課單位 課  程  名  稱 學分數 備註\n核\n心\n課\n程\n社會系 解殖民社會與政治理論 3\n社會系 親密公民權 3\n社科院 公正與永續轉型的公民行動主義 3\n核心課程〈專業模組課程〉學分數:  3  學分\n選\n修\n社會系 媒體、社會與全球南方  3\n社會系 性別與遷徙  3\n社會系 冷戰與臺灣/東南亞的文化政治 3\n社會系 國際原住民人權 3\n西灣學院\n博雅 社會文化分析 3\n總學分數:至少 9 學分\n※【微學程】課程規劃至少9學分。\n※【微學程】學生所修習之學程課程中,至少應有3學分不屬於學生本系所、雙主修及\n輔系之課程。\n※修習學程適用之課程規劃表請依核准修習學年期版本為主。",
   "rule_versions": [
     {
-      "pdf_academic_version": null,
+      "pdf_academic_version": "115-1",
       "courses": [
         {
           "course_code": null,
-          "catalog_entry_id": "entry_56a017df6bb1aba9",
+          "catalog_entry_id": "entry_de4c95249dd1119e",
           "opening_units": [
             "社會系"
           ],
           "opening_unit_snapshot": "社會系",
-          "course_name_snapshot": "解殖民社會與政治理論",
+          "course_name_snapshot": "解殖社會與政治理論",
           "credits_snapshot": 3.0,
           "requirement_group": "core",
           "requirement_section": "core",
@@ -41,7 +52,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_7a48e29220559176",
+          "catalog_entry_id": "entry_a476c379488207fb",
           "opening_units": [
             "社會系"
           ],
@@ -60,7 +71,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_00bb5765f47d040d",
+          "catalog_entry_id": "entry_8e8c3fd53495b3e2",
           "opening_units": [
             "社科院"
           ],
@@ -79,7 +90,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_bf261d5e599ac9e0",
+          "catalog_entry_id": "entry_179a15fb39108fe9",
           "opening_units": [
             "社會系"
           ],
@@ -98,7 +109,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_9a9e3fefa1ed5b1a",
+          "catalog_entry_id": "entry_74bf5b69a71a3b5c",
           "opening_units": [
             "社會系"
           ],
@@ -117,7 +128,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_3e8ef26524383de2",
+          "catalog_entry_id": "entry_cb5c9ab5725c6146",
           "opening_units": [
             "社會系"
           ],
@@ -136,7 +147,7 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_9434c6fc98c2489c",
+          "catalog_entry_id": "entry_7a2136ed9022b01f",
           "opening_units": [
             "社會系"
           ],
@@ -155,12 +166,31 @@
         },
         {
           "course_code": null,
-          "catalog_entry_id": "entry_44e9c81e23ffbc85",
+          "catalog_entry_id": "entry_c66b6f7b80c8e051",
           "opening_units": [
             "西灣學院博雅"
           ],
           "opening_unit_snapshot": "西灣學院博雅",
           "course_name_snapshot": "社會文化分析",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 1,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_cc41b936ac67eccb",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "語言與文化(Language and Culture)",
           "credits_snapshot": 3.0,
           "requirement_group": "elective",
           "requirement_section": "elective",
@@ -249,6 +279,244 @@
       "audit": {
         "compound_rows_needing_review": [],
         "duplicates_removed": 0,
+        "course_count": 9,
+        "core_count": 3,
+        "elective_count": 6,
+        "evidence_matched_count": 9
+      }
+    },
+    {
+      "pdf_academic_version": null,
+      "courses": [
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_982039557410d349",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "解殖民社會與政治理論",
+          "credits_snapshot": 3.0,
+          "requirement_group": "core",
+          "requirement_section": "core",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_298ec83d613b6ca0",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "親密公民權",
+          "credits_snapshot": 3.0,
+          "requirement_group": "core",
+          "requirement_section": "core",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_716352c9715bf25d",
+          "opening_units": [
+            "社科院"
+          ],
+          "opening_unit_snapshot": "社科院",
+          "course_name_snapshot": "公正與永續轉型的公民行動主義",
+          "credits_snapshot": 3.0,
+          "requirement_group": "core",
+          "requirement_section": "core",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_ebc5b8ba9b876daf",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "媒體、社會與全球南方",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_6a0443e7d78679fd",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "性別與遷徙",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_9ae685e96d4d292f",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "冷戰與臺灣/東南亞的文化政治",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_158fcfbb49c8c243",
+          "opening_units": [
+            "社會系"
+          ],
+          "opening_unit_snapshot": "社會系",
+          "course_name_snapshot": "國際原住民人權",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        },
+        {
+          "course_code": null,
+          "catalog_entry_id": "entry_33b4e3d089a382ac",
+          "opening_units": [
+            "西灣學院博雅"
+          ],
+          "opening_unit_snapshot": "西灣學院博雅",
+          "course_name_snapshot": "社會文化分析",
+          "credits_snapshot": 3.0,
+          "requirement_group": "elective",
+          "requirement_section": "elective",
+          "requirement_label": null,
+          "program_course_name_snapshot": null,
+          "notes": "",
+          "source_page": 2,
+          "evidence_match": true,
+          "validation_status": "needs_course_code_verification",
+          "uncertainty_reason": "Official PDF table does not provide a course code"
+        }
+      ],
+      "requirements": {
+        "minimum_core_credits": 3.0,
+        "core_credits_text_value": 3.0,
+        "minimum_total_credits": 9.0,
+        "minimum_outside_home_department_credits": 3.0,
+        "credit_constraints": [
+          {
+            "constraint_id": "constraint_312ba592cce58c5d",
+            "kind": "minimum_credits",
+            "scope": {
+              "kind": "course_eligibility",
+              "excluded_affiliations": [
+                "home_department",
+                "double_major",
+                "minor"
+              ],
+              "excluded_course_roles": [
+                "all"
+              ]
+            },
+            "minimum_credits": 3.0,
+            "requirement_context": "program_completion",
+            "source_page": 2,
+            "source_text": "至少應有3學分不屬於學生本系所",
+            "validation_status": "source_text_match"
+          },
+          {
+            "constraint_id": "constraint_9fd0da1107291b94",
+            "kind": "minimum_credits",
+            "scope": {
+              "kind": "catalog_filter",
+              "requirement_groups": [
+                "core"
+              ]
+            },
+            "minimum_credits": 3.0,
+            "requirement_context": "program_completion",
+            "source_page": 2,
+            "source_text": "核心課程〈專業模組課程〉學分數: 3 學分",
+            "validation_status": "source_text_match"
+          },
+          {
+            "constraint_id": "constraint_e4e3ec6325db6e04",
+            "kind": "minimum_credits",
+            "scope": {
+              "kind": "program"
+            },
+            "minimum_credits": 9.0,
+            "requirement_context": "program_completion",
+            "source_page": 2,
+            "source_text": "總學分數:至少 9 學分",
+            "validation_status": "source_text_match"
+          }
+        ],
+        "completion_summary": {
+          "model_status": "partial",
+          "minimum_total_credits": 9.0,
+          "minimum_core_credits": 3.0,
+          "maximum_core_credits": null,
+          "minimum_elective_credits": null,
+          "minimum_core_courses": null,
+          "minimum_elective_courses": null,
+          "has_conditional_requirements": false,
+          "has_manual_requirements": false,
+          "has_completion_manual_requirements": false,
+          "has_certificate_requirements": false,
+          "has_credit_recognition_requirements": false,
+          "has_unresolved_conflicts": false
+        }
+      },
+      "source_pages": [
+        2
+      ],
+      "audit": {
+        "compound_rows_needing_review": [],
+        "duplicates_removed": 0,
         "course_count": 8,
         "core_count": 3,
         "elective_count": 5,
@@ -256,16 +524,16 @@
       }
     }
   ],
-  "selected_pdf_academic_version": null,
+  "selected_pdf_academic_version": "115-1",
   "structured_courses": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_56a017df6bb1aba9",
+      "catalog_entry_id": "entry_de4c95249dd1119e",
       "opening_units": [
         "社會系"
       ],
       "opening_unit_snapshot": "社會系",
-      "course_name_snapshot": "解殖民社會與政治理論",
+      "course_name_snapshot": "解殖社會與政治理論",
       "credits_snapshot": 3.0,
       "requirement_group": "core",
       "requirement_section": "core",
@@ -279,7 +547,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7a48e29220559176",
+      "catalog_entry_id": "entry_a476c379488207fb",
       "opening_units": [
         "社會系"
       ],
@@ -298,7 +566,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_00bb5765f47d040d",
+      "catalog_entry_id": "entry_8e8c3fd53495b3e2",
       "opening_units": [
         "社科院"
       ],
@@ -317,7 +585,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_bf261d5e599ac9e0",
+      "catalog_entry_id": "entry_179a15fb39108fe9",
       "opening_units": [
         "社會系"
       ],
@@ -336,7 +604,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9a9e3fefa1ed5b1a",
+      "catalog_entry_id": "entry_74bf5b69a71a3b5c",
       "opening_units": [
         "社會系"
       ],
@@ -355,7 +623,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_3e8ef26524383de2",
+      "catalog_entry_id": "entry_cb5c9ab5725c6146",
       "opening_units": [
         "社會系"
       ],
@@ -374,7 +642,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9434c6fc98c2489c",
+      "catalog_entry_id": "entry_7a2136ed9022b01f",
       "opening_units": [
         "社會系"
       ],
@@ -393,12 +661,31 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_44e9c81e23ffbc85",
+      "catalog_entry_id": "entry_c66b6f7b80c8e051",
       "opening_units": [
         "西灣學院博雅"
       ],
       "opening_unit_snapshot": "西灣學院博雅",
       "course_name_snapshot": "社會文化分析",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_cc41b936ac67eccb",
+      "opening_units": [
+        "社會系"
+      ],
+      "opening_unit_snapshot": "社會系",
+      "course_name_snapshot": "語言與文化(Language and Culture)",
       "credits_snapshot": 3.0,
       "requirement_group": "elective",
       "requirement_section": "elective",

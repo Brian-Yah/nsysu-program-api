@@ -9,21 +9,21 @@
   "responsible_unit": "海保所",
   "coordinator": "林裕䕒教授",
   "program_website": "https://b22558585.wixsite.com/mysite",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20241224153738157.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/202612221106570.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20241224153738157.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "920da5627df4dd8260fa108ce02226875e0b0d6399bc75fa5d159747bc8908cf",
-    "normalized_text_sha256": "4a94fa6747a652f4784a235742870fa79e3917728a51cac06c66f0421c049ac7",
+    "pdf_url": "http://140.117.153.69/ctdr/files/202612221106570.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "07f3e25cecd71dd7beccc6dee133fa69f8f28bce46c101dada0c5d4b19893658",
+    "normalized_text_sha256": "99b667ab675fa64fef55377151b52b53b64723d01261aa719c8926c9b6627b3b",
     "http": {
       "status": 200,
-      "etag": "\"35886-629ff2ff3b68c\"",
-      "last_modified": "Tue, 24 Dec 2024 07:37:38 GMT",
-      "content_length": 219270
+      "etag": "\"45b41-6633044706c2a\"",
+      "last_modified": "Tue, 22 Dec 2026 03:06:58 GMT",
+      "content_length": 285505
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
@@ -35,11 +35,11 @@
     "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "113-1",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_65c9e9ddf7916d2e",
+      "catalog_entry_id": "entry_371cfa80938b7159",
       "opening_units": [
         "海科系"
       ],
@@ -50,7 +50,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -58,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_661dfe129b07216d",
+      "catalog_entry_id": "entry_2de0da81820761e0",
       "opening_units": [
         "海生保育碩"
       ],
@@ -69,7 +69,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_1f7fb9fa9057e6c7",
+      "catalog_entry_id": "entry_d3d54a850dff1161",
       "opening_units": [
         "海生保育碩"
       ],
@@ -88,7 +88,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_35c788d9811fd24d",
+      "catalog_entry_id": "entry_20515cc7b2c5c7b4",
       "opening_units": [
         "人科學程"
       ],
@@ -107,7 +107,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -115,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_bfb69ab97b721787",
+      "catalog_entry_id": "entry_74045143e82b89e4",
       "opening_units": [
         "人科學程"
       ],
@@ -126,7 +126,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -134,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a436c983392a93a1",
+      "catalog_entry_id": "entry_d6eab6447607e07c",
       "opening_units": [
         "化學系"
       ],
@@ -145,7 +145,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -153,7 +153,45 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_70cdd44523a2d589",
+      "catalog_entry_id": "entry_0b19dd8764d6e245",
+      "opening_units": [
+        "海資系"
+      ],
+      "opening_unit_snapshot": "海資系",
+      "course_name_snapshot": "水產養殖及傳染病概論",
+      "credits_snapshot": 3.0,
+      "requirement_group": "core",
+      "requirement_section": "core",
+      "requirement_label": "核心課程I",
+      "program_course_name_snapshot": null,
+      "notes": "應用科學維度,115-1新增 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_0bfdc7c5bc8b597a",
+      "opening_units": [
+        "博雅向度四"
+      ],
+      "opening_unit_snapshot": "博雅向度四",
+      "course_name_snapshot": "科技與飲食社會",
+      "credits_snapshot": 3.0,
+      "requirement_group": "core",
+      "requirement_section": "core",
+      "requirement_label": "核心課程I",
+      "program_course_name_snapshot": null,
+      "notes": "人文社會維度,115-1新增 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_da9d4acc13120af8",
       "opening_units": [
         "博雅向度一"
       ],
@@ -164,7 +202,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "人文社會維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -172,18 +210,18 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c623fa68870cd5ef",
+      "catalog_entry_id": "entry_cec1fce68050163e",
       "opening_units": [
-        "人科學程"
+        "生科系"
       ],
-      "opening_unit_snapshot": "人科學程",
+      "opening_unit_snapshot": "生科系",
       "course_name_snapshot": "食品科學概論",
       "credits_snapshot": 2.0,
       "requirement_group": "core",
       "requirement_section": "core",
       "requirement_label": "核心課程I",
       "program_course_name_snapshot": null,
-      "notes": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+      "notes": "應用科學維度 核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -191,7 +229,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_b947e5f79d043155",
+      "catalog_entry_id": "entry_ed5bcb2b4db33ab1",
       "opening_units": [
         "海科系"
       ],
@@ -202,7 +240,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程II",
       "program_course_name_snapshot": null,
-      "notes": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "notes": "自然科學維度  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -210,7 +248,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_447bc032a7a4b284",
+      "catalog_entry_id": "entry_87dc610948898e77",
       "opening_units": [
         "海科系"
       ],
@@ -221,7 +259,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程II",
       "program_course_name_snapshot": null,
-      "notes": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "notes": "自然科學維度  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -229,18 +267,19 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_567a0e33cef55a2a",
+      "catalog_entry_id": "entry_2c95a0ccdc793445",
       "opening_units": [
-        "海科海資系"
+        "海科",
+        "海資系"
       ],
-      "opening_unit_snapshot": "海科海資系",
+      "opening_unit_snapshot": "海科 / 海資系",
       "course_name_snapshot": "海洋無脊椎動物學",
       "credits_snapshot": 2.0,
       "requirement_group": "core",
       "requirement_section": "core",
       "requirement_label": "核心課程II",
       "program_course_name_snapshot": null,
-      "notes": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "notes": "自然科學維度  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -248,18 +287,19 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_c69256c6cd213c64",
+      "catalog_entry_id": "entry_f2235cb514490765",
       "opening_units": [
-        "海科海資系"
+        "海科",
+        "海資系"
       ],
-      "opening_unit_snapshot": "海科海資系",
+      "opening_unit_snapshot": "海科 / 海資系",
       "course_name_snapshot": "魚類學",
       "credits_snapshot": 2.0,
       "requirement_group": "core",
       "requirement_section": "core",
       "requirement_label": "核心課程II",
       "program_course_name_snapshot": null,
-      "notes": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "notes": "自然科學維度  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -267,7 +307,26 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_b6ca6892821661c7",
+      "catalog_entry_id": "entry_9fb6235b35a81571",
+      "opening_units": [
+        "跨院選修(海)"
+      ],
+      "opening_unit_snapshot": "跨院選修(海)",
+      "course_name_snapshot": "海洋生物多樣性導論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "core",
+      "requirement_section": "core",
+      "requirement_label": "核心課程II",
+      "program_course_name_snapshot": null,
+      "notes": "自然科學維度,115-1 新增  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_c6b9b023ea5ab0e8",
       "opening_units": [
         "博雅向度五"
       ],
@@ -278,7 +337,7 @@
       "requirement_section": "core",
       "requirement_label": "核心課程II",
       "program_course_name_snapshot": null,
-      "notes": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+      "notes": "自然科學維度  二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -286,7 +345,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9bd945e6c5be36bb",
+      "catalog_entry_id": "entry_6406eb1122a9142d",
       "opening_units": [
         "海資系"
       ],
@@ -297,7 +356,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "應用科學維度",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -305,7 +364,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_64c21efd6229092a",
+      "catalog_entry_id": "entry_f04de4d21a38f5fb",
       "opening_units": [
         "海資系"
       ],
@@ -316,7 +375,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "應用科學維度",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -324,7 +383,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_4ceb1b07f3cc00d3",
+      "catalog_entry_id": "entry_2e5c4408dfe91e59",
       "opening_units": [
         "海事碩"
       ],
@@ -335,7 +394,7 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
+      "notes": "應用科學維度、人文社會維度",
       "source_page": 1,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
@@ -343,7 +402,45 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f671cd77c46dacc5",
+      "catalog_entry_id": "entry_9a33921713549367",
+      "opening_units": [
+        "海事碩"
+      ],
+      "opening_unit_snapshot": "海事碩",
+      "course_name_snapshot": "原住民傳統知識與海洋生物多樣性保育",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "人文社會維度,115-1 新增",
+      "source_page": 2,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_5d26fe9682b34680",
+      "opening_units": [
+        "海資系"
+      ],
+      "opening_unit_snapshot": "海資系",
+      "course_name_snapshot": "淺海養殖",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "應用科學維度,115-1 新增",
+      "source_page": 2,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_2549ac06c04e7a80",
       "opening_units": [
         "跨院選修(通)"
       ],
@@ -354,15 +451,15 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "人文社會維度",
+      "source_page": 2,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_f690286bbb9f5740",
+      "catalog_entry_id": "entry_71bdc692596d9430",
       "opening_units": [
         "博雅向度六"
       ],
@@ -373,15 +470,15 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "應用科學維度、人文社會維度",
+      "source_page": 2,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_5db641f007085fb1",
+      "catalog_entry_id": "entry_6fce63ac43ce7cba",
       "opening_units": [
         "博雅向度三"
       ],
@@ -392,15 +489,15 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "人文社會維度",
+      "source_page": 2,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_4955d164a57623d7",
+      "catalog_entry_id": "entry_9cd112624ad9e499",
       "opening_units": [
         "博雅向度五"
       ],
@@ -411,15 +508,15 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "113-1 新增",
-      "source_page": 1,
-      "evidence_match": false,
+      "notes": "應用科學維度、人文社會維度",
+      "source_page": 2,
+      "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9a89855d1947d7e1",
+      "catalog_entry_id": "entry_b0e5e2eea120f918",
       "opening_units": [
         "博雅向度六"
       ],
@@ -430,15 +527,15 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "應用科學維度、人文社會維度",
+      "source_page": 2,
       "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9b2b78654803a1ff",
+      "catalog_entry_id": "entry_9c2aecc647254d4c",
       "opening_units": [
         "博雅向度六"
       ],
@@ -449,30 +546,33 @@
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": false,
+      "notes": "人文社會維度",
+      "source_page": 2,
+      "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_e19332cf9ed92240",
+      "catalog_entry_id": "entry_e3aad3a97d5d3f35",
       "opening_units": [
-        "依各系所及西灣學院"
+        "依各系所",
+        "及西灣學院"
       ],
-      "opening_unit_snapshot": "依各系所及西灣學院",
+      "opening_unit_snapshot": "依各系所 / 及西灣學院",
       "course_name_snapshot": "海洋相關微學分課程",
       "credits_snapshot": 2.0,
       "requirement_group": "elective",
       "requirement_section": "elective",
       "requirement_label": null,
       "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
+      "notes": "微學分採計上限，依實得學分計算",
+      "source_page": 2,
       "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
+      "validation_status": "manual_review",
+      "uncertainty_reason": "Credit pool; not a fixed-credit course",
+      "credit_value_kind": "counting_cap",
+      "maximum_counted_credits": 2.0
     }
   ],
   "structured_requirements": {
@@ -504,24 +604,6 @@
     ],
     "credit_constraints": [
       {
-        "constraint_id": "constraint_b7b4c2f17548cae9",
-        "kind": "maximum_counted_credits",
-        "scope": {
-          "kind": "course_attributes",
-          "course_attributes": [
-            "microcredit"
-          ],
-          "subject_areas": [
-            "marine"
-          ]
-        },
-        "maximum_counted_credits": 2.0,
-        "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "至多海洋相關微學分課程",
-        "validation_status": "source_text_match"
-      },
-      {
         "constraint_id": "constraint_c4b396d7af4b30fa",
         "kind": "minimum_credits",
         "scope": {
@@ -538,15 +620,21 @@
         "maximum_counted_credits": 5.0
       },
       {
-        "constraint_id": "constraint_e4e3ec6325db6e04",
-        "kind": "minimum_credits",
+        "constraint_id": "constraint_13f9a1af8327d1d3",
+        "kind": "maximum_counted_credits",
         "scope": {
-          "kind": "program"
+          "kind": "course_attributes",
+          "course_attributes": [
+            "microcredit"
+          ],
+          "subject_areas": [
+            "marine"
+          ]
         },
-        "minimum_credits": 9.0,
+        "maximum_counted_credits": 2.0,
         "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "總學分數:至少 9 學分",
+        "source_page": 2,
+        "source_text": "至多及西灣學海洋相關微學分課程",
         "validation_status": "source_text_match"
       },
       {
@@ -568,140 +656,35 @@
         "source_page": 2,
         "source_text": "至少應有3學分不屬於學生本系所",
         "validation_status": "source_text_match"
-      }
-    ],
-    "source_conflicts": [
-      {
-        "conflict_id": "conflict_d4b3a22b66d0cc07",
-        "semantic_key": "selection.constraint_54a0369b9fba35e5.option_count",
-        "candidates": [
-          {
-            "candidate_id": "candidate_6819afe8fe6d07a0",
-            "value": 7,
-            "source_evidence": [
-              {
-                "source_page": 1,
-                "source_text": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
-                "validation_status": "source_text_match"
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate_24792c04579d45bf",
-            "value": 8,
-            "source_evidence": [
-              {
-                "source_page": 1,
-                "source_text": "水產概論",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "水產資源",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "水產資源概論",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "營養與藥物安全講座",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "食品與營養",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "食品安全分析概論",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "飲食與文學",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "食品科學概論",
-                "validation_status": "source_text_match"
-              }
-            ]
-          }
-        ],
-        "resolution_status": "unresolved",
-        "selected_candidate_id": null,
-        "resolution_note": null
       },
       {
-        "conflict_id": "conflict_728edc7e9f9b7e60",
-        "semantic_key": "selection.constraint_dbe2ad40a9a86a06.option_count",
-        "candidates": [
-          {
-            "candidate_id": "candidate_81f60334c3997d5f",
-            "value": 6,
-            "source_evidence": [
-              {
-                "source_page": 1,
-                "source_text": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
-                "validation_status": "source_text_match"
-              }
-            ]
-          },
-          {
-            "candidate_id": "candidate_16708fec895b8a47",
-            "value": 5,
-            "source_evidence": [
-              {
-                "source_page": 1,
-                "source_text": "海洋生物概論",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "海洋脊椎動物學",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "海洋無脊椎動物學",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "魚類學",
-                "validation_status": "source_text_match"
-              },
-              {
-                "source_page": 1,
-                "source_text": "生物多樣性的世界",
-                "validation_status": "source_text_match"
-              }
-            ]
-          }
-        ],
-        "resolution_status": "unresolved",
-        "selected_candidate_id": null,
-        "resolution_note": null
+        "constraint_id": "constraint_e4e3ec6325db6e04",
+        "kind": "minimum_credits",
+        "scope": {
+          "kind": "program"
+        },
+        "minimum_credits": 9.0,
+        "requirement_context": "program_completion",
+        "source_page": 2,
+        "source_text": "總學分數:至少 9 學分",
+        "validation_status": "source_text_match"
       }
     ],
     "entry_selection_constraints": [
       {
-        "constraint_id": "constraint_54a0369b9fba35e5",
+        "constraint_id": "constraint_b9039917d7d460f5",
         "kind": "select_entries",
         "catalog_entry_ids": [
-          "entry_65c9e9ddf7916d2e",
-          "entry_661dfe129b07216d",
-          "entry_1f7fb9fa9057e6c7",
-          "entry_35c788d9811fd24d",
-          "entry_bfb69ab97b721787",
-          "entry_a436c983392a93a1",
-          "entry_70cdd44523a2d589",
-          "entry_c623fa68870cd5ef"
+          "entry_371cfa80938b7159",
+          "entry_2de0da81820761e0",
+          "entry_d3d54a850dff1161",
+          "entry_20515cc7b2c5c7b4",
+          "entry_74045143e82b89e4",
+          "entry_d6eab6447607e07c",
+          "entry_0b19dd8764d6e245",
+          "entry_0bfdc7c5bc8b597a",
+          "entry_da9d4acc13120af8",
+          "entry_cec1fce68050163e"
         ],
         "course_names": [
           "水產概論",
@@ -710,17 +693,19 @@
           "營養與藥物安全講座",
           "食品與營養",
           "食品安全分析概論",
+          "水產養殖及傳染病概論",
+          "科技與飲食社會",
           "飲食與文學",
           "食品科學概論"
         ],
         "min_entries": 1,
         "max_entries": null,
-        "declared_option_count": 7,
-        "option_count_matches": false,
+        "declared_option_count": 10,
+        "option_count_matches": true,
         "requirement_group": "core",
         "requirement_section": "core",
         "source_page": 1,
-        "source_text": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,七擇一必修,其他課程 可計入選修學分)   ",
+        "source_text": "核 心 課 程 ㄧ、核心課程I:水產食品及營養相關概念課程(2-3學分,十擇一必修,其他課程 可計入選修學分)   ",
         "validation_status": "source_text_match",
         "requirement_label": "核心課程I",
         "max_entries_counted_for_requirement": 1,
@@ -728,30 +713,32 @@
         "minimum_credits_for_requirement": 2.0
       },
       {
-        "constraint_id": "constraint_dbe2ad40a9a86a06",
+        "constraint_id": "constraint_eae53d6362274283",
         "kind": "select_entries",
         "catalog_entry_ids": [
-          "entry_b947e5f79d043155",
-          "entry_447bc032a7a4b284",
-          "entry_567a0e33cef55a2a",
-          "entry_c69256c6cd213c64",
-          "entry_b6ca6892821661c7"
+          "entry_ed5bcb2b4db33ab1",
+          "entry_87dc610948898e77",
+          "entry_2c95a0ccdc793445",
+          "entry_f2235cb514490765",
+          "entry_9fb6235b35a81571",
+          "entry_c6b9b023ea5ab0e8"
         ],
         "course_names": [
           "海洋生物概論",
           "海洋脊椎動物學",
           "海洋無脊椎動物學",
           "魚類學",
+          "海洋生物多樣性導論",
           "生物多樣性的世界"
         ],
         "min_entries": 1,
         "max_entries": null,
         "declared_option_count": 6,
-        "option_count_matches": false,
+        "option_count_matches": true,
         "requirement_group": "core",
         "requirement_section": "core",
         "source_page": 1,
-        "source_text": " 二、核心課程 II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
+        "source_text": " 二、核心課程II:海洋生物資源概念課程(2學分,六擇一必修,其他課程可計入 選修學分)   ",
         "validation_status": "source_text_match",
         "requirement_label": "核心課程II",
         "max_entries_counted_for_requirement": 1,
@@ -760,7 +747,7 @@
       }
     ],
     "completion_summary": {
-      "model_status": "conflicted",
+      "model_status": "partial",
       "minimum_total_credits": 9.0,
       "minimum_core_credits": 4.0,
       "maximum_core_credits": 5.0,
@@ -772,7 +759,7 @@
       "has_completion_manual_requirements": false,
       "has_certificate_requirements": false,
       "has_credit_recognition_requirements": false,
-      "has_unresolved_conflicts": true
+      "has_unresolved_conflicts": false
     }
   },
   "institutional_policy_ids": [

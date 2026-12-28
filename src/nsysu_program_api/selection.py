@@ -95,7 +95,13 @@ def split_course_names(
     if credit_count > 1 and len(lines) == credit_count:
         return lines
 
-    joined = "".join(lines)
+    # Keep Latin word boundaries on wrapped lines without splitting CJK titles
+    # or hyphenated compounds such as "Asia-\nPacific".
+    joined = lines[0]
+    for part in lines[1:]:
+        if re.search(r"[A-Za-z0-9:]$", joined) and re.match(r"[A-Za-z]", part):
+            joined += " "
+        joined += part
     numbered = [
         part.strip()
         for part in re.findall(r"(?:^|\s)\d+[.、]\s*(.*?)(?=(?:\s\d+[.、])|$)", str(name_raw), re.S)

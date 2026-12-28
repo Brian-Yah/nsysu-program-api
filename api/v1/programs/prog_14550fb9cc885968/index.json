@@ -15,21 +15,21 @@
     "responsible_unit": "西灣學院",
     "coordinator": "許家豪助理教授",
     "program_website": "https://gamma.app/public/Discover-Your-Passion-for-Human-Rights-gy46eag337c992v",
-    "source_pdf": "http://140.117.153.69/ctdr/files/2024053114553762.pdf",
+    "source_pdf": "http://140.117.153.69/ctdr/files/20261222111729339.pdf",
     "academic_version": "115-1",
     "source": {
       "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-      "pdf_url": "http://140.117.153.69/ctdr/files/2024053114553762.pdf",
-      "retrieved_at": "2026-08-15T10:05:39Z",
-      "pdf_binary_sha256": "1fbc70d356ade77b746c05456a105469234de76ccee2549abc23988ccf17b2c9",
-      "normalized_text_sha256": "fa8002d9e15a6e5253d458532ab07f3065c840078e83acc86b2cb3dc2affbf10",
+      "pdf_url": "http://140.117.153.69/ctdr/files/20261222111729339.pdf",
+      "retrieved_at": "2026-12-28T13:17:05Z",
+      "pdf_binary_sha256": "91b00d41259f104dd90ac2d780c0dd59ac6a59166c82df592b1838d0137553ac",
+      "normalized_text_sha256": "0fde1916c2d758026df97bb88261786516bb80e88aacd6a0e224810993deeaba",
       "http": {
         "status": 200,
-        "etag": "\"2b673-619ba7888617d\"",
-        "last_modified": "Fri, 31 May 2024 06:55:37 GMT",
-        "content_length": 177779
+        "etag": "\"331c1-663306a115fc0\"",
+        "last_modified": "Tue, 22 Dec 2026 03:17:29 GMT",
+        "content_length": 209345
       },
-      "parser_version": "0.4.0",
+      "parser_version": "0.4.1",
       "extractor_versions": {
         "pypdf": "6.10.0",
         "pdfplumber": "0.11.9"
@@ -41,16 +41,16 @@
       "reason": "Extracted candidate awaits approval"
     },
     "warnings": [],
-    "selected_pdf_academic_version": "112-2",
+    "selected_pdf_academic_version": "115-1",
     "course_catalog": [
       {
         "course_code": null,
-        "catalog_entry_id": "entry_0335becaa04e6c18",
+        "catalog_entry_id": "entry_677740832dd5aada",
         "opening_units": [
           "博雅教育中心"
         ],
         "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "普世人權:觀念與挑戰UNIVERSAL HUMAN RIGHTS:IDEAS AND CHALLENGES",
+        "course_name_snapshot": "Universal Human Rights: Ideas and Challenges 普世人權:觀念與挑戰",
         "credits_snapshot": 3.0,
         "requirement_group": "core",
         "requirement_section": "core",
@@ -58,43 +58,43 @@
         "program_course_name_snapshot": null,
         "notes": "",
         "source_page": 1,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_6d5d4515fc685b08",
+        "catalog_entry_id": "entry_d0cb69e608468152",
         "opening_units": [
           "博雅教育中心"
         ],
         "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "人權與現代社會:台灣與中國的路徑HUMAN RIGHTS AND MODERNSOCIETY: THE CASE OF CHINAAND TAIWAN",
+        "course_name_snapshot": "AI and Human Rights 人工智慧與人權",
         "credits_snapshot": 3.0,
         "requirement_group": "core",
         "requirement_section": "core",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "異動",
+        "notes": "",
         "source_page": 1,
-        "evidence_match": false,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_bbb7637523eb0a3e",
+        "catalog_entry_id": "entry_4733bcdb4bc28e4a",
         "opening_units": [
           "博雅教育中心"
         ],
         "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "人權倡議",
+        "course_name_snapshot": "Human Rights Advocacy 人權倡議",
         "credits_snapshot": 3.0,
         "requirement_group": "core",
         "requirement_section": "core",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -102,88 +102,12 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_416627cc81b08265",
+        "catalog_entry_id": "entry_26d74165f47f7141",
         "opening_units": [
           "博雅教育中心"
         ],
         "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "全球化社會的倫理道德ETHICS IN A GLOBAL SOCIETY",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_51b4e8e4f664b99d",
-        "opening_units": [
-          "博雅教育中心"
-        ],
-        "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "社會正義與民主實踐SOCIAL JUSTICE ANDDEMOCRATIC PRACTICE",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_c50682385eb3434d",
-        "opening_units": [
-          "博雅教育中心"
-        ],
-        "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "性別與全球治理GENDER AND GLOBALGOVERNANCE",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_36cf43410e91c993",
-        "opening_units": [
-          "跨院選修(社)"
-        ],
-        "opening_unit_snapshot": "跨院選修(社)",
-        "course_name_snapshot": "審議民主:理論與實務DELIBERATIVE DEMOCRACY:THEORIES AND PRACTICES",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_856e8d5f97e54bcd",
-        "opening_units": [
-          "EMI中心ESP"
-        ],
-        "opening_unit_snapshot": "EMI中心ESP",
-        "course_name_snapshot": "國際人權實踐書報討論",
+        "course_name_snapshot": "China’s Rise and Security in the Asia-Pacific Region 中國崛起與亞太區域安全",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
@@ -197,94 +121,18 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_bc8979b2b043e874",
+        "catalog_entry_id": "entry_198d970e41a0b9fa",
         "opening_units": [
           "博雅教育中心"
         ],
         "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "台灣政經發展POLITICAL AND ECONOMICDEVELOPMENT IN TAIWAN",
+        "course_name_snapshot": "Political and Economic Development in Taiwan 台灣政經發展",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_7626a2737031856d",
-        "opening_units": [
-          "博雅教育中心"
-        ],
-        "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "後疫情時代的亞太區域政治ASIA PACIFIC INTERNATIONALPOLITICS IN THE POST-PANDEMIC ERA",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_8fe29599fecd7e9d",
-        "opening_units": [
-          "博雅教育中心"
-        ],
-        "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "中國崛起與亞太區域安全CHINA’S RISE AND SECURITY INTHE ASIA-PACIFIC REGION",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_655cf2983d00c620",
-        "opening_units": [
-          "博雅教育中心"
-        ],
-        "opening_unit_snapshot": "博雅教育中心",
-        "course_name_snapshot": "性別與社會GENDER AND SOCIETY",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 1,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_35a4b7d0403ff287",
-        "opening_units": [
-          "OSUN Online Courses"
-        ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "Child Rights Protection",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "新增",
+        "notes": "",
         "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -292,94 +140,132 @@
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_20079f8330e20bd6",
+        "catalog_entry_id": "entry_07d3cebfed53b4dd",
         "opening_units": [
-          "OSUN Online Courses"
+          "博雅教育中心"
         ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "Human Rights, Disability, and GlobalLiterature",
+        "opening_unit_snapshot": "博雅教育中心",
+        "course_name_snapshot": "Asia-Pacific International Politics in the Post-Pandemic Era 後疫情時代的亞太區域政治",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 2,
-        "evidence_match": false,
-        "validation_status": "needs_course_code_verification",
-        "uncertainty_reason": "Official PDF table does not provide a course code"
-      },
-      {
-        "course_code": null,
-        "catalog_entry_id": "entry_69521f32f7d21172",
-        "opening_units": [
-          "OSUN Online Courses"
-        ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "International Criminal Law",
-        "credits_snapshot": 3.0,
-        "requirement_group": "elective",
-        "requirement_section": "elective",
-        "requirement_label": null,
-        "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 2,
+        "notes": "",
+        "source_page": 1,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_1a8c3b11618efd17",
+        "catalog_entry_id": "entry_a8cd0e85a9f6da6d",
         "opening_units": [
-          "OSUN Online Courses"
+          "博雅教育中心"
         ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "International Environmental Lawand Sustainable Development",
+        "opening_unit_snapshot": "博雅教育中心",
+        "course_name_snapshot": "Social Culture Analysis社會文化分析",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 2,
-        "evidence_match": false,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_08e4b71689d7a355",
+        "catalog_entry_id": "entry_027049811beb1516",
         "opening_units": [
-          "OSUN Online Courses"
+          "GHEA21"
         ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "Leadership, Writing & PublicSpeaking for Social & EnvironmentalJustice",
+        "opening_unit_snapshot": "GHEA21",
+        "course_name_snapshot": "Human Rights and Decolonization",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
-        "source_page": 2,
-        "evidence_match": false,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
         "validation_status": "needs_course_code_verification",
         "uncertainty_reason": "Official PDF table does not provide a course code"
       },
       {
         "course_code": null,
-        "catalog_entry_id": "entry_788be955a803e725",
+        "catalog_entry_id": "entry_fd13f8eef15f43f7",
         "opening_units": [
-          "OSUN Online Courses"
+          "GHEA21"
         ],
-        "opening_unit_snapshot": "OSUN Online Courses",
-        "course_name_snapshot": "Literature and Social Justice",
+        "opening_unit_snapshot": "GHEA21",
+        "course_name_snapshot": "European Union Law and Human Rights",
+        "credits_snapshot": 4.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_abb0b0aa3faed9fd",
+        "opening_units": [
+          "GHEA21"
+        ],
+        "opening_unit_snapshot": "GHEA21",
+        "course_name_snapshot": "Disability and Human Rights: Activism and Practice in the Modern World",
+        "credits_snapshot": 4.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_997ab79297d74e42",
+        "opening_units": [
+          "GHEA21"
+        ],
+        "opening_unit_snapshot": "GHEA21",
+        "course_name_snapshot": "Civil Society, Activism in the Contemporary World",
         "credits_snapshot": 3.0,
         "requirement_group": "elective",
         "requirement_section": "elective",
         "requirement_label": null,
         "program_course_name_snapshot": null,
-        "notes": "新增",
+        "notes": "",
+        "source_page": 1,
+        "evidence_match": true,
+        "validation_status": "needs_course_code_verification",
+        "uncertainty_reason": "Official PDF table does not provide a course code"
+      },
+      {
+        "course_code": null,
+        "catalog_entry_id": "entry_4305646ba3cf13a7",
+        "opening_units": [
+          "GHEA21"
+        ],
+        "opening_unit_snapshot": "GHEA21",
+        "course_name_snapshot": "United Nations and Multi-lateral Diplomacy",
+        "credits_snapshot": 3.0,
+        "requirement_group": "elective",
+        "requirement_section": "elective",
+        "requirement_label": null,
+        "program_course_name_snapshot": null,
+        "notes": "",
         "source_page": 2,
         "evidence_match": true,
         "validation_status": "needs_course_code_verification",
@@ -393,7 +279,7 @@
       "minimum_outside_home_department_credits": 6.0,
       "credit_constraints": [
         {
-          "constraint_id": "constraint_726e07ebc9046640",
+          "constraint_id": "constraint_d78c276678615846",
           "kind": "minimum_credits",
           "scope": {
             "kind": "catalog_filter",
@@ -404,7 +290,7 @@
           "minimum_credits": 6.0,
           "requirement_context": "program_completion",
           "source_page": 1,
-          "source_text": "核心課程學分數: 6 學分",
+          "source_text": "核心課程〈專業模組課程〉學分數: 6 學分",
           "validation_status": "source_text_match"
         },
         {
@@ -442,38 +328,14 @@
       ],
       "manual_requirements": [
         {
-          "requirement_id": "requirement_9720781609e109f3",
+          "requirement_id": "requirement_009920f23b113993",
           "kind": "manual_verification",
-          "requirement_type": "activity_count",
-          "description": "1)學生必須參加五項與人權相關之課外活動,包括講座、座談會、會議、研討會、展覽或 其他公共節目。",
+          "requirement_type": "certificate",
+          "description": "欲同時取得國立中山大學人權研究整合學程證書與 GHEA21 Human Rights Certificate 之同學,必須在任何機構修習五門人權課程。這些課程包含: 1. 一門人權法、政治、倡議或實務的入門課程; 2. 一門探討人權作為跨國或全球實務或現象的課程; 3. 一門以法學或政治學以外之視角所教授的課程; 兩門人權相關的線上課程、網路協同課程或暑期課程。 *以上項目或活動若包含在本學程任何課程之課綱設計中,亦得以採認。",
           "verification_mode": "manual_review",
           "requirement_context": "certificate",
           "source_page": 2,
-          "source_text": "1)學生必須參加五項與人權相關之課外活動,包括講座、座談會、會議、研討會、展覽或 其他公共節目。",
-          "validation_status": "source_text_match",
-          "minimum_count": 5
-        },
-        {
-          "requirement_id": "requirement_b85a14b8f851fbc8",
-          "kind": "manual_verification",
-          "requirement_type": "activity_hours",
-          "description": "2)學生必須通過實習、領導或參與學生倡議或社區項目,在人權領域從事至少十五小時的 持續工作。",
-          "verification_mode": "manual_review",
-          "requirement_context": "certificate",
-          "source_page": 2,
-          "source_text": "2)學生必須通過實習、領導或參與學生倡議或社區項目,在人權領域從事至少十五小時的 持續工作。",
-          "validation_status": "source_text_match",
-          "minimum_hours": 15.0
-        },
-        {
-          "requirement_id": "requirement_c7f8f7c1fc02897f",
-          "kind": "manual_verification",
-          "requirement_type": "report",
-          "description": "3)學生必須提交一份關於他們在學習或實際工作中遇到的關鍵問題、挑戰或悖論的最終批 判性反思論文。",
-          "verification_mode": "manual_review",
-          "requirement_context": "certificate",
-          "source_page": 2,
-          "source_text": "3)學生必須提交一份關於他們在學習或實際工作中遇到的關鍵問題、挑戰或悖論的最終批 判性反思論文。",
+          "source_text": "欲同時取得國立中山大學人權研究整合學程證書與 GHEA21 Human Rights Certificate 之同學,必須在任何機構修習五門人權課程。這些課程包含: 1. 一門人權法、政治、倡議或實務的入門課程; 2. 一門探討人權作為跨國或全球實務或現象的課程; 3. 一門以法學或政治學以外之視角所教授的課程; 兩門人權相關的線上課程、網路協同課程或暑期課程。 *以上項目或活動若包含在本學程任何課程之課綱設計中,亦得以採認。",
           "validation_status": "source_text_match"
         }
       ],

@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 import uuid
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime, timedelta
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
@@ -23,8 +23,8 @@ from .selection import build_selection_requirements, constraint_id, split_course
 
 CATALOG_URL = "https://ctdr.nsysu.edu.tw/class2.php"
 SCHEMA_VERSION = "1.3"
-PARSER_VERSION = "0.4.0"
-DATA_REVISION = 7
+PARSER_VERSION = "0.4.1"
+DATA_REVISION = 8
 NAMESPACE = uuid.UUID("a441fd7d-a05f-4f28-8bb7-7ccbdd0a6cab")
 TYPE_NAMES = {
     0: "integrated_program",
@@ -58,13 +58,33 @@ def normalize_text(text: str) -> str:
     return "\n".join(line.strip() for line in text.splitlines() if line.strip())
 
 
+CLOSURE_NOTICE = re.compile(
+    r"\s*\(★自(\d{3})年(\d{1,2})月(\d{1,2})日起停止受理申請修讀學程\)$"
+)
+
+
+def application_notice(program: dict, retrieved_at: str) -> None:
+    """A dated intake closure does not revoke existing students' eligibility."""
+    name = normalize_text(program["name_zh"])
+    match = CLOSURE_NOTICE.search(name)
+    if not match:
+        return
+    year, month, day = map(int, match.groups())
+    closes = date(year + 1911, month, day)
+    now = datetime.fromisoformat(retrieved_at).astimezone(UTC) + timedelta(hours=8)
+    program["name_zh"] = name[:match.start()].rstrip()
+    program["application_notice"] = match.group().strip()
+    program["applications_close_on"] = closes.isoformat()
+    program["status"] = "active" if now.date() < closes else "suspended"
+
+
 def stable_id(name: str, program_type: str, registry: dict[str, str]) -> str:
     """Use the checked-in registry first; deterministic UUID is only initial assignment."""
     key = f"{program_type}:{normalize_text(name)}"
     if key not in registry:
         # A dated application-closure notice is not a rename. Never coalesce
         # general parentheticals or override an already registered full name.
-        base = re.sub(r"\s*\(★自\d{3}年\d{1,2}月\d{1,2}日起停止受理申請修讀學程\)$", "", key)
+        base = CLOSURE_NOTICE.sub("", key)
         if base in registry:
             return registry[base]
         registry[key] = f"prog_{uuid.uuid5(NAMESPACE, key).hex[:16]}"
@@ -278,6 +298,10 @@ def parse_catalog(body: bytes, retrieved_at: str, registry: dict[str, str]) -> l
                     "warnings": [],
                 }
             )
+            if f"{program_type}:{normalize_text(name)}" not in registry:
+                # A notice appended to an existing canonical name, not an
+                # already discontinued entry whose original ID includes it.
+                application_notice(programs[-1], retrieved_at)
     return programs
 
 
@@ -346,6 +370,8 @@ UNIT_ENDING = re.compile(
 
 def _split_units(value: str) -> list[str]:
     """Preserve every explicitly listed opening unit without inventing mappings."""
+    if re.fullmatch(r"海科/海資系", re.sub(r"\s+", "", normalize_text(value))):
+        return ["海科", "海資系"]
     lines = [normalize_text(item) for item in re.split(r"\n|/|、", value) if normalize_text(item)]
     units: list[str] = []
     pending = ""
@@ -563,6 +589,17 @@ def _requirement_label(
     return None
 
 
+def _starts_undated_plan(previous: str, current: str) -> bool:
+    """An undated older table after a completed plan isn't a continuation page."""
+    end = _evidence_key(previous)
+    start = _evidence_key(current)
+    return (
+        "總學分數" in end and "核准修習學年期版本" in end
+        and "課程規劃表" in start[:120] and "開課單位課程名稱" in start[:160]
+        and "總學分數" in start
+    )
+
+
 def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
     """Extract versioned course tables from native PDF geometry."""
     warnings: list[str] = []
@@ -588,11 +625,17 @@ def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
     }
     try:
         import pdfplumber
+        from pypdf import PdfReader
 
         with pdfplumber.open(pdf_path) as document:
+            reader = None
+            previous_text = ""
             for page_number, page in enumerate(document.pages, 1):
                 page_text = page.extract_text() or ""
                 detected = pdf_academic_version(page_text)
+                if not detected and _starts_undated_plan(previous_text, page_text):
+                    detected = "unknown"
+                previous_text = page_text
                 if detected and detected != current_version:
                     current_version = detected
                     current_group = None
@@ -631,6 +674,7 @@ def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
                 version_pages.setdefault(current_version, []).append((page_number, page_text))
                 version["source_pages"].append(page_number)
                 page_evidence = _evidence_key(page_text)
+                native_evidence = None
                 for table_index, table in enumerate(page.extract_tables()):
                     layout = dict(current_layout)
                     header_row_index: int | None = None
@@ -1043,6 +1087,18 @@ def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
                         for course_name, credit_value in zip(
                             course_names, expanded_credits, strict=True
                         ):
+                            key = _evidence_key(course_name)
+                            # Geometry text may insert an adjacent credit/notes cell
+                            # into a wrapped name. Cross-check the same page only.
+                            if key and key not in page_evidence and native_evidence is None:
+                                try:
+                                    if reader is None:
+                                        reader = PdfReader(str(pdf_path), strict=False)
+                                    native_evidence = _evidence_key(
+                                        reader.pages[page_number - 1].extract_text() or ""
+                                    )
+                                except Exception:
+                                    native_evidence = ""
                             course_index = len(row_metadata["courses"])
                             unique_entry_base = (
                                 default_entry_id if series_layout else base_entry_id
@@ -1065,7 +1121,9 @@ def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
                                 "program_course_name_snapshot": current_program_course,
                                 "notes": notes,
                                 "source_page": page_number,
-                                "evidence_match": _evidence_key(course_name) in page_evidence,
+                                "evidence_match": bool(key) and (
+                                    key in page_evidence or key in (native_evidence or "")
+                                ),
                                 "validation_status": "needs_course_code_verification",
                                 "uncertainty_reason": (
                                     "Official PDF table does not provide a course code"
@@ -1073,6 +1131,14 @@ def extract_pdf_tables(pdf_path: Path) -> tuple[list[dict], list[str]]:
                             }
                             if series_layout or len(course_names) > 1:
                                 record["catalog_entry_group_id"] = base_entry_id
+                            if "微學分課程" in course_name and "至多" in credit_raw:
+                                record.update(
+                                    credit_value_kind="counting_cap",
+                                    maximum_counted_credits=float(credit_value),
+                                    notes="微學分採計上限，依實得學分計算",
+                                    validation_status="manual_review",
+                                    uncertainty_reason="Credit pool; not a fixed-credit course",
+                                )
                             version["courses"].append(record)
                             row_metadata["courses"].append(record)
     except Exception as exc:

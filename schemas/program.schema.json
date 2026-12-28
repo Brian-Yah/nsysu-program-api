@@ -11,6 +11,22 @@
     "previous_names": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
     "type": {"enum": ["integrated_program", "department_professional_program", "micro_program", "discontinued_program"]},
     "status": {"enum": ["active", "discontinued", "suspended", "unknown"]},
+    "application_notice": {"type": "string", "minLength": 1},
+    "applications_close_on": {"type": "string", "format": "date"},
+    "approval_credit_schedule": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["from_approval_semester", "minimum_total_credits", "source_page", "source_text"],
+        "properties": {
+          "from_approval_semester": {"type": "string", "pattern": "^[0-9]{3}-(1|2|S)$"},
+          "minimum_total_credits": {"type": "number", "minimum": 0},
+          "source_page": {"type": "integer", "minimum": 1},
+          "source_text": {"type": "string", "minLength": 1}
+        }
+      }
+    },
     "academic_version": {"type": "string", "pattern": "^[0-9]{3}-(?:1|2|S)$"},
     "review_status": {"enum": ["source_only", "needs_review", "ai_approved", "approved", "rejected"]},
     "institutional_policy_ids": {
@@ -128,6 +144,8 @@
         "opening_unit_snapshot": {"type": "string"},
         "course_name_snapshot": {"type": "string", "minLength": 1},
         "credits_snapshot": {"type": "number", "minimum": 0},
+        "credit_value_kind": {"enum": ["counting_cap"]},
+        "maximum_counted_credits": {"type": "number", "minimum": 0},
         "requirement_group": {"enum": ["core", "elective", "unspecified"]},
         "requirement_section": {"enum": ["core", "core_required", "core_selective", "elective", "unspecified"]},
         "requirement_label": {"type": ["string", "null"]},

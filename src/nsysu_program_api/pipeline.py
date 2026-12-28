@@ -6,8 +6,8 @@ from pathlib import Path
 
 from .ai_review import (
     apply_ai_review_audit,
+    manual_review_reasons,
     review_reason_details,
-    simple_logic_disqualifiers,
 )
 from .core import (
     CATALOG_URL,
@@ -138,6 +138,10 @@ def process_pdfs(root: Path, catalog: dict, user_agent: str, reuse_cache: bool =
             program["selected_pdf_academic_version"] = latest_structured["pdf_academic_version"]
             program["course_catalog"] = latest_structured["courses"]
             program["structured_requirements"] = latest_structured["requirements"]
+            if "approval_credit_schedule" in latest_structured:
+                program["approval_credit_schedule"] = latest_structured["approval_credit_schedule"]
+            else:
+                program.pop("approval_credit_schedule", None)
             stats["structured_course_rows"] += len(latest_structured["courses"])
             if latest_structured["courses"]:
                 stats["structured_programs"] += 1
@@ -274,7 +278,7 @@ def build_api(root: Path, version: str, *, programs_only: bool = False) -> dict:
     for program in programs:
         if program.get("review_status") in {"approved", "ai_approved"}:
             continue
-        reasons = simple_logic_disqualifiers(program)
+        reasons = manual_review_reasons(program)
         manual_review_programs.append(
             {
                 "program_id": program["program_id"],
@@ -389,6 +393,7 @@ def semantic_diff(old: dict, new: dict) -> dict:
         "name_zh", "name_en", "previous_names", "type", "status", "description",
         "responsible_unit", "coordinator", "program_website", "source_pdf",
         "selected_pdf_academic_version",
+        "application_notice", "applications_close_on", "approval_credit_schedule",
     ]
     source_fields = ["pdf_binary_sha256", "normalized_text_sha256"]
     for pid in sorted(old_by.keys() & new_by.keys()):

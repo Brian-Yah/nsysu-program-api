@@ -5,7 +5,7 @@ from __future__ import annotations
 import shutil
 from collections import Counter
 from copy import deepcopy
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
@@ -30,6 +30,53 @@ def semester(now: datetime | None = None) -> str:
     year = local.year - 1911 - int(local.month < 8)
     term = 1 if local.month == 1 or local.month >= 8 else 2
     return f"{year}-{term}"
+
+
+def _scheduled_closure(before: dict, row: dict) -> bool:
+    cutoff = before.get("applications_close_on")
+    if not cutoff or before["status"] != "active" or row["status"] != "suspended":
+        return False
+    observed = datetime.fromisoformat(row["source"]["retrieved_at"]).astimezone(UTC)
+    return (
+        row.get("applications_close_on") == cutoff
+        and row.get("application_notice") == before.get("application_notice")
+        and (observed + timedelta(hours=8)).date() >= date.fromisoformat(cutoff)
+    )
+
+
+def _scheduled_minimum(before: dict, row: dict) -> bool:
+    """Only the exact, pre-checked total can expire without new review."""
+    schedule = before.get("approval_credit_schedule")
+    if not schedule or schedule != row.get("approval_credit_schedule"):
+        return False
+    baseline, future = schedule
+    if not before["academic_version"] < future["from_approval_semester"] <= row["academic_version"]:
+        return False
+    expected = deepcopy(before["structured_requirements"])
+    if expected["minimum_total_credits"] != baseline["minimum_total_credits"]:
+        return False
+    expected["minimum_total_credits"] = future["minimum_total_credits"]
+    expected["completion_summary"]["minimum_total_credits"] = future["minimum_total_credits"]
+
+    def separate_total(rules):
+        rules = deepcopy(rules)
+        items = rules["credit_constraints"]
+        totals = [
+            c for c in items if c["kind"] == "minimum_credits" and c["scope"]["kind"] == "program"
+        ]
+        rules["credit_constraints"] = [c for c in items if c not in totals]
+        return rules, totals
+
+    rest, old_totals = separate_total(expected)
+    new_rest, new_totals = separate_total(row["structured_requirements"])
+    return (
+        rest == new_rest
+        and len(old_totals) == len(new_totals) == 1
+        and all(new_totals[0][k] == future[k] for k in ("source_page", "source_text"))
+        and new_totals[0]["scope"] == old_totals[0]["scope"]
+        and new_totals[0]["requirement_context"] == old_totals[0]["requirement_context"]
+        and new_totals[0]["minimum_credits"] == future["minimum_total_credits"]
+    )
 
 
 def _scan(stage: Path, root: Path, prior: dict, version: str, agent: str) -> dict:
@@ -68,8 +115,29 @@ def _scan(stage: Path, root: Path, prior: dict, version: str, agent: str) -> dic
             )
             if (
                 extraction.get("program_id") == pid
-                and before["source"]["parser_version"] == PARSER_VERSION
+                # Retain intact evidence and pinned reviews for the previous extractor.
+                and before["source"]["parser_version"] in {"0.4.0", PARSER_VERSION}
                 and before["selected_pdf_academic_version"] == selected["pdf_academic_version"]
+                and (
+                    not before.get("approval_credit_schedule")
+                    or (
+                        selected.get("approval_credit_schedule")
+                        == before["approval_credit_schedule"]
+                        and (
+                            selected["requirements"] == before["structured_requirements"]
+                            or _scheduled_minimum(
+                                before,
+                                {
+                                    **row,
+                                    "approval_credit_schedule": selected[
+                                        "approval_credit_schedule"
+                                    ],
+                                    "structured_requirements": selected["requirements"],
+                                },
+                            )
+                        )
+                    )
+                )
                 and not set(warnings).difference(before["warnings"])
             ):
                 for key in (
@@ -81,6 +149,10 @@ def _scan(stage: Path, root: Path, prior: dict, version: str, agent: str) -> dic
                     "selected_pdf_academic_version",
                 ):
                     row[key] = before[key]
+                if "approval_credit_schedule" in before:
+                    row["approval_credit_schedule"] = before["approval_credit_schedule"]
+                    row["structured_requirements"] = selected["requirements"]
+                    extraction["structured_requirements"] = selected["requirements"]
                 row["source"] = {
                     **before["source"],
                     **{
@@ -128,7 +200,20 @@ def _review_gates(previous: dict, catalog: dict, published: dict) -> list[str]:
     for row in catalog["programs"]:
         pid = row["program_id"]
         before = prior.get(pid)
-        if not before or any(before.get(k) != row.get(k) for k in ("type", "status", "name_zh")):
+        if (
+            not before
+            or (before.get("status") != row.get("status") and not _scheduled_closure(before, row))
+            or any(
+                before.get(k) != row.get(k)
+                for k in (
+                    "type",
+                    "name_zh",
+                    "application_notice",
+                    "applications_close_on",
+                    "approval_credit_schedule",
+                )
+            )
+        ):
             reasons.append(f"{pid}: new program or changed identity/status")
             continue
         if row.get("program_website") and row["program_website"] != before.get("program_website"):
@@ -144,16 +229,22 @@ def _review_gates(previous: dict, catalog: dict, published: dict) -> list[str]:
             reasons.append(f"{pid}: incomplete extraction")
         if set(row["warnings"]) - set(before["warnings"]):
             reasons.append(f"{pid}: new parser warnings")
-        if all(
-            before["source"].get(key) == row["source"].get(key)
-            for key in ("parser_version", "pdf_binary_sha256", "normalized_text_sha256")
-        ) and all(
-            before.get(key) == row.get(key)
-            for key in (
-                "selected_pdf_academic_version",
-                "course_catalog",
-                "structured_requirements",
-                "rules",
+        if (
+            all(
+                before["source"].get(key) == row["source"].get(key)
+                for key in ("parser_version", "pdf_binary_sha256", "normalized_text_sha256")
+            )
+            and all(
+                before.get(key) == row.get(key)
+                for key in (
+                    "selected_pdf_academic_version",
+                    "course_catalog",
+                    "rules",
+                )
+            )
+            and (
+                before["structured_requirements"] == row["structured_requirements"]
+                or _scheduled_minimum(before, row)
             )
         ):
             continue
@@ -236,14 +327,23 @@ def _stage_release(root: Path, stage: Path, prior: dict, catalog: dict) -> None:
     by_id = {row["program_id"]: row for row in new_rows}
     for row in old_rows:
         new = by_id[row["program_id"]]
-        if new["review_status"] != row["review_status"]:
+        if new["review_status"] != row["review_status"] and not (
+            _scheduled_closure(row, new)
+            and row["review_status"] == "ai_approved"
+            and new["review_status"] == "needs_review"
+        ):
             raise ValueError(f"{row['program_id']}: review status changed")
-        if row["review_status"] in {"approved", "ai_approved"} and any(
-            new[key] != row[key]
-            for key in ("course_catalog", "rules", "selected_pdf_academic_version")
+        if row["review_status"] in {"approved", "ai_approved"} and (
+            new["course_catalog"] != row["course_catalog"]
+            or new["selected_pdf_academic_version"] != row["selected_pdf_academic_version"]
+            or new["rules"] != row["rules"]
+            and not _scheduled_closure(row, new)
         ):
             raise ValueError(f"{row['program_id']}: approved rules or courses changed")
-        if new["structured_requirements"] != row["structured_requirements"]:
+        previous_rules = deepcopy(row["structured_requirements"])
+        if _scheduled_closure(row, new) and new["review_status"] == "needs_review":
+            previous_rules["completion_summary"]["model_status"] = "partial"
+        if new["structured_requirements"] != previous_rules and not _scheduled_minimum(row, new):
             raise ValueError(f"{row['program_id']}: published requirements changed")
 
 

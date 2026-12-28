@@ -5,9 +5,9 @@
   "previous_names": [],
   "type": "integrated_program",
   "status": "active",
-  "description": "本學分學程屬於人工智慧應用學分學程,屬於學分學程內最容易入門的選項,主要給跨領域學生修習,因此課程設計從先修的程式設計和機率開始,透過循序漸進的修課規劃,讓學生除了有完備的人工智慧技術外,也了解相關倫理議題,最後透過人工智慧專題應用,讓學生們理解人工智慧技術在產業上落地的考量。",
-  "responsible_unit": "物理系",
-  "coordinator": "郭建成副教授",
+  "description": "本學分學程屬於人工智慧應用學分學程,屬於學分學程內最容易入門的選項,主要給跨領域學生修習,因此課程設計從先修的程式設計和機率開始,透過循序漸進的修課規劃,讓學生除了有完備的人工智慧技術外,也了解相關倫理議題,最後透過人工智慧專題應用,讓學生們了解人工智慧技術在產業上落地的考量。",
+  "responsible_unit": "電信工程學程",
+  "coordinator": "黃婉甄教授",
   "program_website": null,
   "source_pdf": "http://140.117.153.69/ctdr/files/20260813142023374.pdf",
   "academic_version": "115-1",
@@ -35,7 +35,6 @@
     "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "113-1",
   "course_catalog": [
     {
       "course_code": null,
@@ -1053,6 +1052,7 @@
       "has_unresolved_conflicts": false
     }
   },
+  "selected_pdf_academic_version": "113-1",
   "institutional_policy_ids": [
     "nsysu_program_policy_2026_08_16"
   ],

@@ -9,7 +9,7 @@ from types import SimpleNamespace
 import pytest
 
 from nsysu_program_api import patrol as sync
-from nsysu_program_api.core import load_json, stable_id
+from nsysu_program_api.core import application_notice, load_json, stable_id
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -72,6 +72,38 @@ def snapshot(monkeypatch):
     return SimpleNamespace(
         new=new, current=current, term=term, following=following, digests=digests, calls=calls
     )
+
+
+def test_prechecked_closure_uses_taipei_midnight():
+    notice = "音樂劇學程 （★自116年2月1日起停止受理申請修讀學程）"
+    before = {"name_zh": notice}
+    after = {"name_zh": notice, "source": {"retrieved_at": "2027-01-31T16:00:00Z"}}
+    application_notice(before, "2027-01-31T15:59:59Z")
+    application_notice(after, after["source"]["retrieved_at"])
+    assert before["status"] == "active"
+    assert after["status"] == "suspended"
+    assert sync._scheduled_closure(before, after)
+    after["applications_close_on"] = "2027-01-31"
+    assert not sync._scheduled_closure(before, after)
+
+
+def test_prechecked_dates_advance_with_unchanged_pdfs(snapshot, monkeypatch):
+    fetch = sync.fetch_catalog
+
+    def on_august_first(stage, version, agent):
+        result = fetch(stage, version, agent)
+        result["retrieved_at"] = "2027-08-01T00:00:00Z"
+        for row in result["programs"]:
+            row["source"]["retrieved_at"] = result["retrieved_at"]
+            if row.get("applications_close_on"):
+                row["status"] = "suspended"
+        return result
+
+    monkeypatch.setattr(sync, "fetch_catalog", on_august_first)
+    report = sync.patrol(ROOT, "test", target="116-1")
+    assert report["status"] == "candidate", report.get("reasons")
+    assert not report.get("held")
+    assert report["updates"]["changed"] == 3
 
 
 def test_no_release_for_timestamp_or_calendar_alone(snapshot):

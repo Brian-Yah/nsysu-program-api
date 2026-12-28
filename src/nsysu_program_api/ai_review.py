@@ -6,6 +6,8 @@ import re
 from pathlib import Path
 
 from .core import load_json
+from .history import check_identity
+from .requirements import academic_version_key, finalize_completion_summary
 
 AI_REVIEW_POLICY_VERSION = "simple-logic-v1"
 SPECIAL_REQUIREMENT_COLLECTIONS = (
@@ -101,6 +103,8 @@ def simple_logic_disqualifiers(program: dict) -> list[str]:
 
 
 REASON_TITLES = {
+    "outside_audit_sample": "此版本尚未納入既有抽樣審核，需確認新版來源",
+    "historical_evidence_changed": "學程或規則證據已更新，未沿用歷史抽樣審核結果",
     "not_active": "學程不是啟用狀態",
     "parser_warning": "PDF 解析仍有警告",
     "empty_course_catalog": "未擷取到課程",
@@ -122,9 +126,22 @@ REASON_TITLES = {
 }
 
 
+def manual_review_reasons(program: dict) -> list[str]:
+    """Explain an expired approval without changing eligibility for a future review."""
+    reasons = simple_logic_disqualifiers(program)
+    if (
+        program.get("review_status") == "needs_review"
+        and program.get("review", {}).get("carry_forward_status") == "evidence_changed"
+    ):
+        reasons.append("historical_evidence_changed")
+    if not reasons and program.get("review_status") == "needs_review":
+        reasons.append("outside_audit_sample")
+    return reasons
+
+
 def review_reason_details(program: dict, reasons: list[str] | None = None) -> list[dict]:
     """Return concrete, reviewer-facing explanations instead of opaque codes."""
-    reasons = reasons or simple_logic_disqualifiers(program)
+    reasons = reasons or manual_review_reasons(program)
     requirements = program.get("structured_requirements", {})
     details = []
     collections = {
@@ -204,6 +221,85 @@ def candidate_set_sha256(candidate_ids: list[str]) -> str:
     return hashlib.sha256(canonical).hexdigest()
 
 
+def snapshot_sha256(envelope: dict) -> str:
+    """Pin the complete original release, independent of JSON formatting and line endings."""
+    canonical = json.dumps(envelope, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(canonical.encode()).hexdigest()
+
+
+def _original_release(root: Path, target: str, pin: dict) -> list[dict]:
+    """Validate the old evidence before looking at any current candidate."""
+    if not isinstance(pin, dict):
+        raise AIReviewAuditError("invalid carry_forward reference")
+    term = pin.get("academic_version")
+    revision = pin.get("data_revision")
+    key = academic_version_key(term) if isinstance(term, str) else None
+    target_key = academic_version_key(target)
+    if not key or not target_key or key > target_key or type(revision) is not int or revision < 1:
+        raise AIReviewAuditError("invalid carry_forward semester or revision")
+    base = root / "api/v1/semesters" / term / "revisions" / str(revision)
+    path = base / "programs.json"
+    try:
+        snapshot = load_json(path, None)
+        if (
+            not isinstance(snapshot, dict)
+            or snapshot.get("data_revision") != revision
+            or snapshot_sha256(snapshot) != pin.get("snapshot_sha256")
+        ):
+            raise ValueError("missing or mismatched snapshot")
+        check_identity(snapshot, term)
+    except (OSError, ValueError, AttributeError, TypeError) as exc:
+        raise AIReviewAuditError(f"{path}: invalid carry_forward evidence") from exc
+    programs = snapshot["programs"]
+    approved = [p for p in programs if p.get("review_status") == "ai_approved"]
+    if sorted(p["program_id"] for p in approved) != simple_logic_candidate_ids(programs):
+        raise AIReviewAuditError(f"{path}: original approvals do not match simple candidates")
+    for row in approved:
+        review = row.get("review") or {}
+        source = row.get("source") or {}
+        if (
+            review.get("method") != "random_sampled_simple_logic"
+            or review.get("policy_version") != AI_REVIEW_POLICY_VERSION
+            or review.get("candidate_count") != len(approved)
+            or review.get("sample_size") != 3
+            or not source.get("parser_version")
+            or not academic_version_key(row.get("selected_pdf_academic_version"))
+            or any(
+                not re.fullmatch("[a-f0-9]{64}", source.get(field) or "")
+                for field in ("pdf_binary_sha256", "normalized_text_sha256")
+            )
+        ):
+            raise AIReviewAuditError(
+                f"{path}: incomplete original evidence for {row['program_id']}"
+            )
+    return programs
+
+
+def _same_review_evidence(old: dict, current: dict) -> bool:
+    # Changes to contact details, retrieval times or the release term are not rule changes.
+    fields = (
+        "name_zh", "type", "status", "source_pdf", "selected_pdf_academic_version",
+        "course_catalog", "institutional_policy_ids", "institutional_policy_applied_rule_ids",
+    )
+    source_fields = (
+        "catalog_url", "pdf_url", "pdf_binary_sha256", "normalized_text_sha256",
+        "parser_version", "extractor_versions",
+    )
+    if any(old.get(key) != current.get(key) for key in fields) or any(
+        old["source"].get(key) != current.get("source", {}).get(key) for key in source_fields
+    ):
+        return False
+    # The legacy evaluator's message and summary are outputs of approval, not inputs.
+    rules = dict(current.get("rules", {}))
+    original_rules = dict(old.get("rules", {}))
+    if rules.get("kind") == original_rules.get("kind") == "manual_review":
+        rules.pop("reason", None)
+        original_rules.pop("reason", None)
+    requirements = dict(current["structured_requirements"])
+    finalize_completion_summary(requirements, approved=True)
+    return rules == original_rules and requirements == old["structured_requirements"]
+
+
 def apply_ai_review_audit(root: Path, academic_version: str, programs: list[dict]) -> int:
     """Apply a fail-closed, sampled AI approval to the exact simple-rule set."""
     path = root / "data" / "ai-review" / f"{academic_version}.json"
@@ -217,13 +313,19 @@ def apply_ai_review_audit(root: Path, academic_version: str, programs: list[dict
     if audit.get("audit_status") != "passed":
         raise AIReviewAuditError(f"{path}: audit has not passed")
 
-    candidate_ids = simple_logic_candidate_ids(programs)
+    # A carry-forward is not a new sample. The full original cohort, including all
+    # three samples, must still verify against the pinned historical publication.
+    carry = "carry_forward" in audit
+    cohort = (
+        _original_release(root, academic_version, audit["carry_forward"]) if carry else programs
+    )
+    candidate_ids = simple_logic_candidate_ids(cohort)
     if audit.get("candidate_count") != len(candidate_ids):
         raise AIReviewAuditError(f"{path}: candidate count no longer matches")
     if audit.get("candidate_set_sha256") != candidate_set_sha256(candidate_ids):
         raise AIReviewAuditError(f"{path}: candidate set no longer matches")
 
-    by_id = {program["program_id"]: program for program in programs}
+    by_id = {program["program_id"]: program for program in cohort}
     sample = audit.get("sample", [])
     if len(sample) != 3 or len({item.get("program_id") for item in sample}) != 3:
         raise AIReviewAuditError(f"{path}: exactly three unique samples are required")
@@ -247,9 +349,21 @@ def apply_ai_review_audit(root: Path, academic_version: str, programs: list[dict
 
     audit_path = str(path.relative_to(root)).replace("\\", "/")
     approved_count = 0
+    current_by_id = {program["program_id"]: program for program in programs} if carry else by_id
+    if carry and len(current_by_id) != len(programs):
+        raise AIReviewAuditError(f"{path}: duplicate current program ID")
+    if carry and any(p.get("review_status") == "ai_approved" for p in programs):
+        raise AIReviewAuditError(f"{path}: input already contains stale AI approval")
     for program_id in candidate_ids:
-        program = by_id[program_id]
-        if program.get("review_status") != "needs_review":
+        program = current_by_id.get(program_id)
+        if not program or program.get("review_status") != "needs_review":
+            continue
+        if carry and (
+            simple_logic_disqualifiers(program)
+            or not _same_review_evidence(by_id[program_id], program)
+        ):
+            if not program.get("review", {}).get("override_path"):
+                program.setdefault("review", {})["carry_forward_status"] = "evidence_changed"
             continue
         program["review_status"] = "ai_approved"
         program["review"] = {

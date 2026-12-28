@@ -3,6 +3,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from nsysu_program_api.requirements import select_applicable_rule_version
+
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHED = ROOT / "data" / "published" / "115-1"
 
@@ -19,12 +21,44 @@ def maximum_constraints(program: dict) -> list[dict]:
     ]
 
 
+def test_115_1_renewed_tables_are_not_mixed_with_older_pages() -> None:
+    south = load("prog_c06ac9f32d2e5c0b")["course_catalog"]
+    assert len(south) == 9
+    assert all(row["evidence_match"] for row in south)
+    assert any(row["course_name_snapshot"] == "解殖社會與政治理論" for row in south)
+    medicine = load("prog_4491f26d2bea5795")["course_catalog"]
+    assert sum(row["course_name_snapshot"] == "醫學史(一)-西洋醫學史" for row in medicine) == 1
+    rights = load("prog_14550fb9cc885968")["course_catalog"]
+    assert any(
+        "Activism and Practice in the Modern World" in c["course_name_snapshot"] for c in rights
+    )
+    marine = load("prog_6cd8c9bf1c955907")["course_catalog"]
+    assert any(c["opening_units"] == ["海科", "海資系"] for c in marine)
+    (pool,) = [c for c in marine if c["course_name_snapshot"] == "海洋相關微學分課程"]
+    assert pool["credit_value_kind"] == "counting_cap"
+    assert pool["maximum_counted_credits"] == 2
+    assert pool["validation_status"] == "manual_review"
+    rules = load("prog_4c742fef173a57fa")["structured_requirements"]
+    assert any("其他課程" in r["source_text"] for r in rules["manual_requirements"])
+
+
+def test_materials_minimum_depends_on_approval_not_table_header() -> None:
+    path = ROOT / "data/extracted/115-1/prog_9786cacf9d975a7d.json"
+    versions = json.loads(path.read_text(encoding="utf-8"))["rule_versions"]
+    for term, expected in (("115-1", 9), ("115-2", 9), ("116-1", 12), ("115-1", 9)):
+        rule, warnings = select_applicable_rule_version(versions, term)
+        assert not warnings
+        assert rule["pdf_academic_version"] == "115-1"
+        assert rule["requirements"]["minimum_total_credits"] == expected
+        assert len(rule["courses"]) == 11
+
+
 def test_all_published_models_are_internally_referenced_and_current() -> None:
     paths = list(PUBLISHED.glob("*.json"))
     assert len(paths) == 142
     for path in paths:
         program = json.loads(path.read_text(encoding="utf-8"))
-        assert program["source"]["parser_version"] == "0.4.0"
+        assert program["source"]["parser_version"] in {"0.4.0", "0.4.1"}
         assert not any(
             "No structured course rows extracted" in warning
             for warning in program.get("warnings", [])
@@ -56,7 +90,18 @@ def test_ai_approved_programs_are_simple_and_conflict_free() -> None:
     ai_approved = [
         program for program in programs if program["review_status"] == "ai_approved"
     ]
-    assert len(ai_approved) == 77
+    old = json.loads((ROOT / "api/v1/semesters/115-1/revisions/7/programs.json").read_text(
+        encoding="utf-8"
+    ))
+    old_ai = {p["program_id"]: p for p in old["programs"] if p["review_status"] == "ai_approved"}
+    assert len(old_ai) == 77
+    assert len(ai_approved) == 65
+    assert {p["program_id"] for p in ai_approved} == {
+        p["program_id"] for p in programs if p["program_id"] in old_ai
+        and p["source"]["pdf_binary_sha256"] == (
+            old_ai[p["program_id"]]["source"]["pdf_binary_sha256"]
+        )
+    }
     forbidden = (
         "entry_selection_constraints",
         "course_count_constraints",
@@ -204,9 +249,13 @@ def test_complex_completion_models_and_official_conflicts_are_explicit() -> None
             item["semantic_key"]
             for item in program["structured_requirements"].get("source_conflicts", [])
         )
-    assert len(conflict_keys) == 3
-    assert conflict_keys.count("program.minimum_total_credits") == 1
-    assert sum(key.endswith(".option_count") for key in conflict_keys) == 2
+    assert conflict_keys == ["program.minimum_total_credits"]
+    ocean_food = load("prog_6cd8c9bf1c955907")["structured_requirements"]
+    choices = ocean_food["entry_selection_constraints"]
+    assert sorted((len(c["catalog_entry_ids"]), c["min_entries"]) for c in choices) == [
+        (6, 1), (10, 1)
+    ]
+    assert all(c["excess_credit_destination"] == "elective" for c in choices)
 
 
 def test_conditional_and_certificate_rules_are_not_silently_dropped() -> None:
@@ -231,9 +280,18 @@ def test_conditional_and_certificate_rules_are_not_silently_dropped() -> None:
     certificate = [
         item for item in human_rights if item["requirement_context"] == "certificate"
     ]
-    assert any(item.get("minimum_count") == 5 for item in certificate)
-    assert any(item.get("minimum_hours") == 15 for item in certificate)
-    assert any(item["requirement_type"] == "report" for item in certificate)
+    assert len(certificate) == 1
+    assert "五門人權課程" in certificate[0]["description"]
+    assert "兩門人權相關的線上課程" in certificate[0]["description"]
+    assert not any(item["requirement_context"] == "program_completion" for item in human_rights)
+    archived = json.loads(
+        (ROOT / "api/v1/semesters/115-1/revisions/7/programs.json").read_text(encoding="utf-8")
+    )
+    prior = next(p for p in archived["programs"] if p["program_id"] == "prog_14550fb9cc885968")
+    old_certificate = prior["structured_requirements"]["manual_requirements"]
+    assert any(item.get("minimum_count") == 5 for item in old_certificate)
+    assert any(item.get("minimum_hours") == 15 for item in old_certificate)
+    assert any(item["requirement_type"] == "report" for item in old_certificate)
 
     natural = load("prog_b5e32570efc25c18")["structured_requirements"][
         "manual_requirements"

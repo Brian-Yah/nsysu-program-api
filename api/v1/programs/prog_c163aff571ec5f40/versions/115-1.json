@@ -9,37 +9,37 @@
   "responsible_unit": "海科系",
   "coordinator": "張詠斌副教授",
   "program_website": "https://drive.google.com/file/d/13kjKmlMKJqyfCX3HU8ynKS35lxzLjFD6/view?usp=drive_link",
-  "source_pdf": "http://140.117.153.69/ctdr/files/20251223150354392.pdf",
+  "source_pdf": "http://140.117.153.69/ctdr/files/20261222111129203.pdf",
   "academic_version": "115-1",
   "source": {
     "catalog_url": "https://ctdr.nsysu.edu.tw/class2.php",
-    "pdf_url": "http://140.117.153.69/ctdr/files/20251223150354392.pdf",
-    "retrieved_at": "2026-08-15T10:05:39Z",
-    "pdf_binary_sha256": "88cf368db45b414f82c6ac2d3c949b0e74002e2b739da58f20c16213f63d0dea",
-    "normalized_text_sha256": "2fb6655eff577b2c7667a4e5e1bb3ac493c595fba8c32d9d1336b5d4adec738b",
+    "pdf_url": "http://140.117.153.69/ctdr/files/20261222111129203.pdf",
+    "retrieved_at": "2026-12-28T13:17:05Z",
+    "pdf_binary_sha256": "beea80d99893ebd7a6ea30bff968a1bd72cb43dc18d22e6daeb3415a98b707ef",
+    "normalized_text_sha256": "9aea2b25a6a38a3e42e02790349d841c5c0760b59d51858beb18d5740f9dbe85",
     "http": {
       "status": 200,
-      "etag": "\"3fdc2-64699259017e0\"",
-      "last_modified": "Tue, 23 Dec 2025 07:03:54 GMT",
-      "content_length": 261570
+      "etag": "\"2b3c7-66330549b0934\"",
+      "last_modified": "Tue, 22 Dec 2026 03:11:29 GMT",
+      "content_length": 177095
     },
-    "parser_version": "0.4.0",
+    "parser_version": "0.4.1",
     "extractor_versions": {
       "pypdf": "6.10.0",
       "pdfplumber": "0.11.9"
     }
   },
-  "review_status": "ai_approved",
+  "review_status": "needs_review",
   "rules": {
     "kind": "manual_review",
-    "reason": "Legacy course-code evaluator is unavailable; AI-Approved status applies to structured_requirements"
+    "reason": "Extracted candidate awaits approval"
   },
   "warnings": [],
-  "selected_pdf_academic_version": "114-1",
+  "selected_pdf_academic_version": "115-1",
   "course_catalog": [
     {
       "course_code": null,
-      "catalog_entry_id": "entry_72cd5cd88b272818",
+      "catalog_entry_id": "entry_14a87faf1978e4db",
       "opening_units": [
         "海科系"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_def6277328949e9d",
+      "catalog_entry_id": "entry_61d6517f79cc82ec",
       "opening_units": [
         "西灣學院"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_9b8953e8d499ad9b",
+      "catalog_entry_id": "entry_a6c6fab6d1bdff7d",
       "opening_units": [
         "海工系"
       ],
@@ -96,7 +96,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_859b907010bda390",
+      "catalog_entry_id": "entry_08139b7893aa313d",
       "opening_units": [
         "海工系"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a2ddd96a59213ba9",
+      "catalog_entry_id": "entry_5ca76be94b84b329",
       "opening_units": [
         "海工系"
       ],
@@ -134,7 +134,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_88d350aabb1bf289",
+      "catalog_entry_id": "entry_f2ea63b186aae8d1",
       "opening_units": [
         "西灣學院"
       ],
@@ -153,7 +153,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_48a6c8619bf5c2f9",
+      "catalog_entry_id": "entry_3f93d7feb53631a7",
       "opening_units": [
         "西灣學院"
       ],
@@ -172,7 +172,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_a60a231ae8f1ed0c",
+      "catalog_entry_id": "entry_374b6c11e58262e9",
       "opening_units": [
         "西灣學院"
       ],
@@ -191,197 +191,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_7083814633cdff10",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "海岸地質學",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_45fb8758c7a3a138",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "地球科學概論",
-      "credits_snapshot": 2.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_744ecdc9582ce006",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "基礎海洋學",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_c68b4f8388639632",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "環境科學概論",
-      "credits_snapshot": 2.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_a17735350f6f1f59",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "海洋地質概論",
-      "credits_snapshot": 2.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_e49e1c3e0c8cb36d",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "海洋遙測及應用",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_289e576f3edff49b",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "海洋環境影響評估",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_34ba9b1e5a14bb17",
-      "opening_units": [
-        "海科系"
-      ],
-      "opening_unit_snapshot": "海科系",
-      "course_name_snapshot": "海洋化學與地質數據處理",
-      "credits_snapshot": 2.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_40f4072546ab259f",
-      "opening_units": [
-        "海工系"
-      ],
-      "opening_unit_snapshot": "海工系",
-      "course_name_snapshot": "生態工程與實務",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_a1b7b9ef94e85abe",
-      "opening_units": [
-        "海工系"
-      ],
-      "opening_unit_snapshot": "海工系",
-      "course_name_snapshot": "地理資訊系統於海岸規劃之應用",
-      "credits_snapshot": 3.0,
-      "requirement_group": "elective",
-      "requirement_section": "elective",
-      "requirement_label": null,
-      "program_course_name_snapshot": null,
-      "notes": "",
-      "source_page": 1,
-      "evidence_match": true,
-      "validation_status": "needs_course_code_verification",
-      "uncertainty_reason": "Official PDF table does not provide a course code"
-    },
-    {
-      "course_code": null,
-      "catalog_entry_id": "entry_e29b0ff16127720e",
+      "catalog_entry_id": "entry_1be43abdf4f01baf",
       "opening_units": [
         "西灣學院"
       ],
@@ -400,7 +210,216 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_903c2ee0f06fbf43",
+      "catalog_entry_id": "entry_6a47321b8fcd6622",
+      "opening_units": [
+        "西灣學院"
+      ],
+      "opening_unit_snapshot": "西灣學院",
+      "course_name_snapshot": "環境科學與汙染防治",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_57bc86157fe9cedc",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "海岸地質學",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_128e0b6a8342becd",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "地球科學概論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_92184e9c73f84156",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "基礎海洋學",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_c3d4b7d52d4adc89",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "環境科學概論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_62c446529b620482",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "海洋地質概論",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_c2eb3b03640ef2f6",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "海洋遙測及應用",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_23b64123ae02a687",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "海洋環境影響評估",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_cf0135059a924465",
+      "opening_units": [
+        "海科系"
+      ],
+      "opening_unit_snapshot": "海科系",
+      "course_name_snapshot": "海洋化學與地質數據處理",
+      "credits_snapshot": 2.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_d9cb66950a61f965",
+      "opening_units": [
+        "海工系"
+      ],
+      "opening_unit_snapshot": "海工系",
+      "course_name_snapshot": "生態工程與實務",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_49295d177a772e15",
+      "opening_units": [
+        "海工系"
+      ],
+      "opening_unit_snapshot": "海工系",
+      "course_name_snapshot": "地理資訊系統於海岸規劃之應用",
+      "credits_snapshot": 3.0,
+      "requirement_group": "elective",
+      "requirement_section": "elective",
+      "requirement_label": null,
+      "program_course_name_snapshot": null,
+      "notes": "",
+      "source_page": 1,
+      "evidence_match": true,
+      "validation_status": "needs_course_code_verification",
+      "uncertainty_reason": "Official PDF table does not provide a course code"
+    },
+    {
+      "course_code": null,
+      "catalog_entry_id": "entry_84acc6c8dbea0b17",
       "opening_units": [
         "海工系"
       ],
@@ -419,7 +438,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_228412421c2f3c65",
+      "catalog_entry_id": "entry_759410875c43b57a",
       "opening_units": [
         "海資系"
       ],
@@ -438,7 +457,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_feb95208ee52e4ed",
+      "catalog_entry_id": "entry_e7866c7f66303e0c",
       "opening_units": [
         "海資系"
       ],
@@ -457,7 +476,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_1fbcd4d2a129211b",
+      "catalog_entry_id": "entry_4a2b64f8a6a4cfc5",
       "opening_units": [
         "海事所"
       ],
@@ -470,13 +489,13 @@
       "program_course_name_snapshot": null,
       "notes": "",
       "source_page": 1,
-      "evidence_match": false,
+      "evidence_match": true,
       "validation_status": "needs_course_code_verification",
       "uncertainty_reason": "Official PDF table does not provide a course code"
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_6c5abbf85e8dd54b",
+      "catalog_entry_id": "entry_76ca16459bb3f5af",
       "opening_units": [
         "海科院"
       ],
@@ -495,7 +514,7 @@
     },
     {
       "course_code": null,
-      "catalog_entry_id": "entry_4b5344a9109aa8bb",
+      "catalog_entry_id": "entry_f9aaf4d83acd0b0d",
       "opening_units": [
         "海科院"
       ],
@@ -520,6 +539,33 @@
     "minimum_outside_home_department_credits": 3.0,
     "credit_constraints": [
       {
+        "constraint_id": "constraint_947db76b92f8685b",
+        "kind": "minimum_credits",
+        "scope": {
+          "kind": "catalog_filter",
+          "requirement_groups": [
+            "core"
+          ]
+        },
+        "minimum_credits": 2.0,
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "核心課程學分數:至少2學分",
+        "validation_status": "source_text_match"
+      },
+      {
+        "constraint_id": "constraint_e4e3ec6325db6e04",
+        "kind": "minimum_credits",
+        "scope": {
+          "kind": "program"
+        },
+        "minimum_credits": 9.0,
+        "requirement_context": "program_completion",
+        "source_page": 1,
+        "source_text": "總學分數:至少 9 學分",
+        "validation_status": "source_text_match"
+      },
+      {
         "constraint_id": "constraint_312ba592cce58c5d",
         "kind": "minimum_credits",
         "scope": {
@@ -535,40 +581,13 @@
         },
         "minimum_credits": 3.0,
         "requirement_context": "program_completion",
-        "source_page": 1,
+        "source_page": 2,
         "source_text": "至少應有3學分不屬於學生本系所",
-        "validation_status": "source_text_match"
-      },
-      {
-        "constraint_id": "constraint_e2e5b6e57679c448",
-        "kind": "minimum_credits",
-        "scope": {
-          "kind": "catalog_filter",
-          "requirement_groups": [
-            "core"
-          ]
-        },
-        "minimum_credits": 2.0,
-        "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "核心課程學分數: 2 學分",
-        "validation_status": "source_text_match"
-      },
-      {
-        "constraint_id": "constraint_e4e3ec6325db6e04",
-        "kind": "minimum_credits",
-        "scope": {
-          "kind": "program"
-        },
-        "minimum_credits": 9.0,
-        "requirement_context": "program_completion",
-        "source_page": 1,
-        "source_text": "總學分數:至少 9 學分",
         "validation_status": "source_text_match"
       }
     ],
     "completion_summary": {
-      "model_status": "complete",
+      "model_status": "partial",
       "minimum_total_credits": 9.0,
       "minimum_core_credits": 2.0,
       "maximum_core_credits": null,
@@ -588,10 +607,6 @@
   ],
   "institutional_policy_applied_rule_ids": [],
   "review": {
-    "method": "random_sampled_simple_logic",
-    "policy_version": "simple-logic-v1",
-    "audit_path": "data/ai-review/115-1.json",
-    "candidate_count": 77,
-    "sample_size": 3
+    "carry_forward_status": "evidence_changed"
   }
 }
