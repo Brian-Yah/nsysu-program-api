@@ -4,6 +4,12 @@
 
 > **重要聲明：本專案不是國立中山大學官方服務。**資料來自校方公開頁面與文件；畢業與學程認定仍以校方審查為準。使用者應逐筆查看官方來源、academic version 與 review status。程式碼採 MIT License，不表示校方原始 PDF 或其內容採相同授權。
 
+## 同步健康檢查
+
+`API sync health` 每天檢查學程來源與畢業規則兩個每週排程，並核對公開 API 的學程數和畢業規則索引。任何一個排程停用、超過 9 天未成功，或資料無法讀取、驗證失敗時，會開立一張 GitHub Issue 並指派給儲存庫擁有者。恢復後自動關閉該通知。
+
+首次檢查及此後每滿 30 天，排程會在預設分支更新 `maintenance/sync-health.json`。本機可登入 GitHub CLI 後執行 `python src/nsysu_program_api/sync_health.py` 唯讀試跑。若 GitHub 暫停全部排程，需在 Actions 重新啟用兩個同步流程與健康檢查。
+
 ## 快速開始
 
 需要 Python 3.11+。本機執行：
