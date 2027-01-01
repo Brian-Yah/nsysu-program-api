@@ -1,0 +1,19 @@
+{
+  "checked_at": "2027-01-01T17:44:46+00:00",
+  "problems": [],
+  "source-check.yml": {
+    "state": "active",
+    "last_success": "2026-12-28T13:20:26+00:00"
+  },
+  "graduation-rules-sync.yml": {
+    "state": "active",
+    "last_success": "2026-12-28T13:43:56+00:00"
+  },
+  "source": "https://brian-yah.github.io/nsysu-program-api/api/v1/manifest.json",
+  "semester": "115-1",
+  "program_count": 142,
+  "graduation_rule_count": 107,
+  "data_revision": 8,
+  "validation": "passed",
+  "status": "ok"
+}
